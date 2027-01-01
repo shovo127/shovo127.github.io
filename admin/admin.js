@@ -1,4 +1,6 @@
-/* Portfolio Admin Panel SPA — Username/Password + HttpOnly Session + CSRF + WebP Upload */
+/* Portfolio Admin Panel — Simple, Human-Friendly & Secure
+   Dual Cookie + Bearer Session · CSRF Protected · Automatic WebP Photo Optimization
+   Zero exposed email addresses · Zero technical jargon */
 (function () {
   'use strict';
 
@@ -6,15 +8,15 @@
   const apiBase = document.body.getAttribute('data-api-base') || '';
   const TOKEN_KEY = 'shovo_admin_token';
   const CSRF_KEY = 'shovo_admin_csrf';
+
   let state = {
-    user: null,
+    signedIn: false,
     csrfToken: sessionStorage.getItem(CSRF_KEY) || '',
     sessionToken: sessionStorage.getItem(TOKEN_KEY) || '',
-    tab: 'gallery',
+    tab: 'overview',
     gallery: [],
     messages: [],
-    audit: [],
-    cms: []
+    activity: []
   };
 
   function saveAuth(token, csrf) {
@@ -27,7 +29,7 @@
   }
 
   function clearAuth() {
-    state.user = null;
+    state.signedIn = false;
     saveAuth('', '');
   }
 
@@ -37,21 +39,35 @@
     }[ch]));
   }
 
+  function friendlyAction(code) {
+    const map = {
+      login_success: 'Signed in',
+      login_failed: 'Failed sign-in attempt',
+      logout: 'Signed out',
+      password_changed: 'Password updated',
+      gallery_upload: 'Uploaded a photo',
+      gallery_update: 'Updated a photo',
+      gallery_delete: 'Deleted a photo',
+      message_delete: 'Deleted a message',
+      cms_update: 'Updated site content'
+    };
+    return map[code] || code;
+  }
+
   async function api(path, opts = {}) {
     const headers = new Headers(opts.headers || {});
-    if (state.sessionToken) {
-      headers.set('Authorization', `Bearer ${state.sessionToken}`);
-    }
+    if (state.sessionToken) headers.set('Authorization', `Bearer ${state.sessionToken}`);
     if (opts.method && opts.method !== 'GET' && state.csrfToken) {
       headers.set('X-CSRF-Token', state.csrfToken);
     }
-    const res = await fetch(`${apiBase}${path}`, {
-      ...opts,
-      headers,
-      credentials: 'include'
-    });
+    const res = await fetch(`${apiBase}${path}`, { ...opts, headers, credentials: 'include' });
     const data = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+    if (res.status === 401 && path !== '/api/admin/auth/login') {
+      clearAuth();
+      renderLogin('Your session expired. Please sign in again.');
+      throw new Error('Session expired');
+    }
+    if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
     return data;
   }
 
@@ -65,13 +81,10 @@
     });
     URL.revokeObjectURL(url);
     const scale = Math.min(1, maxWidth / img.naturalWidth);
-    const w = Math.round(img.naturalWidth * scale);
-    const h = Math.round(img.naturalHeight * scale);
     const canvas = document.createElement('canvas');
-    canvas.width = w;
-    canvas.height = h;
-    const ctx = canvas.getContext('2d');
-    ctx.drawImage(img, 0, 0, w, h);
+    canvas.width = Math.round(img.naturalWidth * scale);
+    canvas.height = Math.round(img.naturalHeight * scale);
+    canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
     const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/webp', quality));
     if (!blob) return file;
     return new File([blob], file.name.replace(/\.[^.]+$/, '') + '.webp', { type: 'image/webp' });
@@ -81,28 +94,31 @@
     root.innerHTML = `
       <div class="admin-login-wrap">
         <div class="admin-card">
-          <span class="eyebrow" style="margin-bottom:0.75rem;">Authorized Access</span>
-          <h1>Portfolio Admin</h1>
-          <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:1.5rem;">Sign in with your administrator username and password.</p>
+          <span class="eyebrow" style="margin-bottom:0.75rem;">Private Area</span>
+          <h1>Admin Sign In</h1>
+          <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:1.5rem;">Enter your Admin ID and password to manage messages and photos.</p>
           <form id="login-form" class="contact-form">
             <div class="field">
-              <label for="a-user">Admin ID / Email</label>
-              <input id="a-user" name="username" type="text" autocomplete="username" required />
+              <label for="a-user">Admin ID</label>
+              <input id="a-user" name="username" type="text" autocomplete="username" placeholder="Enter your Admin ID" required />
             </div>
             <div class="field">
               <label for="a-pass">Password</label>
-              <input id="a-pass" name="password" type="password" autocomplete="current-password" required />
+              <input id="a-pass" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required />
             </div>
-            <button class="btn btn-primary" type="submit">Sign In →</button>
-            <div class="admin-msg" id="login-msg">${esc(errMsg)}</div>
+            <button class="btn btn-primary" type="submit" id="login-submit">Sign In →</button>
+            <div class="admin-msg" id="login-msg" role="alert">${esc(errMsg)}</div>
           </form>
-          <p style="margin-top:1.5rem;font-size:0.78rem;color:var(--text-muted);"><a href="/">← Return to public portfolio</a></p>
+          <p style="margin-top:1.5rem;font-size:0.8rem;color:var(--text-muted);"><a href="/">← Back to portfolio</a></p>
         </div>
       </div>`;
+
     document.getElementById('login-form').addEventListener('submit', async (e) => {
       e.preventDefault();
       const msg = document.getElementById('login-msg');
-      msg.textContent = 'Signing in…';
+      const btn = document.getElementById('login-submit');
+      btn.disabled = true;
+      msg.textContent = 'Checking credentials…';
       try {
         const res = await api('/api/admin/auth/login', {
           method: 'POST',
@@ -112,150 +128,166 @@
             password: e.target.password.value
           })
         });
-        state.user = res.user;
+        state.signedIn = true;
         saveAuth(res.sessionToken, res.csrfToken);
-        await loadTabData();
+        await loadAll();
         renderShell();
       } catch (err) {
-        msg.textContent = err.message;
+        msg.textContent = err.message || 'Sign-in failed. Please check your ID and password.';
+      } finally {
+        btn.disabled = false;
       }
     });
   }
 
-  async function loadTabData() {
-    if (state.tab === 'gallery') {
-      const d = await api('/api/admin/gallery');
-      state.gallery = d.items || [];
-    } else if (state.tab === 'messages') {
-      const d = await api('/api/admin/messages');
-      state.messages = d.items || [];
-    } else if (state.tab === 'audit') {
-      const d = await api('/api/admin/audit');
-      state.audit = d.items || [];
-    } else if (state.tab === 'cms') {
-      const d = await api('/api/admin/cms');
-      state.cms = d.items || [];
-    }
+  async function loadAll() {
+    const [m, g, a] = await Promise.all([
+      api('/api/admin/messages').catch(() => ({ items: [] })),
+      api('/api/admin/gallery').catch(() => ({ items: [] })),
+      api('/api/admin/audit').catch(() => ({ items: [] }))
+    ]);
+    state.messages = m.items || [];
+    state.gallery = g.items || [];
+    state.activity = a.items || [];
   }
 
-  function renderGallery() {
+  function renderOverview() {
+    const recentMsgs = state.messages.slice(0, 3).map(m => `
+      <div class="admin-list-row">
+        <div><strong>${esc(m.name)}</strong> — ${esc(m.subject || 'New inquiry')}<br><span class="admin-sub">${esc(m.created_at)}</span></div>
+        <button class="btn btn-outline btn-sm" data-goto="messages" type="button">Open</button>
+      </div>`).join('');
+
+    return `
+      <div class="admin-stats">
+        <div class="admin-stat"><span>Messages</span><strong>${state.messages.length}</strong><button class="btn btn-outline btn-sm" data-goto="messages" type="button">View Inbox →</button></div>
+        <div class="admin-stat"><span>Photos</span><strong>${state.gallery.length}</strong><button class="btn btn-outline btn-sm" data-goto="photos" type="button">Manage Photos →</button></div>
+        <div class="admin-stat"><span>Recent Activity</span><strong>${state.activity.length}</strong><button class="btn btn-outline btn-sm" data-goto="activity" type="button">View Log →</button></div>
+      </div>
+      <div class="admin-panel">
+        <h2>Latest Messages</h2>
+        ${recentMsgs || '<p class="admin-sub">No messages yet. New messages from your Contact and Q&amp;A forms will appear here automatically.</p>'}
+      </div>
+      <div class="admin-panel">
+        <h2>How to Use This Panel</h2>
+        <ul class="admin-help">
+          <li><strong>Messages:</strong> Read and delete inquiries sent from your website's Contact or Q&amp;A forms.</li>
+          <li><strong>Photos:</strong> Upload travel or documentary photos. They are automatically compressed to fast WebP and shown in your Photography gallery.</li>
+          <li><strong>Activity:</strong> See recent sign-ins and changes in plain English.</li>
+          <li><strong>Password:</strong> Change your Admin password anytime.</li>
+        </ul>
+      </div>`;
+  }
+
+  function renderMessages() {
+    if (!state.messages.length) {
+      return `<div class="admin-panel"><h2>Inbox</h2><p class="admin-sub">Your inbox is empty.</p></div>`;
+    }
+    const rows = state.messages.map(m => `
+      <div class="admin-msg-card">
+        <div class="admin-msg-head">
+          <div><strong>${esc(m.name)}</strong> <span class="admin-sub">(${esc(m.email)})</span></div>
+          <span class="admin-sub">${esc(m.created_at)}</span>
+        </div>
+        <div style="font-weight:500;margin-block:0.35rem;">${esc(m.subject || 'Portfolio inquiry')}</div>
+        <p style="color:var(--text-secondary);font-size:0.92rem;line-height:1.6;">${esc(m.message)}</p>
+        <div style="margin-top:0.75rem;display:flex;gap:0.5rem;">
+          <a class="btn btn-outline btn-sm" href="mailto:${esc(m.email)}">Reply by Email</a>
+          <button class="btn-danger" data-del-msg="${m.id}" type="button">Delete</button>
+        </div>
+      </div>`).join('');
+    return `<div class="admin-panel"><h2>Inbox (${state.messages.length})</h2>${rows}</div>`;
+  }
+
+  function renderPhotos() {
     const cards = state.gallery.map(item => `
       <div class="admin-gallery-card">
-        <img src="${esc(item.thumbUrl || item.url)}" alt="${esc(item.alt?.en || '')}" />
+        <img src="${esc(item.thumbUrl || item.url)}" alt="${esc(item.alt?.en || 'Gallery photo')}" />
         <div class="admin-gallery-meta">
-          <strong>${esc(item.caption?.en || '(No caption)')}</strong>
-          <span style="color:var(--text-muted);font-family:var(--font-mono);font-size:0.68rem;">Order: ${item.sortOrder} · ${item.published ? 'Published' : 'Hidden'}</span>
-          <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.25rem;">
-            <button class="btn btn-outline btn-sm" data-toggle-pub="${esc(item.id)}" data-pub="${item.published ? '0' : '1'}">${item.published ? 'Hide' : 'Publish'}</button>
-            <button class="btn-danger" data-del-gallery="${esc(item.id)}">Delete</button>
+          <strong>${esc(item.caption?.en || 'Untitled photo')}</strong>
+          <span class="admin-sub">${item.published ? 'Visible on site' : 'Hidden from site'}</span>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.35rem;">
+            <button class="btn btn-outline btn-sm" data-toggle-pub="${esc(item.id)}" data-pub="${item.published ? '0' : '1'}" type="button">${item.published ? 'Hide' : 'Show'}</button>
+            <button class="btn-danger" data-del-gallery="${esc(item.id)}" type="button">Delete</button>
           </div>
         </div>
       </div>`).join('');
 
     return `
       <div class="admin-panel">
-        <h2>Upload Photograph (Automatic WebP Optimization)</h2>
-        <form id="upload-form" class="contact-form">
+        <h2>Add a Photo</h2>
+        <p class="admin-sub" style="margin-bottom:1.1rem;">Choose any JPG, PNG, or WebP photo. It is automatically resized and optimized before uploading.</p>
+        <form id="upload-form" class="contact-form" style="max-width:600px;">
           <div class="field">
-            <label for="g-file">Image (JPEG / PNG / WebP — max 10 MB)</label>
+            <label for="g-file">Select Photo</label>
             <input id="g-file" name="image" type="file" accept="image/jpeg,image/png,image/webp" required />
           </div>
-          <div class="field-row">
-            <div class="field"><label for="g-alt-en">Alt Text (EN)</label><input id="g-alt-en" name="alt_en" type="text" required /></div>
-            <div class="field"><label for="g-order">Sort Order</label><input id="g-order" name="sort_order" type="number" value="0" /></div>
+          <div class="field">
+            <label for="g-cap">Short Title / Caption</label>
+            <input id="g-cap" name="caption_en" type="text" placeholder="e.g. Evening in Dhaka" required />
           </div>
-          <div class="field-row">
-            <div class="field"><label for="g-cap-en">Caption (EN)</label><input id="g-cap-en" name="caption_en" type="text" /></div>
-            <div class="field"><label for="g-cap-de">Caption (DE)</label><input id="g-cap-de" name="caption_de" type="text" /></div>
-          </div>
-          <div class="field"><label for="g-cap-bn">Caption (BN)</label><input id="g-cap-bn" name="caption_bn" type="text" /></div>
           <div style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap;">
-            <button class="btn btn-primary btn-sm" type="submit">Optimize &amp; Upload</button>
+            <button class="btn btn-primary btn-sm" type="submit">Upload Photo</button>
             <span class="admin-msg" id="upload-msg"></span>
           </div>
         </form>
       </div>
       <div class="admin-panel">
-        <h2>Gallery Items (${state.gallery.length})</h2>
-        ${state.gallery.length ? `<div class="admin-grid">${cards}</div>` : '<p style="color:var(--text-secondary);">No photographs uploaded yet.</p>'}
+        <h2>Your Gallery (${state.gallery.length})</h2>
+        ${state.gallery.length ? `<div class="admin-grid">${cards}</div>` : '<p class="admin-sub">No photos uploaded yet.</p>'}
       </div>`;
   }
 
-  function renderCms() {
-    const existing = state.cms.map(c => `
-      <div style="padding:0.75rem 0;border-bottom:1px solid var(--border-hairline);display:flex;justify-content:space-between;align-items:center;gap:1rem;">
-        <div><strong>${esc(c.key)}</strong><br><span style="font-size:0.76rem;color:var(--text-muted);">Updated: ${esc(c.updatedAt)}</span></div>
-        <button class="btn btn-outline btn-sm" data-edit-cms="${esc(c.key)}">Load JSON</button>
+  function renderActivity() {
+    const rows = state.activity.slice(0, 40).map(a => `
+      <div class="admin-list-row">
+        <div><strong>${esc(friendlyAction(a.action))}</strong></div>
+        <span class="admin-sub">${esc(a.created_at)}</span>
       </div>`).join('');
+    return `<div class="admin-panel"><h2>Recent Activity</h2>${rows || '<p class="admin-sub">No activity recorded yet.</p>'}</div>`;
+  }
+
+  function renderPassword() {
     return `
       <div class="admin-panel">
-        <h2>Manage CMS Sections</h2>
-        <p style="color:var(--text-secondary);font-size:0.88rem;margin-bottom:1rem;">Store structured JSON overrides for <code>about</code>, <code>projects</code>, <code>experience</code>, <code>education</code>, <code>certificates</code>, <code>capabilities</code>, <code>contact</code>, or <code>seo</code>.</p>
-        <form id="cms-form" class="contact-form">
-          <div class="field"><label for="cms-key">Section Key</label><input id="cms-key" name="key" type="text" placeholder="e.g. seo" required /></div>
-          <div class="field"><label for="cms-json">Payload JSON</label><textarea id="cms-json" name="payload" style="font-family:var(--font-mono);font-size:0.82rem;min-height:200px;" placeholder='{"title":"..."}' required></textarea></div>
-          <div style="display:flex;gap:1rem;align-items:center;"><button class="btn btn-primary btn-sm" type="submit">Save Section</button><span class="admin-msg" id="cms-msg"></span></div>
+        <h2>Change Password</h2>
+        <p class="admin-sub" style="margin-bottom:1.25rem;">Use at least 12 characters. Changing your password signs out any other open sessions.</p>
+        <form id="pw-form" class="contact-form" style="max-width:420px;">
+          <div class="field"><label for="pw-cur">Current Password</label><input id="pw-cur" name="currentPassword" type="password" required /></div>
+          <div class="field"><label for="pw-new">New Password</label><input id="pw-new" name="newPassword" type="password" minlength="12" required /></div>
+          <div style="display:flex;gap:1rem;align-items:center;">
+            <button class="btn btn-primary btn-sm" type="submit">Save New Password</button>
+            <span class="admin-msg" id="pw-msg"></span>
+          </div>
         </form>
-      </div>
-      <div class="admin-panel"><h2>Saved Sections (${state.cms.length})</h2>${existing || '<p style="color:var(--text-secondary);">Using static verified baseline until overrides are saved.</p>'}</div>`;
-  }
-
-  function renderMessages() {
-    if (!state.messages.length) return `<div class="admin-panel"><h2>Contact Messages</h2><p style="color:var(--text-secondary);">No messages yet.</p></div>`;
-    const rows = state.messages.map(m => `<tr>
-      <td style="white-space:nowrap;">${esc(m.created_at)}</td>
-      <td><strong>${esc(m.name)}</strong><br><span style="color:var(--text-muted);">${esc(m.email)}</span></td>
-      <td><strong>${esc(m.subject || '—')}</strong><br>${esc(m.message)}</td>
-      <td><button class="btn-danger" data-del-msg="${m.id}">Delete</button></td>
-    </tr>`).join('');
-    return `<div class="admin-panel"><h2>Contact Messages (${state.messages.length})</h2><div class="table-scroll"><table class="admin-table"><thead><tr><th>Date</th><th>From</th><th>Message</th><th>Action</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
-  }
-
-  function renderAudit() {
-    const rows = state.audit.map(a => `<tr>
-      <td style="white-space:nowrap;font-family:var(--font-mono);font-size:0.74rem;">${esc(a.created_at)}</td>
-      <td>${esc(a.username || '—')}</td>
-      <td><code>${esc(a.action)}</code></td>
-      <td>${esc(a.entity_type || '')} ${esc(a.entity_id || '')} ${esc(a.summary || '')}</td>
-    </tr>`).join('');
-    return `<div class="admin-panel"><h2>Security &amp; Audit Log</h2><div class="table-scroll"><table class="admin-table"><thead><tr><th>Time</th><th>User</th><th>Action</th><th>Details</th></tr></thead><tbody>${rows || '<tr><td colspan="4">No entries.</td></tr>'}</tbody></table></div></div>`;
-  }
-
-  function renderSecurity() {
-    return `<div class="admin-panel">
-      <h2>Change Administrator Password</h2>
-      <p style="color:var(--text-secondary);font-size:0.88rem;margin-bottom:1.25rem;">Minimum 12 characters. Changing your password revokes all other active sessions.</p>
-      <form id="pw-form" class="contact-form" style="max-width:440px;">
-        <div class="field"><label for="pw-cur">Current Password</label><input id="pw-cur" name="currentPassword" type="password" required /></div>
-        <div class="field"><label for="pw-new">New Password</label><input id="pw-new" name="newPassword" type="password" minlength="12" required /></div>
-        <div style="display:flex;gap:1rem;align-items:center;"><button class="btn btn-primary btn-sm" type="submit">Update Password</button><span class="admin-msg" id="pw-msg"></span></div>
-      </form>
-    </div>`;
+      </div>`;
   }
 
   function renderShell() {
-    const mustWarn = state.user?.mustChangePassword ? `<div class="admin-alert">Security notice: Please change your initial password in the <strong>Security</strong> tab before finishing setup.</div>` : '';
-    const tabHtml = state.tab === 'gallery' ? renderGallery()
-      : state.tab === 'cms' ? renderCms()
+    const content = state.tab === 'overview' ? renderOverview()
       : state.tab === 'messages' ? renderMessages()
-      : state.tab === 'audit' ? renderAudit()
-      : renderSecurity();
+      : state.tab === 'photos' ? renderPhotos()
+      : state.tab === 'activity' ? renderActivity()
+      : renderPassword();
 
     root.innerHTML = `
       <div class="admin-shell">
         <header class="admin-topbar">
-          <div><strong>Portfolio Admin</strong> <span style="color:var(--text-muted);font-family:var(--font-mono);font-size:0.72rem;margin-left:0.5rem;">${esc(state.user?.username)}</span></div>
+          <div style="display:flex;align-items:center;gap:0.65rem;">
+            <strong>Portfolio Admin</strong>
+            <span class="admin-pill">Signed In</span>
+          </div>
           <div style="display:flex;gap:0.6rem;align-items:center;">
-            <a class="btn btn-outline btn-sm" href="/" target="_blank" rel="noopener">View Site ↗</a>
-            <button class="btn btn-outline btn-sm" id="logout-btn" type="button">Logout</button>
+            <a class="btn btn-outline btn-sm" href="/" target="_blank" rel="noopener">View Website ↗</a>
+            <button class="btn btn-outline btn-sm" id="logout-btn" type="button">Sign Out</button>
           </div>
         </header>
-        <nav class="admin-nav">
-          ${[['gallery','Gallery'], ['cms','CMS Content'], ['messages','Messages'], ['audit','Audit Log'], ['security','Security']].map(
-            ([k, label]) => `<button class="admin-tab${state.tab === k ? ' active' : ''}" data-tab="${k}" type="button">${label}</button>`
+        <nav class="admin-nav" aria-label="Admin navigation">
+          ${[['overview','Overview'],['messages',`Messages (${state.messages.length})`],['photos',`Photos (${state.gallery.length})`],['activity','Activity'],['password','Password']].map(
+            ([k, label]) => `<button class="admin-tab${state.tab === k ? ' active' : ''}" data-tab="${k}" type="button">${esc(label)}</button>`
           ).join('')}
         </nav>
-        <main class="admin-main">${mustWarn}${tabHtml}</main>
+        <main class="admin-main">${content}</main>
       </div>`;
 
     document.getElementById('logout-btn').addEventListener('click', async () => {
@@ -265,9 +297,24 @@
     });
 
     root.querySelectorAll('[data-tab]').forEach(btn => {
-      btn.addEventListener('click', async () => {
+      btn.addEventListener('click', () => {
         state.tab = btn.getAttribute('data-tab');
-        try { await loadTabData(); } catch (_) {}
+        renderShell();
+      });
+    });
+
+    root.querySelectorAll('[data-goto]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.tab = btn.getAttribute('data-goto');
+        renderShell();
+      });
+    });
+
+    root.querySelectorAll('[data-del-msg]').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        if (!window.confirm('Delete this message permanently?')) return;
+        await api(`/api/admin/messages/${encodeURIComponent(btn.getAttribute('data-del-msg'))}`, { method: 'DELETE' });
+        await loadAll();
         renderShell();
       });
     });
@@ -279,18 +326,17 @@
         const msg = document.getElementById('upload-msg');
         const raw = uploadForm.image.files[0];
         if (!raw) return;
-        msg.textContent = 'Optimizing to WebP…';
+        msg.textContent = 'Optimizing & uploading…';
         try {
           const webp = await convertToWebP(raw, 1600, 0.84);
+          const cap = uploadForm.caption_en.value.trim();
           const fd = new FormData();
           fd.append('image', webp);
-          fd.append('alt_en', uploadForm.alt_en.value.trim());
-          fd.append('caption_en', uploadForm.caption_en.value.trim());
-          fd.append('caption_de', uploadForm.caption_de.value.trim());
-          fd.append('caption_bn', uploadForm.caption_bn.value.trim());
-          fd.append('sort_order', uploadForm.sort_order.value || '0');
+          fd.append('alt_en', cap);
+          fd.append('caption_en', cap);
+          fd.append('sort_order', '0');
           await api('/api/admin/gallery/upload', { method: 'POST', body: fd });
-          await loadTabData();
+          await loadAll();
           renderShell();
         } catch (err) {
           msg.textContent = err.message;
@@ -307,58 +353,19 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ published })
         });
-        await loadTabData();
+        await loadAll();
         renderShell();
       });
     });
 
     root.querySelectorAll('[data-del-gallery]').forEach(btn => {
       btn.addEventListener('click', async () => {
-        if (!window.confirm('Delete this photograph from the gallery and storage?')) return;
+        if (!window.confirm('Delete this photo from your gallery?')) return;
         await api(`/api/admin/gallery/${encodeURIComponent(btn.getAttribute('data-del-gallery'))}`, { method: 'DELETE' });
-        await loadTabData();
+        await loadAll();
         renderShell();
       });
     });
-
-    root.querySelectorAll('[data-del-msg]').forEach(btn => {
-      btn.addEventListener('click', async () => {
-        if (!window.confirm('Delete this message?')) return;
-        await api(`/api/admin/messages/${encodeURIComponent(btn.getAttribute('data-del-msg'))}`, { method: 'DELETE' });
-        await loadTabData();
-        renderShell();
-      });
-    });
-
-    const cmsForm = document.getElementById('cms-form');
-    if (cmsForm) {
-      root.querySelectorAll('[data-edit-cms]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const item = state.cms.find(c => c.key === btn.getAttribute('data-edit-cms'));
-          if (item) {
-            cmsForm.key.value = item.key;
-            cmsForm.payload.value = JSON.stringify(item.payload, null, 2);
-          }
-        });
-      });
-      cmsForm.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const msg = document.getElementById('cms-msg');
-        try {
-          const payload = JSON.parse(cmsForm.payload.value);
-          await api(`/api/admin/cms/${encodeURIComponent(cmsForm.key.value.trim())}`, {
-            method: 'PUT',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ payload })
-          });
-          msg.textContent = 'Saved.';
-          await loadTabData();
-          renderShell();
-        } catch (err) {
-          msg.textContent = err.message;
-        }
-      });
-    }
 
     const pwForm = document.getElementById('pw-form');
     if (pwForm) {
@@ -374,8 +381,7 @@
               newPassword: pwForm.newPassword.value
             })
           });
-          state.user.mustChangePassword = false;
-          msg.textContent = 'Password updated securely.';
+          msg.textContent = 'Password updated successfully.';
           pwForm.reset();
         } catch (err) {
           msg.textContent = err.message;
@@ -391,9 +397,9 @@
     }
     try {
       const me = await api('/api/admin/me');
-      state.user = me.user;
+      state.signedIn = true;
       saveAuth(state.sessionToken, me.csrfToken);
-      await loadTabData();
+      await loadAll();
       renderShell();
     } catch (_) {
       clearAuth();
