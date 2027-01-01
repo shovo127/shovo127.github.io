@@ -4,7 +4,32 @@
 
   const root = document.getElementById('admin-app');
   const apiBase = document.body.getAttribute('data-api-base') || '';
-  let state = { user: null, csrfToken: '', tab: 'gallery', gallery: [], messages: [], audit: [], cms: [] };
+  const TOKEN_KEY = 'shovo_admin_token';
+  const CSRF_KEY = 'shovo_admin_csrf';
+  let state = {
+    user: null,
+    csrfToken: sessionStorage.getItem(CSRF_KEY) || '',
+    sessionToken: sessionStorage.getItem(TOKEN_KEY) || '',
+    tab: 'gallery',
+    gallery: [],
+    messages: [],
+    audit: [],
+    cms: []
+  };
+
+  function saveAuth(token, csrf) {
+    state.sessionToken = token || '';
+    state.csrfToken = csrf || '';
+    if (token) sessionStorage.setItem(TOKEN_KEY, token);
+    else sessionStorage.removeItem(TOKEN_KEY);
+    if (csrf) sessionStorage.setItem(CSRF_KEY, csrf);
+    else sessionStorage.removeItem(CSRF_KEY);
+  }
+
+  function clearAuth() {
+    state.user = null;
+    saveAuth('', '');
+  }
 
   function esc(s) {
     return String(s || '').replace(/[&<>"']/g, ch => ({
@@ -14,6 +39,9 @@
 
   async function api(path, opts = {}) {
     const headers = new Headers(opts.headers || {});
+    if (state.sessionToken) {
+      headers.set('Authorization', `Bearer ${state.sessionToken}`);
+    }
     if (opts.method && opts.method !== 'GET' && state.csrfToken) {
       headers.set('X-CSRF-Token', state.csrfToken);
     }
@@ -58,8 +86,8 @@
           <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:1.5rem;">Sign in with your administrator username and password.</p>
           <form id="login-form" class="contact-form">
             <div class="field">
-              <label for="a-user">Username</label>
-              <input id="a-user" name="username" type="text" autocomplete="username" required />
+              <label for="a-user">Admin ID / Email</label>
+              <input id="a-user" name="username" type="text" autocomplete="username" placeholder="tshovo127@gmail.com" required />
             </div>
             <div class="field">
               <label for="a-pass">Password</label>
@@ -85,7 +113,7 @@
           })
         });
         state.user = res.user;
-        state.csrfToken = res.csrfToken;
+        saveAuth(res.sessionToken, res.csrfToken);
         await loadTabData();
         renderShell();
       } catch (err) {
@@ -232,7 +260,7 @@
 
     document.getElementById('logout-btn').addEventListener('click', async () => {
       try { await api('/api/admin/auth/logout', { method: 'POST' }); } catch (_) {}
-      state.user = null; state.csrfToken = '';
+      clearAuth();
       renderLogin();
     });
 
@@ -357,13 +385,18 @@
   }
 
   async function init() {
+    if (!state.sessionToken) {
+      renderLogin();
+      return;
+    }
     try {
       const me = await api('/api/admin/me');
       state.user = me.user;
-      state.csrfToken = me.csrfToken;
+      saveAuth(state.sessionToken, me.csrfToken);
       await loadTabData();
       renderShell();
     } catch (_) {
+      clearAuth();
       renderLogin();
     }
   }
