@@ -87,7 +87,7 @@
           <form id="login-form" class="contact-form">
             <div class="field">
               <label for="a-user">Admin ID / Email</label>
-              <input id="a-user" name="username" type="text" autocomplete="username" placeholder="tshovo127@gmail.com" required />
+              <input id="a-user" name="username" type="text" autocomplete="username" required />
             </div>
             <div class="field">
               <label for="a-pass">Password</label>
