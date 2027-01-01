@@ -101,6 +101,10 @@ img, picture, svg {
   max-width: 100%;
 }
 
+img {
+  height: auto;
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -279,6 +283,59 @@ html[lang="bn"] .section-title em {
   height: 28px;
   flex-shrink: 0;
 }
+
+/* Subtle refined logo pulse / blink system */
+@keyframes logo-breathe {
+  0%, 100% { opacity: 1; filter: brightness(1); }
+  50% { opacity: 0.72; filter: brightness(1.16); }
+}
+
+@keyframes dot-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.42; transform: scale(0.86); }
+}
+
+.logo-pulse {
+  animation: logo-breathe 4.4s ease-in-out infinite;
+}
+
+.pulse-dot {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: dot-pulse 3.4s ease-in-out infinite;
+}
+
+.live-pulse,
+.pulse-dot-inline {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-warm);
+  margin-right: 0.45rem;
+  flex-shrink: 0;
+  vertical-align: middle;
+  animation: dot-pulse 3.2s ease-in-out infinite;
+}
+
+.pulse-dot-inline {
+  background: var(--accent);
+  animation-delay: 0.9s;
+}
+
+/* Hero staggered entrance (no waiting / no loading screen) */
+@keyframes hero-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-enter {
+  animation: hero-rise 680ms var(--ease-out) both;
+}
+.hero-enter-1 { animation-delay: 40ms; }
+.hero-enter-2 { animation-delay: 110ms; }
+.hero-enter-3 { animation-delay: 190ms; }
+.hero-enter-4 { animation-delay: 260ms; }
 
 .primary-nav {
   display: none;
@@ -554,22 +611,34 @@ html[lang="bn"] .hero-title .serif-line {
 
 .portrait-frame {
   position: relative;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 3 / 4;
+  width: 100%;
   overflow: hidden;
   background: var(--bg-surface);
   border: 1px solid var(--border-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portrait-frame picture {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .portrait-frame img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 18%;
-  transition: transform 900ms var(--ease-out);
+  object-fit: contain;
+  object-position: center center;
+  transition: transform 800ms var(--ease-out);
 }
 
 .portrait-frame:hover img {
-  transform: scale(1.025);
+  transform: scale(1.015);
 }
 
 .portrait-caption {
@@ -696,15 +765,18 @@ main {
   border: 1px solid var(--border-hairline);
   background: var(--bg-surface);
   overflow: hidden;
-  max-width: 380px;
+  width: 100%;
+  max-width: 390px;
   justify-self: start;
 }
 
 .about-secondary-photo img {
   width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  object-position: center top;
+  height: auto;
+  aspect-ratio: 864 / 1184;
+  object-fit: contain;
+  object-position: center center;
+  background: #0d0e11;
 }
 
 .photo-note {
@@ -839,23 +911,124 @@ main {
   aspect-ratio: 16 / 10;
   overflow: hidden;
   background: #0d0e11;
+  border-bottom: 1px solid var(--border-hairline);
 }
 
 .project-card.featured .project-media {
   aspect-ratio: 16 / 10;
-  height: 100%;
+  border-bottom: none;
+  border-right: 1px solid var(--border-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem;
 }
 
-.project-media img {
+@media (max-width: 859px) {
+  .project-card.featured .project-media {
+    border-right: none;
+    border-bottom: 1px solid var(--border-hairline);
+  }
+}
+
+.project-media.screenshot-frame img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  transition: transform 700ms var(--ease-out);
+  object-fit: contain;
+  object-position: center center;
+  transition: transform 650ms var(--ease-out);
 }
 
-.project-card:hover .project-media img {
-  transform: scale(1.03);
+.project-card:hover .project-media.screenshot-frame img {
+  transform: scale(1.015);
+}
+
+/* Editorial Repository Specification Plate (Replaces generic AI artwork) */
+.spec-plate {
+  background: linear-gradient(155deg, var(--bg-elevated) 0%, var(--bg-canvas) 100%);
+  padding: clamp(1.35rem, 2.6vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.spec-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, var(--border-hairline) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border-hairline) 1px, transparent 1px);
+  background-size: 36px 36px;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.spec-top,
+.spec-repo,
+.spec-metrics,
+.spec-footnote {
+  position: relative;
+  z-index: 1;
+}
+
+.spec-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.spec-index {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 4vw, 3.3rem);
+  line-height: 0.9;
+  color: var(--accent-warm);
+  opacity: 0.92;
+}
+
+.spec-lang {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.6rem;
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  background: var(--bg-canvas);
+}
+
+.spec-repo {
+  font-family: var(--font-mono);
+  font-size: clamp(0.76rem, 1.1vw, 0.9rem);
+  color: var(--text-primary);
+  word-break: break-word;
+  margin-block: 0.9rem 0.6rem;
+  display: flex;
+  align-items: center;
+}
+
+.spec-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.spec-metric {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  padding: 0.22rem 0.55rem;
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+}
+
+.spec-footnote {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-top: 0.75rem;
 }
 
 .media-badge {
@@ -1110,14 +1283,15 @@ main {
 .community-media {
   border: 1px solid var(--border-hairline);
   overflow: hidden;
-  background: var(--bg-surface);
+  background: #0d0e11;
 }
 
 .community-media img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: top center;
+  object-fit: contain;
+  object-position: center center;
 }
 
 .status-notice {
@@ -1434,14 +1608,14 @@ main {
   margin-bottom: 0.85rem;
 }
 
-/* Scroll reveal animation */
-.reveal {
+/* Progressive enhancement: content stays visible if JS fails */
+html.js-ready .reveal {
   opacity: 0;
   transform: translateY(18px);
   transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out);
 }
 
-.reveal.visible {
+html.js-ready .reveal.visible {
   opacity: 1;
   transform: translateY(0);
 }

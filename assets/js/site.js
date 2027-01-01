@@ -5,6 +5,7 @@
    ============================================================================ */
 (function () {
   'use strict';
+  document.documentElement.classList.add('js-ready');
 
   const lang = document.documentElement.getAttribute('lang') || 'en';
   const apiBase = document.body.getAttribute('data-api-base') || '';
@@ -82,8 +83,15 @@
     drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setDrawer(false)));
   }
 
-  /* ---- Scroll Reveal Observer ---- */
+  /* ---- Scroll Reveal Observer (safe for rapid scrolling) ---- */
   const reveals = document.querySelectorAll('.reveal');
+  function revealInView() {
+    const vh = window.innerHeight || 900;
+    reveals.forEach(el => {
+      if (el.classList.contains('visible')) return;
+      if (el.getBoundingClientRect().top < vh + 120) el.classList.add('visible');
+    });
+  }
   if (prefersReduced || !('IntersectionObserver' in window)) {
     reveals.forEach(el => el.classList.add('visible'));
   } else {
@@ -94,8 +102,10 @@
           io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
     reveals.forEach(el => io.observe(el));
+    revealInView();
+    window.addEventListener('scroll', revealInView, { passive: true });
   }
 
   /* ---- Marquee Pause Button Support ---- */
@@ -133,14 +143,23 @@
     const cs = p.caseStudy || {};
     const features = (cs.features && (cs.features[lang] || cs.features.en)) || [];
     modalTitle.textContent = p.title;
-    const visualNote = p.isConceptual ? labels.visualNoteConcept : labels.visualNoteReal;
+    const isScreenshot = p.visualType === 'screenshot' && p.image;
+    const visualNote = isScreenshot ? labels.visualNoteReal : labels.visualNoteSpec;
     const linksHtml = [
       p.liveUrl ? `<a class="btn btn-primary" href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml((portfolioData.ui[lang]?.projects?.liveLink) || 'Live Site')} ↗</a>` : '',
       p.repoUrl ? `<a class="btn btn-outline" href="${escapeHtml(p.repoUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml((portfolioData.ui[lang]?.projects?.repoLink) || 'Repository')} ↗</a>` : ''
     ].filter(Boolean).join('');
+    const heroVisualHtml = isScreenshot
+      ? `<img class="modal-hero-img" style="object-fit:contain;background:#0d0e11;" src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" />`
+      : `<div class="spec-plate" style="border:1px solid var(--border-hairline);margin-bottom:1.5rem;min-height:170px;">
+           <div class="spec-grid-bg" aria-hidden="true"></div>
+           <div class="spec-top"><span class="spec-index">${escapeHtml(p.spec?.index || '')}</span><span class="spec-lang">${escapeHtml(p.spec?.language || '')}</span></div>
+           <div class="spec-repo"><span class="pulse-dot-inline" aria-hidden="true"></span><span>${escapeHtml(p.spec?.repo || p.title)}</span></div>
+           <div class="spec-metrics">${(p.spec?.metrics || []).map(m => `<span class="spec-metric">${escapeHtml(m)}</span>`).join('')}</div>
+         </div>`;
 
     modalBody.innerHTML = `
-      <img class="modal-hero-img" src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" />
+      ${heroVisualHtml}
       <p class="eyebrow" style="margin-bottom:0.85rem;">${escapeHtml(visualNote)} · ${escapeHtml(pick(p.status))} · ${escapeHtml(p.year || '')}</p>
       <p style="font-size:1.08rem;color:var(--text-primary);margin-bottom:1.5rem;">${escapeHtml(pick(cs.overview) || pick(p.summary))}</p>
       <div class="case-grid">

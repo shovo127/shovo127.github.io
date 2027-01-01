@@ -2,10 +2,15 @@
   "meta": {
     "fullName": "Mohammed Thuhidul Islam Shovo",
     "shortName": "Shovo",
-    "location": {
+    "birthplace": {
       "en": "Chattogram, Bangladesh",
       "de": "Chattogram, Bangladesch",
       "bn": "চট্টগ্রাম, বাংলাদেশ"
+    },
+    "residence": {
+      "en": "Dhaka, Bangladesh",
+      "de": "Dhaka, Bangladesch",
+      "bn": "ঢাকা, বাংলাদেশ"
     },
     "siteUrl": "https://shovo127.github.io",
     "apiBaseUrl": "https://shovo-portfolio-api.shovo-d41.workers.dev",
@@ -16,16 +21,16 @@
   },
   "seo": {
     "en": {
-      "title": "Mohammed Thuhidul Islam Shovo — Automobile Technology, Design & AI Workflows",
-      "description": "Personal portfolio of Mohammed Thuhidul Islam Shovo (Chattogram, Bangladesh): Automobile Technology graduate, BMW aftersales internship, visual design, AI-assisted workflows, German TELC B1 (preparing B2), and verified projects."
+      "title": "Mohammed Thuhidul Islam Shovo — Based in Dhaka, Bangladesh",
+      "description": "Personal portfolio of Mohammed Thuhidul Islam Shovo — born in Chattogram and based in Dhaka, Bangladesh. Automobile Technology diploma, BMW aftersales internship (Dhaka), visual design, AI-assisted workflows, German TELC B1 (preparing B2), and verified projects."
     },
     "de": {
-      "title": "Mohammed Thuhidul Islam Shovo — Automobiltechnik, Design & KI-Workflows",
-      "description": "Persönliches Portfolio von Mohammed Thuhidul Islam Shovo (Chattogram, Bangladesch): Absolvent der Automobiltechnik, BMW-Aftersales-Praktikum, visuelles Design, KI-gestützte Workflows, Deutsch TELC B1 (in Vorbereitung auf B2) und verifizierte Projekte."
+      "title": "Mohammed Thuhidul Islam Shovo — Ansässig in Dhaka, Bangladesch",
+      "description": "Persönliches Portfolio von Mohammed Thuhidul Islam Shovo – geboren in Chattogram, wohnhaft in Dhaka, Bangladesch. Diplom in Automobiltechnik, BMW-Aftersales-Praktikum (Dhaka), visuelles Design, KI-gestützte Workflows, Deutsch TELC B1 (Ziel B2) und verifizierte Projekte."
     },
     "bn": {
-      "title": "মোহাম্মদ তৌহিদুল ইসলাম শুভ — অটোমোবাইল প্রযুক্তি, ডিজাইন ও এআই ওয়ার্কফ্লো",
-      "description": "মোহাম্মদ তৌহিদুল ইসলাম শুভ (চট্টগ্রাম, বাংলাদেশ)-এর ব্যক্তিগত পোর্টফোলিও: অটোমোবাইল টেকনোলজি ডিপ্লোমা, BMW আফটারসেলস ইন্টার্নশিপ, ভিজ্যুয়াল ডিজাইন, এআই-সহায়তা ওয়ার্কফ্লো, জার্মান TELC B1 (B2 প্রস্তুতি) এবং যাচাইকৃত প্রকল্পসমূহ।"
+      "title": "মোহাম্মদ তৌহিদুল ইসলাম শুভ — ঢাকা, বাংলাদেশ",
+      "description": "মোহাম্মদ তৌহিদুল ইসলাম শুভ-এর ব্যক্তিগত পোর্টফোলিও — জন্মস্থান চট্টগ্রাম, বর্তমান অবস্থান ঢাকা, বাংলাদেশ। অটোমোবাইল টেকনোলজি ডিপ্লোমা, BMW আফটারসেলস ইন্টার্নশিপ (ঢাকা), ভিজ্যুয়াল ডিজাইন, এআই-সহায়তা ওয়ার্কফ্লো, জার্মান TELC B1 (B2 প্রস্তুতি) এবং যাচাইকৃত প্রকল্পসমূহ।"
     }
   },
   "ui": {
@@ -43,40 +48,40 @@
         "contact": "Contact"
       },
       "hero": {
-        "eyebrow": "Chattogram, Bangladesh · Portfolio",
+        "eyebrow": "Based in Dhaka, Bangladesh",
         "titleLine1": "Mohammed Thuhidul",
         "titleLine2": "Islam Shovo",
         "subtitle": "Automobile Technology diploma graduate working across visual design, AI-assisted digital workflows, practical troubleshooting, and German-language learning initiatives.",
         "ctaPrimary": "Explore Projects",
         "ctaSecondary": "Get in Touch",
-        "portraitCaptionLeft": "Portrait · Original Photograph",
-        "portraitCaptionRight": "Chattogram / BD",
+        "portraitCaptionLeft": "Original Portrait · Uncropped",
+        "portraitCaptionRight": "Dhaka, Bangladesh",
         "marquee": [
+          "Based in Dhaka, Bangladesh",
           "Automobile Technology",
           "Visual Design",
           "AI-Assisted Workflows",
           "Digital Project Planning",
-          "BMW Aftersales Exposure",
+          "BMW Aftersales Internship",
           "German TELC B1 → B2",
-          "Community Engagement",
-          "Chattogram, Bangladesh"
+          "Community Engagement"
         ]
       },
       "about": {
         "eyebrow": "01 / Profile",
         "title": "Practical curiosity, <em>structured execution</em>",
         "paragraphs": [
-          "I am Mohammed Thuhidul Islam Shovo — known professionally as Shovo — an Automobile Technology diploma graduate from Chattogram, Bangladesh, focused on bringing clear visual thinking, practical technology tools, and disciplined documentation together.",
-          "My background combines structured technical exposure in BMW aftersales service, independent digital project creation such as Lerne Deutsch Mit Technologie, and ongoing community welfare participation through Friends Social Welfare Organization (FSWO) since 2019.",
-          "I am currently preparing for the TELC Deutsch B2 examination after passing TELC B1 (262/300), while continuously refining my work across visual communication, AI-assisted workflows, and multimedia storytelling."
+          "I am Mohammed Thuhidul Islam Shovo — known professionally as Shovo. Born in Chattogram, Bangladesh and currently based in Dhaka, Bangladesh, I bring together clear visual thinking, practical technology tools, and disciplined documentation.",
+          "My background combines structured technical exposure during my BMW aftersales service internship in Dhaka, independent digital project creation such as Lerne Deutsch Mit Technologie, and ongoing community welfare participation through Friends Social Welfare Organization (FSWO) since 2019.",
+          "After passing the TELC Deutsch B1 examination (262/300), I am currently preparing for TELC Deutsch B2 while continuing to refine my work across visual communication, AI-assisted workflows, and multimedia storytelling."
         ],
         "facts": [
-          { "label": "Based In", "value": "Chattogram, Bangladesh" },
+          { "label": "Based In", "value": "Dhaka, Bangladesh" },
+          { "label": "Born In", "value": "Chattogram, Bangladesh" },
           { "label": "Education", "value": "Diploma in Automobile Technology (2025)" },
-          { "label": "German", "value": "TELC B1 Passed (262/300) · Preparing B2" },
-          { "label": "Bengali", "value": "Native" }
+          { "label": "German", "value": "TELC B1 Passed (262/300) · Preparing B2" }
         ],
-        "studioCaption": "Editorial Studio Portrait"
+        "studioCaption": "Editorial Studio Portrait · Full Frame"
       },
       "skills": {
         "eyebrow": "02 / Capabilities",
@@ -87,7 +92,7 @@
       "projects": {
         "eyebrow": "03 / Selected Work",
         "title": "Evidence-backed <em>projects</em>",
-        "lead": "Every featured entry separates verified live functionality from conceptual artwork. Real screenshots mark live products; conceptual still images represent project themes only.",
+        "lead": "Genuine live captures represent shipped websites; repositories without public UI screenshots are presented with honest editorial specification plates — never fake mockups or generic AI artwork.",
         "viewCase": "Read Case Study",
         "liveLink": "Visit Live Site",
         "repoLink": "Public Repository",
@@ -100,8 +105,8 @@
           "contribution": "Actual Contribution",
           "status": "Current Status",
           "decisions": "Scope & Limitations",
-          "visualNoteReal": "Genuine live capture",
-          "visualNoteConcept": "Conceptual still illustration — not a product screenshot"
+          "visualNoteReal": "Genuine live capture · Uncropped",
+          "visualNoteSpec": "Editorial repository specification — no fabricated screenshot"
         }
       },
       "experience": {
@@ -134,7 +139,7 @@
           "Blood Donation"
         ],
         "visitSite": "Visit FSWO Website",
-        "photoLabel": "Genuine live capture · fswo-bd.social"
+        "photoLabel": "Genuine live capture · fswo-bd.social (Full Width)"
       },
       "gallery": {
         "eyebrow": "08 / Visual Journal",
@@ -155,7 +160,8 @@
         "sending": "Sending…",
         "sent": "Thank you — your message was saved securely.",
         "error": "Unable to send right now. Please connect via LinkedIn or GitHub.",
-        "profiles": "Verified Profiles"
+        "profiles": "Verified Profiles",
+        "locationLine": "Based in Dhaka, Bangladesh · Born in Chattogram, Bangladesh"
       },
       "footer": {
         "rights": "All rights reserved.",
@@ -178,40 +184,40 @@
         "contact": "Kontakt"
       },
       "hero": {
-        "eyebrow": "Chattogram, Bangladesch · Portfolio",
+        "eyebrow": "Ansässig in Dhaka, Bangladesch",
         "titleLine1": "Mohammed Thuhidul",
         "titleLine2": "Islam Shovo",
         "subtitle": "Absolvent der Automobiltechnik mit Schwerpunkt auf visuellem Design, KI-gestützten digitalen Workflows, praktischer Fehleranalyse und Deutsch-Lerninitiativen.",
         "ctaPrimary": "Projekte ansehen",
         "ctaSecondary": "Kontakt aufnehmen",
-        "portraitCaptionLeft": "Porträt · Originalaufnahme",
-        "portraitCaptionRight": "Chattogram / BD",
+        "portraitCaptionLeft": "Originalporträt · Ungeschnitten",
+        "portraitCaptionRight": "Dhaka, Bangladesch",
         "marquee": [
+          "Ansässig in Dhaka, Bangladesch",
           "Automobiltechnik",
           "Visuelles Design",
           "KI-gestützte Workflows",
           "Digitale Projektplanung",
-          "BMW Aftersales-Einblick",
+          "BMW Aftersales-Praktikum",
           "Deutsch TELC B1 → B2",
-          "Gesellschaftliches Engagement",
-          "Chattogram, Bangladesch"
+          "Gesellschaftliches Engagement"
         ]
       },
       "about": {
         "eyebrow": "01 / Profil",
         "title": "Praktische Neugier, <em>strukturierte Umsetzung</em>",
         "paragraphs": [
-          "Ich bin Mohammed Thuhidul Islam Shovo – bekannt als Shovo – Absolvent eines Diploms in Automobiltechnik aus Chattogram, Bangladesch. Mein Fokus liegt auf klarer visueller Kommunikation, praxisorientierten digitalen Werkzeugen und sauberer Dokumentation.",
-          "Mein Hintergrund verbindet strukturierte Einblicke im BMW-Aftersales-Service, eigenständige digitale Projekte wie Lerne Deutsch Mit Technologie sowie kontinuierliches soziales Engagement bei der Friends Social Welfare Organization (FSWO) seit 2019.",
+          "Ich bin Mohammed Thuhidul Islam Shovo – bekannt als Shovo. Geboren in Chattogram, Bangladesch und derzeit ansässig in Dhaka, Bangladesch, verbinde ich klare visuelle Kommunikation, praxisorientierte digitale Werkzeuge und saubere Dokumentation.",
+          "Mein Hintergrund vereint strukturierte Einblicke während meines BMW-Aftersales-Praktikums in Dhaka, eigenständige digitale Projekte wie Lerne Deutsch Mit Technologie sowie kontinuierliches soziales Engagement bei der Friends Social Welfare Organization (FSWO) seit 2019.",
           "Nach bestandener TELC-B1-Prüfung (262/300) bereite ich mich derzeit gezielt auf TELC Deutsch B2 vor und entwickle meine Arbeit in den Bereichen visuelles Design, KI-gestützte Workflows und multimediale Gestaltung weiter."
         ],
         "facts": [
-          { "label": "Standort", "value": "Chattogram, Bangladesch" },
+          { "label": "Wohnhaft in", "value": "Dhaka, Bangladesch" },
+          { "label": "Geboren in", "value": "Chattogram, Bangladesch" },
           { "label": "Ausbildung", "value": "Diplom in Automobiltechnik (2025)" },
-          { "label": "Deutsch", "value": "TELC B1 bestanden (262/300) · Ziel B2" },
-          { "label": "Bengalisch", "value": "Muttersprache" }
+          { "label": "Deutsch", "value": "TELC B1 bestanden (262/300) · Ziel B2" }
         ],
-        "studioCaption": "Redaktionelles Studioporträt"
+        "studioCaption": "Redaktionelles Studioporträt · Vollbild"
       },
       "skills": {
         "eyebrow": "02 / Kompetenzen",
@@ -222,7 +228,7 @@
       "projects": {
         "eyebrow": "03 / Ausgewählte Arbeiten",
         "title": "Belegte <em>Projekte</em>",
-        "lead": "Jeder Eintrag trennt verifizierte Live-Funktionen klar von konzeptioneller Grafik. Echte Screenshots zeigen reale Produkte; konzeptionelle Still-Illustrationen stehen ausschließlich für das Projektthema.",
+        "lead": "Echte Live-Aufnahmen zeigen aktive Websites; Repositories ohne öffentliche UI-Screenshots werden mit sachlichen Spezifikationskarten dargestellt – ohne erfundene Mockups oder KI-Grafiken.",
         "viewCase": "Fallstudie öffnen",
         "liveLink": "Live-Seite besuchen",
         "repoLink": "Öffentliches Repository",
@@ -235,8 +241,8 @@
           "contribution": "Tatsächlicher Beitrag",
           "status": "Aktueller Status",
           "decisions": "Umfang & Grenzen",
-          "visualNoteReal": "Echte Live-Aufnahme",
-          "visualNoteConcept": "Konzeptionelle Illustration – kein Produkt-Screenshot"
+          "visualNoteReal": "Echte Live-Aufnahme · Ungeschnitten",
+          "visualNoteSpec": "Sachliche Repository-Spezifikation – kein erfundener Screenshot"
         }
       },
       "experience": {
@@ -269,7 +275,7 @@
           "Blutspende"
         ],
         "visitSite": "FSWO-Website öffnen",
-        "photoLabel": "Echte Live-Aufnahme · fswo-bd.social"
+        "photoLabel": "Echte Live-Aufnahme · fswo-bd.social (Vollbreite)"
       },
       "gallery": {
         "eyebrow": "08 / Bildjournal",
@@ -290,7 +296,8 @@
         "sending": "Wird gesendet…",
         "sent": "Vielen Dank – Ihre Nachricht wurde sicher gespeichert.",
         "error": "Senden derzeit nicht möglich. Bitte über LinkedIn oder GitHub kontaktieren.",
-        "profiles": "Verifizierte Profile"
+        "profiles": "Verifizierte Profile",
+        "locationLine": "Ansässig in Dhaka, Bangladesch · Geboren in Chattogram, Bangladesch"
       },
       "footer": {
         "rights": "Alle Rechte vorbehalten.",
@@ -313,40 +320,40 @@
         "contact": "যোগাযোগ"
       },
       "hero": {
-        "eyebrow": "চট্টগ্রাম, বাংলাদেশ · পোর্টফোলিও",
+        "eyebrow": "বর্তমান অবস্থান: ঢাকা, বাংলাদেশ",
         "titleLine1": "মোহাম্মদ তৌহিদুল",
         "titleLine2": "ইসলাম শুভ",
         "subtitle": "অটোমোবাইল টেকনোলজি ডিপ্লোমা গ্র্যাজুয়েট — ভিজ্যুয়াল ডিজাইন, এআই-সহায়তা ডিজিটাল ওয়ার্কফ্লো, ব্যবহারিক সমস্যা সমাধান এবং জার্মান ভাষা শিক্ষামূলক উদ্যোগে কাজ করছি।",
         "ctaPrimary": "প্রকল্প দেখুন",
         "ctaSecondary": "যোগাযোগ করুন",
-        "portraitCaptionLeft": "পোর্ট্রেট · মূল ছবি",
-        "portraitCaptionRight": "চট্টগ্রাম / বাংলা",
+        "portraitCaptionLeft": "মূল পোর্ট্রেট · পূর্ণ ফ্রেম",
+        "portraitCaptionRight": "ঢাকা, বাংলাদেশ",
         "marquee": [
+          "বর্তমান অবস্থান: ঢাকা, বাংলাদেশ",
           "অটোমোবাইল টেকনোলজি",
           "ভিজ্যুয়াল ডিজাইন",
           "এআই-সহায়তা ওয়ার্কফ্লো",
           "ডিজিটাল প্রজেক্ট প্ল্যানিং",
-          "BMW আফটারসেলস অভিজ্ঞতা",
+          "BMW আফটারসেলস ইন্টার্নশিপ",
           "জার্মান TELC B1 → B2",
-          "সামাজিক কার্যক্রম",
-          "চট্টগ্রাম, বাংলাদেশ"
+          "সামাজিক কার্যক্রম"
         ]
       },
       "about": {
         "eyebrow": "০১ / পরিচিতি",
         "title": "বাস্তব কৌতূহল, <em>গোছানো উপস্থাপনা</em>",
         "paragraphs": [
-          "আমি মোহাম্মদ তৌহিদুল ইসলাম শুভ — চট্টগ্রাম, বাংলাদেশ থেকে অটোমোবাইল টেকনোলজি ডিপ্লোমা সম্পন্ন করেছি। স্পষ্ট ভিজ্যুয়াল চিন্তা, কার্যকর ডিজিটাল টুল এবং নির্ভরযোগ্য ডকুমেন্টেশনের সমন্বয়ে কাজ করাই আমার লক্ষ্য।",
-          "আমার অভিজ্ঞতায় রয়েছে BMW আফটারসেলস সার্ভিসে সুশৃঙ্খল প্রযুক্তিগত প্রশিক্ষণ, Lerne Deutsch Mit Technologie-এর মতো স্বাধীন ডিজিটাল প্রকল্প এবং ২০১৯ সাল থেকে Friends Social Welfare Organization (FSWO)-এর মাধ্যমে সামাজিক কল্যাণমূলক কার্যক্রম।",
+          "আমি মোহাম্মদ তৌহিদুল ইসলাম শুভ। আমার জন্মস্থান চট্টগ্রাম, বাংলাদেশ এবং বর্তমানে আমি ঢাকা, বাংলাদেশে অবস্থান করছি। স্পষ্ট ভিজ্যুয়াল চিন্তা, কার্যকর ডিজিটাল টুল এবং নির্ভরযোগ্য ডকুমেন্টেশনের সমন্বয়ে কাজ করাই আমার লক্ষ্য।",
+          "আমার অভিজ্ঞতায় রয়েছে ঢাকায় BMW আফটারসেলস সার্ভিসে সুশৃঙ্খল প্রযুক্তিগত ইন্টার্নশিপ, Lerne Deutsch Mit Technologie-এর মতো স্বাধীন ডিজিটাল প্রকল্প এবং ২০১৯ সাল থেকে Friends Social Welfare Organization (FSWO)-এর মাধ্যমে সামাজিক কল্যাণমূলক কার্যক্রম।",
           "TELC Deutsch B1 (২৬২/৩০০) উত্তীর্ণ হওয়ার পর বর্তমানে আমি TELC B2 পরীক্ষার প্রস্তুতি নিচ্ছি এবং পাশাপাশি ভিজ্যুয়াল কমিউনিকেশন, এআই-সহায়তা ওয়ার্কফ্লো ও মাল্টিমিডিয়া কনটেন্ট নির্মাণে দক্ষতা বাড়াচ্ছি।"
         ],
         "facts": [
-          { "label": "অবস্থান", "value": "চট্টগ্রাম, বাংলাদেশ" },
+          { "label": "বর্তমান অবস্থান", "value": "ঢাকা, বাংলাদেশ" },
+          { "label": "জন্মস্থান", "value": "চট্টগ্রাম, বাংলাদেশ" },
           { "label": "শিক্ষা", "value": "ডিপ্লোমা ইন অটোমোবাইল টেকনোলজি (২০২৫)" },
-          { "label": "জার্মান ভাষা", "value": "TELC B1 উত্তীর্ণ (২৬২/৩০০) · B2 প্রস্তুতি" },
-          { "label": "বাংলা", "value": "মাতৃভাষা" }
+          { "label": "জার্মান ভাষা", "value": "TELC B1 উত্তীর্ণ (২৬২/৩০০) · B2 প্রস্তুতি" }
         ],
-        "studioCaption": "এডিটোরিয়াল স্টুডিও পোর্ট্রেট"
+        "studioCaption": "এডিটোরিয়াল স্টুডিও পোর্ট্রেট · পূর্ণ ফ্রেম"
       },
       "skills": {
         "eyebrow": "০২ / দক্ষতা ও সক্ষমতা",
@@ -357,7 +364,7 @@
       "projects": {
         "eyebrow": "০৩ / নির্বাচিত কাজ",
         "title": "প্রমাণভিত্তিক <em>প্রকল্পসমূহ</em>",
-        "lead": "প্রতিটি প্রকল্পে যাচাইকৃত লাইভ স্ক্রিনশট এবং ধারণামূলক চিত্রকর্ম আলাদাভাবে চিহ্নিত।",
+        "lead": "লাইভ ওয়েবসাইটগুলো আসল স্ক্রিনশট দিয়ে দেখানো হয়েছে; যেগুলোর পাবলিক UI স্ক্রিনশট নেই, সেগুলোর জন্য তথ্যভিত্তিক স্পেসিফিকেশন প্লেট ব্যবহৃত হয়েছে — কোনো কৃত্রিম মকআপ বা এআই চিত্র নেই।",
         "viewCase": "কেস স্টাডি দেখুন",
         "liveLink": "লাইভ সাইট দেখুন",
         "repoLink": "পাবলিক রিপোজিটরি",
@@ -370,8 +377,8 @@
           "contribution": "প্রকৃত অবদান",
           "status": "বর্তমান অবস্থা",
           "decisions": "পরিধি ও সীমাবদ্ধতা",
-          "visualNoteReal": "আসল লাইভ স্ক্রিনশট",
-          "visualNoteConcept": "ধারণামূলক স্টিল চিত্রকর্ম — কোনো স্ক্রিনশট নয়"
+          "visualNoteReal": "আসল লাইভ স্ক্রিনশট · পূর্ণ প্রস্থ",
+          "visualNoteSpec": "তথ্যভিত্তিক রিপোজিটরি স্পেসিফিকেশন — কোনো কাল্পনিক স্ক্রিনশট নয়"
         }
       },
       "experience": {
@@ -404,7 +411,7 @@
           "রক্তদান"
         ],
         "visitSite": "FSWO ওয়েবসাইট দেখুন",
-        "photoLabel": "আসল লাইভ স্ক্রিনশট · fswo-bd.social"
+        "photoLabel": "আসল লাইভ স্ক্রিনশট · fswo-bd.social (পূর্ণ প্রস্থ)"
       },
       "gallery": {
         "eyebrow": "০৮ / ভিজ্যুয়াল জার্নাল",
@@ -425,7 +432,8 @@
         "sending": "পাঠানো হচ্ছে…",
         "sent": "ধন্যবাদ — আপনার বার্তা নিরাপদে সংরক্ষিত হয়েছে।",
         "error": "এই মুহূর্তে পাঠানো সম্ভব হয়নি। অনুগ্রহ করে LinkedIn বা GitHub-এ যোগাযোগ করুন।",
-        "profiles": "যাচাইকৃত প্রোফাইল"
+        "profiles": "যাচাইকৃত প্রোফাইল",
+        "locationLine": "বর্তমান অবস্থান: ঢাকা, বাংলাদেশ · জন্মস্থান: চট্টগ্রাম, বাংলাদেশ"
       },
       "footer": {
         "rights": "সর্বস্বত্ব সংরক্ষিত।",
@@ -531,8 +539,9 @@
     {
       "id": "ldmt",
       "featured": true,
+      "visualType": "screenshot",
       "image": "/assets/images/projects/ldmt-live.webp",
-      "isConceptual": false,
+      "isLive": true,
       "status": {
         "en": "Live Platform",
         "de": "Live-Plattform",
@@ -584,8 +593,15 @@
     {
       "id": "noti-fixer",
       "featured": false,
-      "image": "/assets/images/projects/concept-notif-fixer.webp",
-      "isConceptual": true,
+      "visualType": "spec",
+      "image": null,
+      "spec": {
+        "index": "02",
+        "repo": "shovo127/Noti-Fixer-for-Chinese-Devices",
+        "language": "Python 3.8+ / ADB",
+        "metrics": ["~85 commits", "6 stars", "CI badge", "Zero root"]
+      },
+      "isLive": false,
       "status": {
         "en": "Public Repository · Active",
         "de": "Öffentliches Repo · Aktiv",
@@ -628,17 +644,24 @@
           "bn": "প্রকল্পের ধারণা, ডকুমেন্টেশন, এআই-সহায়তা উন্নয়ন এবং shovo127-এর অধীনে রক্ষণাবেক্ষণ।"
         },
         "decisions": {
-          "en": "Cover image is a conceptual still illustration representing uninterrupted signal flow — not a real UI screenshot.",
-          "de": "Das Titelbild ist eine konzeptionelle Illustration für stabilen Signalfluss – kein echter UI-Screenshot.",
-          "bn": "কভার ছবিটি নিরবচ্ছিন্ন সিগন্যাল প্রবাহের ধারণামূলক চিত্রকর্ম — এটি কোনো আসল স্ক্রিনশট নয়।"
+          "en": "No public UI screenshot exists for this command-line utility, so it is presented via an editorial repository specification plate rather than fabricated UI art.",
+          "de": "Für dieses CLI-Werkzeug liegt kein öffentlicher UI-Screenshot vor; daher wird eine sachliche Spezifikationskarte statt künstlicher Grafik genutzt.",
+          "bn": "এই CLI ইউটিলিটির কোনো পাবলিক UI স্ক্রিনশট না থাকায় কাল্পনিক চিত্রের বদলে তথ্যভিত্তিক স্পেসিফিকেশন প্লেট ব্যবহৃত হয়েছে।"
         }
       }
     },
     {
       "id": "circle-to-search",
       "featured": false,
-      "image": "/assets/images/projects/concept-circle-search.webp",
-      "isConceptual": true,
+      "visualType": "spec",
+      "image": null,
+      "spec": {
+        "index": "03",
+        "repo": "shovo127/Circle-to-Search-for-Xiaomi",
+        "language": "Android / PowerShell",
+        "metrics": ["~55 commits", "2 stars", "v1.1.0", "API 28–36"]
+      },
+      "isLive": false,
       "status": {
         "en": "Public Repository · v1.1.0",
         "de": "Öffentliches Repo · v1.1.0",
@@ -681,17 +704,24 @@
           "bn": "ওয়ার্কফ্লো অনুসন্ধান, সামঞ্জস্য ডকুমেন্টেশন ও shovo127-এ প্রকাশনা।"
         },
         "decisions": {
-          "en": "Rootless operation depends on Google allowing Circle to Search on the target device. Cover artwork is conceptual only.",
-          "de": "Die Funktion ohne Root hängt von Googles Gerätefreigabe ab. Titelbild ist rein konzeptionell.",
-          "bn": "রুট-মুক্ত কার্যকারিতা গুগলের ডিভাইস-অনুমোদনের ওপর নির্ভরশীল। কভার চিত্রটি কেবল ধারণামূলক।"
+          "en": "Rootless operation depends on Google allowing Circle to Search on the target device. Presented via editorial specification plate because the launcher itself has no visual UI.",
+          "de": "Die Funktion ohne Root hängt von Googles Gerätefreigabe ab. Da der Launcher bewusst unsichtbar arbeitet, wird eine sachliche Spezifikationskarte gezeigt.",
+          "bn": "রুট-মুক্ত কার্যকারিতা গুগলের ডিভাইস-অনুমোদনের ওপর নির্ভরশীল। লঞ্চারটির নিজস্ব দৃশ্যমান UI না থাকায় তথ্যভিত্তিক স্পেসিফিকেশন প্লেট ব্যবহৃত হয়েছে।"
         }
       }
     },
     {
       "id": "kostenlos-ai",
       "featured": false,
-      "image": "/assets/images/projects/concept-kostenlos-ai.webp",
-      "isConceptual": true,
+      "visualType": "spec",
+      "image": null,
+      "spec": {
+        "index": "04",
+        "repo": "shovo127/kostenlos-ai",
+        "language": "React / TypeScript",
+        "metrics": ["~12 commits", "BYOK", "Appwrite", "Failover"]
+      },
+      "isLive": false,
       "status": {
         "en": "Public Repository · Prototype",
         "de": "Öffentliches Repo · Prototyp",
@@ -734,9 +764,9 @@
           "bn": "প্রোডাক্ট অনুসন্ধান, মাল্টি-প্রোভাইডার ধারণা ও এআই-সহায়তা প্রোটোটাইপিং।"
         },
         "decisions": {
-          "en": "No live homepage URL is configured on GitHub. Audit flagged example Appwrite IDs in the README as a cleanup recommendation. Cover artwork is conceptual only.",
-          "de": "Auf GitHub ist keine Live-URL hinterlegt. Beispiel-IDs in der README sollten bereinigt werden. Titelbild ist rein konzeptionell.",
-          "bn": "GitHub-এ কোনো লাইভ লিংক সেট করা নেই। কভার চিত্রটি কেবল ধারণামূলক।"
+          "en": "No live homepage URL is configured on GitHub. Presented via an editorial specification plate instead of fabricated UI imagery.",
+          "de": "Auf GitHub ist keine Live-URL hinterlegt. Daher wird eine sachliche Spezifikationskarte statt künstlicher UI-Grafik gezeigt.",
+          "bn": "GitHub-এ কোনো লাইভ লিংক সেট করা নেই। তাই কাল্পনিক ছবির বদলে তথ্যভিত্তিক স্পেসিফিকেশন প্লেট ব্যবহৃত হয়েছে।"
         }
       }
     }
@@ -786,7 +816,7 @@
         "de": "Diplom in Ingenieurwesen (Automobiltechnik)",
         "bn": "ডিপ্লোমা ইন ইঞ্জিনিয়ারিং (অটোমোবাইল টেকনোলজি)"
       },
-      "org": "Dhaka Polytechnic Institute, Bangladesh",
+      "org": "Dhaka Polytechnic Institute, Dhaka, Bangladesh",
       "badge": "CGPA 3.51 / 4.00",
       "desc": {
         "en": "Four-year technical diploma focused on automotive systems, diagnostics, and engineering fundamentals. (No international equivalence claimed.)",
