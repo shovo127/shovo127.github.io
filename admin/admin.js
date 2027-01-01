@@ -16,7 +16,8 @@
     tab: 'overview',
     gallery: [],
     messages: [],
-    activity: []
+    activity: [],
+    errors: { messages: null, gallery: null, activity: null }
   };
 
   function saveAuth(token, csrf) {
@@ -65,7 +66,9 @@
     if (res.status === 401 && path !== '/api/admin/auth/login') {
       clearAuth();
       renderLogin('Your session expired. Please sign in again.');
-      throw new Error('Session expired');
+      const err = new Error('Unauthorized');
+      err.isAuth = true;
+      throw err;
     }
     if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
     return data;
@@ -130,10 +133,10 @@
         });
         state.signedIn = true;
         saveAuth(res.sessionToken, res.csrfToken);
-        await loadAll();
-        renderShell();
+        const ok = await loadAll();
+        if (ok) renderShell();
       } catch (err) {
-        msg.textContent = err.message || 'Sign-in failed. Please check your ID and password.';
+        if (!err.isAuth) msg.textContent = err.message || 'Sign-in failed. Please check your ID and password.';
       } finally {
         btn.disabled = false;
       }
@@ -141,17 +144,34 @@
   }
 
   async function loadAll() {
-    const [m, g, a] = await Promise.all([
-      api('/api/admin/messages').catch(() => ({ items: [] })),
-      api('/api/admin/gallery').catch(() => ({ items: [] })),
-      api('/api/admin/audit').catch(() => ({ items: [] }))
+    state.errors = { messages: null, gallery: null, activity: null };
+    const [m, g, a] = await Promise.allSettled([
+      api('/api/admin/messages'),
+      api('/api/admin/gallery'),
+      api('/api/admin/audit')
     ]);
-    state.messages = m.items || [];
-    state.gallery = g.items || [];
-    state.activity = a.items || [];
+    for (const r of [m, g, a]) {
+      if (r.status === 'rejected' && r.reason && r.reason.isAuth) {
+        return false; // 401 already cleared auth and rendered login screen
+      }
+    }
+    if (m.status === 'fulfilled') state.messages = m.value.items || [];
+    else { state.messages = []; state.errors.messages = m.reason?.message || 'Unable to load messages.'; }
+    if (g.status === 'fulfilled') state.gallery = g.value.items || [];
+    else { state.gallery = []; state.errors.gallery = g.reason?.message || 'Unable to load photos.'; }
+    if (a.status === 'fulfilled') state.activity = a.value.items || [];
+    else { state.activity = []; state.errors.activity = a.reason?.message || 'Unable to load activity.'; }
+    return true;
+  }
+
+  function errorBanner(key) {
+    if (!state.errors[key]) return '';
+    return `<div class="admin-alert" role="alert">Connection error: ${esc(state.errors[key])} <button class="btn btn-outline btn-sm" data-retry-load type="button" style="margin-left:0.65rem;">Retry</button></div>`;
   }
 
   function renderOverview() {
+    const anyErr = state.errors.messages || state.errors.gallery || state.errors.activity;
+    const errTop = anyErr ? `<div class="admin-alert" role="alert">Some data could not be loaded from the server. <button class="btn btn-outline btn-sm" data-retry-load type="button" style="margin-left:0.65rem;">Retry</button></div>` : '';
     const recentMsgs = state.messages.slice(0, 3).map(m => `
       <div class="admin-list-row">
         <div><strong>${esc(m.name)}</strong> — ${esc(m.subject || 'New inquiry')}<br><span class="admin-sub">${esc(m.created_at)}</span></div>
@@ -159,14 +179,15 @@
       </div>`).join('');
 
     return `
+      ${errTop}
       <div class="admin-stats">
-        <div class="admin-stat"><span>Messages</span><strong>${state.messages.length}</strong><button class="btn btn-outline btn-sm" data-goto="messages" type="button">View Inbox →</button></div>
-        <div class="admin-stat"><span>Photos</span><strong>${state.gallery.length}</strong><button class="btn btn-outline btn-sm" data-goto="photos" type="button">Manage Photos →</button></div>
-        <div class="admin-stat"><span>Recent Activity</span><strong>${state.activity.length}</strong><button class="btn btn-outline btn-sm" data-goto="activity" type="button">View Log →</button></div>
+        <div class="admin-stat"><span>Messages</span><strong>${state.errors.messages ? '!' : state.messages.length}</strong><button class="btn btn-outline btn-sm" data-goto="messages" type="button">View Inbox →</button></div>
+        <div class="admin-stat"><span>Photos</span><strong>${state.errors.gallery ? '!' : state.gallery.length}</strong><button class="btn btn-outline btn-sm" data-goto="photos" type="button">Manage Photos →</button></div>
+        <div class="admin-stat"><span>Recent Activity</span><strong>${state.errors.activity ? '!' : state.activity.length}</strong><button class="btn btn-outline btn-sm" data-goto="activity" type="button">View Log →</button></div>
       </div>
       <div class="admin-panel">
         <h2>Latest Messages</h2>
-        ${recentMsgs || '<p class="admin-sub">No messages yet. New messages from your Contact and Q&amp;A forms will appear here automatically.</p>'}
+        ${state.errors.messages ? errorBanner('messages') : (recentMsgs || '<p class="admin-sub">No messages yet. New messages from your Contact and Q&amp;A forms will appear here automatically.</p>')}
       </div>
       <div class="admin-panel">
         <h2>How to Use This Panel</h2>
@@ -180,6 +201,7 @@
   }
 
   function renderMessages() {
+    if (state.errors.messages) return `<div class="admin-panel"><h2>Inbox</h2>${errorBanner('messages')}</div>`;
     if (!state.messages.length) {
       return `<div class="admin-panel"><h2>Inbox</h2><p class="admin-sub">Your inbox is empty.</p></div>`;
     }
@@ -233,12 +255,13 @@
         </form>
       </div>
       <div class="admin-panel">
-        <h2>Your Gallery (${state.gallery.length})</h2>
-        ${state.gallery.length ? `<div class="admin-grid">${cards}</div>` : '<p class="admin-sub">No photos uploaded yet.</p>'}
+        <h2>Your Gallery (${state.errors.gallery ? '!' : state.gallery.length})</h2>
+        ${state.errors.gallery ? errorBanner('gallery') : (state.gallery.length ? `<div class="admin-grid">${cards}</div>` : '<p class="admin-sub">No photos uploaded yet.</p>')}
       </div>`;
   }
 
   function renderActivity() {
+    if (state.errors.activity) return `<div class="admin-panel"><h2>Recent Activity</h2>${errorBanner('activity')}</div>`;
     const rows = state.activity.slice(0, 40).map(a => `
       <div class="admin-list-row">
         <div><strong>${esc(friendlyAction(a.action))}</strong></div>
@@ -294,6 +317,13 @@
       try { await api('/api/admin/auth/logout', { method: 'POST' }); } catch (_) {}
       clearAuth();
       renderLogin();
+    });
+
+    root.querySelectorAll('[data-retry-load]').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const ok = await loadAll();
+        if (ok) renderShell();
+      });
     });
 
     root.querySelectorAll('[data-tab]').forEach(btn => {
@@ -399,8 +429,8 @@
       const me = await api('/api/admin/me');
       state.signedIn = true;
       saveAuth(state.sessionToken, me.csrfToken);
-      await loadAll();
-      renderShell();
+      const ok = await loadAll();
+      if (ok) renderShell();
     } catch (_) {
       clearAuth();
       renderLogin();
