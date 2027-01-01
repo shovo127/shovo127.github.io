@@ -120,8 +120,39 @@
   const modal = document.getElementById('case-modal');
   const modalBody = document.getElementById('case-modal-body');
   const modalTitle = document.getElementById('case-modal-title');
+  const modalHeaderActions = document.getElementById('case-modal-header-actions');
   const modalClose = document.querySelector('[data-modal-close]');
   let lastFocus = null;
+  let activeProjectId = null;
+
+  const MODAL_I18N = {
+    en: {
+      openFullPage: 'Open Full Page',
+      viewFullSize: 'Open Full Size',
+      fullscreen: 'Full Screen',
+      exitFullscreen: 'Exit Full Screen',
+      backToProject: 'Back to Project',
+      clickZoom: 'Click image to enlarge'
+    },
+    de: {
+      openFullPage: 'Vollständige Seite',
+      viewFullSize: 'In voller Größe öffnen',
+      fullscreen: 'Vollbild',
+      exitFullscreen: 'Vollbild beenden',
+      backToProject: 'Zurück zum Projekt',
+      clickZoom: 'Bild zum Vergrößern anklicken'
+    },
+    bn: {
+      openFullPage: 'পূর্ণ পেজ দেখুন',
+      viewFullSize: 'পূর্ণ আকারে দেখুন',
+      fullscreen: 'ফুল স্ক্রিন',
+      exitFullscreen: 'ফুল স্ক্রিন বন্ধ করুন',
+      backToProject: 'প্রকল্পে ফিরে যান',
+      clickZoom: 'বড় করে দেখতে ছবিতে ক্লিক করুন'
+    }
+  };
+  const mText = MODAL_I18N[lang] || MODAL_I18N.en;
+  const routePrefix = lang === 'en' ? '' : `/${lang}`;
 
   function pick(val) {
     if (!val) return '';
@@ -135,25 +166,49 @@
     }[ch]));
   }
 
+  function showModal(focusEl) {
+    if (!modal) return;
+    if (!modal.classList.contains('open')) {
+      lastFocus = focusEl || document.activeElement;
+    }
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    if (modalClose) modalClose.focus();
+  }
+
   function openCaseStudy(projectId) {
     if (!modal || !portfolioData) return;
     const p = (portfolioData.projects || []).find(item => item.id === projectId);
     if (!p) return;
+    activeProjectId = p.id;
     const labels = (portfolioData.ui && portfolioData.ui[lang] && portfolioData.ui[lang].projects.labels) || {};
     const cs = p.caseStudy || {};
     const features = (cs.features && (cs.features[lang] || cs.features.en)) || [];
+    const caseUrl = `${routePrefix}/projects/${p.slug}/`;
+    const isVisual = (p.visualType === 'editorial' || p.visualType === 'screenshot') && p.image;
+    const visualNote = isVisual ? (labels.visualNoteReal || 'Editorial visual') : (labels.visualNoteSpec || 'Specification');
+
     modalTitle.textContent = p.title;
-    const isScreenshot = p.visualType === 'screenshot' && p.image;
-    const visualNote = isScreenshot ? labels.visualNoteReal : labels.visualNoteSpec;
+    modal.classList.remove('is-lightbox');
+    if (modalHeaderActions) {
+      modalHeaderActions.innerHTML = `<a class="btn btn-outline btn-sm" href="${escapeHtml(caseUrl)}">${escapeHtml(mText.openFullPage)} →</a>`;
+    }
+
     const logoBadge = (p.logo && p.logoKind === 'official')
       ? `<img src="${escapeHtml(p.logo)}" alt="${escapeHtml(p.title)} logo" style="width:40px;height:40px;object-fit:contain;border-radius:6px;border:1px solid var(--border-hairline);background:var(--bg-canvas);padding:4px;" />`
       : '';
     const linksHtml = [
-      p.liveUrl ? `<a class="btn btn-primary" href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml((portfolioData.ui[lang]?.projects?.liveLink) || 'Live Site')} ↗</a>` : '',
+      `<a class="btn btn-primary" href="${escapeHtml(caseUrl)}">${escapeHtml(mText.openFullPage)} →</a>`,
+      p.liveUrl ? `<a class="btn btn-outline" href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml((portfolioData.ui[lang]?.projects?.liveLink) || 'Live Site')} ↗</a>` : '',
       p.repoUrl ? `<a class="btn btn-outline" href="${escapeHtml(p.repoUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml((portfolioData.ui[lang]?.projects?.repoLink) || 'Repository')} ↗</a>` : ''
     ].filter(Boolean).join('');
-    const heroVisualHtml = isScreenshot
-      ? `<img class="modal-hero-img" style="object-fit:contain;background:#0d0e11;" src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" />`
+
+    const heroVisualHtml = isVisual
+      ? `<button type="button" class="modal-case-img-btn" data-gallery-src="${escapeHtml(p.image)}" data-gallery-title="${escapeHtml(p.title)}" data-gallery-caption="${escapeHtml(visualNote)}" data-from-project="${escapeHtml(p.id)}" aria-label="${escapeHtml(p.title)} — ${escapeHtml(mText.clickZoom)}">
+           <img class="modal-hero-img" src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" />
+           <span class="modal-img-hint">${escapeHtml(mText.clickZoom)} ↗</span>
+         </button>`
       : `<div class="spec-plate" style="border:1px solid var(--border-hairline);margin-bottom:1.5rem;min-height:170px;">
            <div class="spec-grid-bg" aria-hidden="true"></div>
            <div class="spec-top"><span class="spec-index">${escapeHtml(p.spec?.index || '')}</span><span class="spec-lang">${escapeHtml(p.spec?.language || '')}</span></div>
@@ -187,43 +242,113 @@
       <div class="project-note" style="margin-top:1.75rem;"><strong>${escapeHtml(labels.decisions || 'Scope')}:</strong> ${escapeHtml(pick(cs.decisions))}</div>
       <div class="hero-actions" style="margin-top:1.75rem;">${linksHtml}</div>
     `;
-    lastFocus = document.activeElement;
-    modal.classList.add('open');
-    modal.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-    if (modalClose) modalClose.focus();
+    modalBody.parentElement.scrollTop = 0;
+    showModal(document.activeElement);
+  }
+
+  function openLightbox(opts) {
+    if (!modal || !modalBody || !modalTitle || !opts || !opts.src) return;
+    const fromProject = opts.fromProject || '';
+    modalTitle.textContent = opts.title || 'Photograph';
+    modal.classList.add('is-lightbox');
+    if (modalHeaderActions) {
+      modalHeaderActions.innerHTML = fromProject
+        ? `<button type="button" class="btn btn-outline btn-sm" data-back-project="${escapeHtml(fromProject)}">← ${escapeHtml(mText.backToProject)}</button>`
+        : '';
+    }
+    modalBody.innerHTML = `
+      <div class="modal-lightbox-stage" id="lightbox-stage">
+        <img class="modal-lightbox-img" src="${escapeHtml(opts.src)}" alt="${escapeHtml(opts.title || '')}" />
+      </div>
+      ${opts.caption ? `<p class="modal-lightbox-caption">${escapeHtml(opts.caption)}</p>` : ''}
+      <div class="modal-lightbox-toolbar">
+        <button type="button" class="btn btn-outline btn-sm" data-lightbox-fullscreen>${escapeHtml(mText.fullscreen)}</button>
+        <a class="btn btn-primary btn-sm" href="${escapeHtml(opts.src)}" target="_blank" rel="noopener noreferrer">${escapeHtml(mText.viewFullSize)} ↗</a>
+      </div>
+    `;
+    modalBody.parentElement.scrollTop = 0;
+    showModal(opts.triggerEl || document.activeElement);
   }
 
   function closeModal() {
     if (!modal) return;
-    modal.classList.remove('open');
+    if (document.fullscreenElement) {
+      document.exitFullscreen().catch(() => {});
+    }
+    modal.classList.remove('open', 'is-lightbox');
     modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    activeProjectId = null;
+    if (modalHeaderActions) modalHeaderActions.innerHTML = '';
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
+  document.addEventListener('fullscreenchange', () => {
+    const isFs = Boolean(document.fullscreenElement);
+    document.querySelectorAll('[data-lightbox-fullscreen]').forEach(btn => {
+      btn.textContent = isFs ? mText.exitFullscreen : mText.fullscreen;
+    });
+  });
+
   document.addEventListener('click', (e) => {
+    const backBtn = e.target.closest('[data-back-project]');
+    if (backBtn) {
+      e.preventDefault();
+      openCaseStudy(backBtn.getAttribute('data-back-project'));
+      return;
+    }
+
+    const fsBtn = e.target.closest('[data-lightbox-fullscreen]');
+    if (fsBtn) {
+      const stage = document.getElementById('lightbox-stage');
+      if (document.fullscreenElement) {
+        document.exitFullscreen().catch(() => {});
+      } else if (stage && stage.requestFullscreen) {
+        stage.requestFullscreen().catch(() => {});
+      } else {
+        const img = stage && stage.querySelector('img');
+        if (img && img.src) window.open(img.src, '_blank', 'noopener,noreferrer');
+      }
+      return;
+    }
+
+    const gItem = e.target.closest('[data-gallery-src]');
+    if (gItem) {
+      e.preventDefault();
+      openLightbox({
+        src: gItem.getAttribute('data-gallery-src'),
+        title: gItem.getAttribute('data-gallery-title') || 'Photography',
+        caption: gItem.getAttribute('data-gallery-caption') || '',
+        fromProject: gItem.getAttribute('data-from-project') || '',
+        triggerEl: gItem
+      });
+      return;
+    }
+
     const card = e.target.closest('[data-project-id]');
     if (card && !e.target.closest('a[target="_blank"]')) {
-      openCaseStudy(card.getAttribute('data-project-id'));
-    }
-    const gItem = e.target.closest('[data-gallery-src]');
-    if (gItem && modal && modalBody && modalTitle) {
-      modalTitle.textContent = gItem.getAttribute('data-gallery-title') || 'Photography';
-      modalBody.innerHTML = `<img style="width:100%;max-height:74vh;object-fit:contain;margin:0 auto;border:1px solid var(--border-hairline);" src="${escapeHtml(gItem.getAttribute('data-gallery-src'))}" alt="${escapeHtml(gItem.getAttribute('data-gallery-title') || '')}" />
-        <p style="margin-top:1rem;color:var(--text-secondary);font-size:0.9rem;">${escapeHtml(gItem.getAttribute('data-gallery-caption') || '')}</p>`;
-      lastFocus = document.activeElement;
-      modal.classList.add('open');
-      modal.setAttribute('aria-hidden', 'false');
-      document.body.style.overflow = 'hidden';
-      if (modalClose) modalClose.focus();
+      if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+        e.preventDefault();
+        openCaseStudy(card.getAttribute('data-project-id'));
+      }
     }
   });
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      closeModal();
+      if (document.fullscreenElement) {
+        document.exitFullscreen().catch(() => {});
+        return;
+      }
+      if (modal && modal.classList.contains('open')) {
+        closeModal();
+      }
       setDrawer(false);
+      return;
+    }
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('[data-gallery-src]') && !e.target.matches('a, button')) {
+      e.preventDefault();
+      e.target.click();
     }
   });
   if (modalClose) modalClose.addEventListener('click', closeModal);
@@ -278,7 +403,7 @@
           const alt = (item.alt && (item.alt[lang] || item.alt.en)) || caption || 'Photograph';
           const meta = [item.takenDate, item.location].filter(Boolean).join(' · ');
           const imgUrl = item.thumbUrl || item.url;
-          return `<figure class="gallery-item" data-gallery-src="${escapeHtml(item.url)}" data-gallery-title="${escapeHtml(alt)}" data-gallery-caption="${escapeHtml([caption, meta].filter(Boolean).join(' — '))}">
+          return `<figure class="gallery-item lightbox-trigger" tabindex="0" role="button" aria-label="${escapeHtml(alt)}" data-gallery-src="${escapeHtml(item.url)}" data-gallery-title="${escapeHtml(alt)}" data-gallery-caption="${escapeHtml([caption, meta].filter(Boolean).join(' — '))}">
             <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(alt)}" loading="lazy" />
             ${(caption || meta) ? `<figcaption class="gallery-caption">${escapeHtml(caption)}${meta ? `<br><span style="font-size:0.74rem;color:var(--text-muted);">${escapeHtml(meta)}</span>` : ''}</figcaption>` : ''}
           </figure>`;
