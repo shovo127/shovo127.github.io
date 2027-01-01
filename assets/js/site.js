@@ -1,0 +1,265 @@
+/* ============================================================================
+   PORTFOLIO INTERACTIVITY — MOHAMMED THUHIDUL ISLAM SHOVO
+   Theme toggle (auto + persisted) · Scroll progress & reveals · Mobile drawer
+   Case-study modal · Gallery lightbox · Contact API · Optional D1 hydration
+   ============================================================================ */
+(function () {
+  'use strict';
+
+  const lang = document.documentElement.getAttribute('lang') || 'en';
+  const apiBase = document.body.getAttribute('data-api-base') || '';
+  const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- Theme Management ---- */
+  const THEME_KEY = 'shovo-theme';
+  function getPreferredTheme() {
+    const saved = localStorage.getItem(THEME_KEY);
+    if (saved === 'dark' || saved === 'light') return saved;
+    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  }
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    document.querySelectorAll('[data-theme-toggle]').forEach(btn => {
+      btn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+      btn.setAttribute('aria-pressed', theme === 'light' ? 'true' : 'false');
+      const sun = btn.querySelector('.icon-sun');
+      const moon = btn.querySelector('.icon-moon');
+      if (sun && moon) {
+        sun.style.display = theme === 'dark' ? 'block' : 'none';
+        moon.style.display = theme === 'light' ? 'block' : 'none';
+      }
+    });
+  }
+  applyTheme(getPreferredTheme());
+  document.querySelectorAll('[data-theme-toggle]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      localStorage.setItem(THEME_KEY, next);
+      applyTheme(next);
+    });
+  });
+  window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => {
+    if (!localStorage.getItem(THEME_KEY)) applyTheme(e.matches ? 'light' : 'dark');
+  });
+
+  /* ---- Preserve Scroll Hash When Switching Languages ---- */
+  document.querySelectorAll('.lang-btn[href]').forEach(link => {
+    link.addEventListener('click', () => {
+      if (window.location.hash) {
+        link.href = link.getAttribute('href').split('#')[0] + window.location.hash;
+      }
+    });
+  });
+
+  /* ---- Header Scrolled State + Progress Hairline ---- */
+  const header = document.querySelector('.site-header');
+  const progress = document.querySelector('.scroll-progress');
+  function onScroll() {
+    const y = window.scrollY || 0;
+    if (header) header.classList.toggle('scrolled', y > 24);
+    if (progress) {
+      const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      progress.style.transform = `scaleX(${Math.min(1, y / max)})`;
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---- Mobile Drawer ---- */
+  const drawer = document.getElementById('mobile-drawer');
+  const openBtn = document.querySelector('[data-menu-open]');
+  const closeBtn = document.querySelector('[data-menu-close]');
+  function setDrawer(open) {
+    if (!drawer) return;
+    drawer.classList.toggle('open', open);
+    drawer.setAttribute('aria-hidden', String(!open));
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (open && closeBtn) closeBtn.focus();
+  }
+  if (openBtn) openBtn.addEventListener('click', () => setDrawer(true));
+  if (closeBtn) closeBtn.addEventListener('click', () => setDrawer(false));
+  if (drawer) {
+    drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setDrawer(false)));
+  }
+
+  /* ---- Scroll Reveal Observer ---- */
+  const reveals = document.querySelectorAll('.reveal');
+  if (prefersReduced || !('IntersectionObserver' in window)) {
+    reveals.forEach(el => el.classList.add('visible'));
+  } else {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => io.observe(el));
+  }
+
+  /* ---- Marquee Pause Button Support ---- */
+  const marquee = document.querySelector('.marquee-band');
+  if (marquee) {
+    marquee.addEventListener('click', () => marquee.classList.toggle('paused'));
+  }
+
+  /* ---- Data Cache for Case Studies & Gallery Lightbox ---- */
+  let portfolioData = window.__PORTFOLIO_DATA__ || null;
+
+  const modal = document.getElementById('case-modal');
+  const modalBody = document.getElementById('case-modal-body');
+  const modalTitle = document.getElementById('case-modal-title');
+  const modalClose = document.querySelector('[data-modal-close]');
+  let lastFocus = null;
+
+  function pick(val) {
+    if (!val) return '';
+    if (typeof val === 'string') return val;
+    return val[lang] || val.en || '';
+  }
+
+  function escapeHtml(s) {
+    return String(s || '').replace(/[&<>"']/g, ch => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[ch]));
+  }
+
+  function openCaseStudy(projectId) {
+    if (!modal || !portfolioData) return;
+    const p = (portfolioData.projects || []).find(item => item.id === projectId);
+    if (!p) return;
+    const labels = (portfolioData.ui && portfolioData.ui[lang] && portfolioData.ui[lang].projects.labels) || {};
+    const cs = p.caseStudy || {};
+    const features = (cs.features && (cs.features[lang] || cs.features.en)) || [];
+    modalTitle.textContent = p.title;
+    const visualNote = p.isConceptual ? labels.visualNoteConcept : labels.visualNoteReal;
+    const linksHtml = [
+      p.liveUrl ? `<a class="btn btn-primary" href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml((portfolioData.ui[lang]?.projects?.liveLink) || 'Live Site')} ↗</a>` : '',
+      p.repoUrl ? `<a class="btn btn-outline" href="${escapeHtml(p.repoUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml((portfolioData.ui[lang]?.projects?.repoLink) || 'Repository')} ↗</a>` : ''
+    ].filter(Boolean).join('');
+
+    modalBody.innerHTML = `
+      <img class="modal-hero-img" src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" />
+      <p class="eyebrow" style="margin-bottom:0.85rem;">${escapeHtml(visualNote)} · ${escapeHtml(pick(p.status))} · ${escapeHtml(p.year || '')}</p>
+      <p style="font-size:1.08rem;color:var(--text-primary);margin-bottom:1.5rem;">${escapeHtml(pick(cs.overview) || pick(p.summary))}</p>
+      <div class="case-grid">
+        <div class="case-block">
+          <h4>${escapeHtml(labels.problem || 'Context')}</h4>
+          <p>${escapeHtml(pick(cs.problem))}</p>
+        </div>
+        <div class="case-block">
+          <h4>${escapeHtml(labels.features || 'Verified Features')}</h4>
+          <ul>${features.map(f => `<li>— ${escapeHtml(f)}</li>`).join('')}</ul>
+        </div>
+        <div class="case-block">
+          <h4>${escapeHtml(labels.tools || 'Tools')}</h4>
+          <p>${escapeHtml(pick(cs.tools))}</p>
+        </div>
+        <div class="case-block">
+          <h4>${escapeHtml(labels.contribution || 'Contribution')}</h4>
+          <p>${escapeHtml(pick(cs.contribution))}</p>
+        </div>
+      </div>
+      <div class="project-note" style="margin-top:1.75rem;"><strong>${escapeHtml(labels.decisions || 'Scope')}:</strong> ${escapeHtml(pick(cs.decisions))}</div>
+      <div class="hero-actions" style="margin-top:1.75rem;">${linksHtml}</div>
+    `;
+    lastFocus = document.activeElement;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    if (modalClose) modalClose.focus();
+  }
+
+  function closeModal() {
+    if (!modal) return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  document.addEventListener('click', (e) => {
+    const card = e.target.closest('[data-project-id]');
+    if (card && !e.target.closest('a[target="_blank"]')) {
+      openCaseStudy(card.getAttribute('data-project-id'));
+    }
+    const gItem = e.target.closest('[data-gallery-src]');
+    if (gItem && modal && modalBody && modalTitle) {
+      modalTitle.textContent = gItem.getAttribute('data-gallery-title') || 'Photography';
+      modalBody.innerHTML = `<img style="width:100%;max-height:74vh;object-fit:contain;margin:0 auto;border:1px solid var(--border-hairline);" src="${escapeHtml(gItem.getAttribute('data-gallery-src'))}" alt="${escapeHtml(gItem.getAttribute('data-gallery-title') || '')}" />
+        <p style="margin-top:1rem;color:var(--text-secondary);font-size:0.9rem;">${escapeHtml(gItem.getAttribute('data-gallery-caption') || '')}</p>`;
+      lastFocus = document.activeElement;
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      if (modalClose) modalClose.focus();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeModal();
+      setDrawer(false);
+    }
+  });
+  if (modalClose) modalClose.addEventListener('click', closeModal);
+  if (modal) modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+  /* ---- Contact Form → Cloudflare Worker API ---- */
+  const contactForm = document.getElementById('contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const status = contactForm.querySelector('.form-status');
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      const uiContact = (portfolioData && portfolioData.ui && portfolioData.ui[lang] && portfolioData.ui[lang].contact) || {};
+      const payload = {
+        name: contactForm.name.value.trim(),
+        email: contactForm.email.value.trim(),
+        subject: contactForm.subject.value.trim(),
+        message: contactForm.message.value.trim(),
+        lang,
+        website: contactForm.website ? contactForm.website.value : ''
+      };
+      if (!payload.name || !payload.email || !payload.message) return;
+      submitBtn.disabled = true;
+      status.textContent = uiContact.sending || 'Sending…';
+      try {
+        const res = await fetch(`${apiBase}/api/public/contact`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        status.textContent = uiContact.sent || 'Message sent.';
+        contactForm.reset();
+      } catch (err) {
+        status.textContent = uiContact.error || 'Unable to send right now. Please connect via LinkedIn or GitHub.';
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+  }
+
+  /* ---- Dynamic Gallery Hydration from Public Worker API ---- */
+  if (apiBase && document.getElementById('gallery-container')) {
+    fetch(`${apiBase}/api/public/gallery`, { method: 'GET' })
+      .then(r => (r.ok ? r.json() : null))
+      .then(data => {
+        if (!data || !Array.isArray(data.items) || data.items.length === 0) return;
+        const container = document.getElementById('gallery-container');
+        container.className = 'gallery-grid';
+        container.innerHTML = data.items.map(item => {
+          const caption = (item.caption && (item.caption[lang] || item.caption.en)) || '';
+          const alt = (item.alt && (item.alt[lang] || item.alt.en)) || caption || 'Photograph';
+          const imgUrl = item.thumbUrl || item.url;
+          return `<figure class="gallery-item" data-gallery-src="${escapeHtml(item.url)}" data-gallery-title="${escapeHtml(alt)}" data-gallery-caption="${escapeHtml(caption)}">
+            <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(alt)}" loading="lazy" />
+            ${caption ? `<figcaption class="gallery-caption">${escapeHtml(caption)}</figcaption>` : ''}
+          </figure>`;
+        }).join('');
+      })
+      .catch(() => { /* Keep graceful static baseline */ });
+  }
+})();
