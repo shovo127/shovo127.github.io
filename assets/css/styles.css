@@ -856,6 +856,15 @@ main {
   .capabilities-grid .cap-card:nth-child(n+4) {
     grid-column: span 3;
   }
+  .capabilities-grid-7 {
+    grid-template-columns: repeat(12, 1fr);
+  }
+  .capabilities-grid-7 .cap-card:nth-child(-n+3) {
+    grid-column: span 4;
+  }
+  .capabilities-grid-7 .cap-card:nth-child(n+4) {
+    grid-column: span 6;
+  }
 }
 
 .cap-card {
@@ -863,8 +872,170 @@ main {
   padding: clamp(1.5rem, 3vw, 2.25rem);
   display: flex;
   flex-direction: column;
+  gap: 0.9rem;
+  transition: background var(--dur-fast) var(--ease-out), transform var(--dur-med) var(--ease-out);
+  transition-delay: calc(var(--stagger, 0) * 45ms);
+}
+
+.cap-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.cap-summary {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.cap-evidence {
+  margin-top: auto;
+  padding-top: 0.95rem;
+  border-top: 1px dashed var(--border-hairline);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.9rem;
+}
+
+.cap-evidence-link {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent-warm);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+}
+
+.cap-evidence-link:hover,
+.cap-evidence-link:focus-visible {
+  color: var(--text-primary);
+  border-bottom-color: currentColor;
+}
+
+/* Dedicated Languages Panel */
+.languages-panel {
+  margin-top: 2.5rem;
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-surface);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.languages-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.languages-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  font-weight: 400;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.languages-lead {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.languages-grid {
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 1rem;
-  transition: background var(--dur-fast);
+}
+
+@media (min-width: 780px) {
+  .languages-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.language-card {
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  padding: 1.35rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  transition: border-color var(--dur-fast) var(--ease-out), transform var(--dur-med) var(--ease-out);
+  transition-delay: calc(var(--stagger, 0) * 60ms);
+}
+
+.language-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.language-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.language-code {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--accent-warm);
+  border: 1px solid var(--border-hairline);
+  padding: 0.18rem 0.5rem;
+}
+
+.language-level {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.language-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0.15rem 0 0;
+}
+
+.language-note {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Active Navigation Scrollspy Indicator */
+.primary-nav .nav-link.is-active {
+  color: var(--text-primary);
+}
+
+.primary-nav .nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Progressive CSS Scroll-Driven Section Reveals */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .project-card,
+    .community-media {
+      animation: cinema-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 24%;
+    }
+    @keyframes cinema-reveal {
+      from { opacity: 0.35; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  }
 }
 
 .cap-card:hover {

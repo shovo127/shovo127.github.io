@@ -6,6 +6,18 @@ User-agent: Bingbot
 Allow: /
 Disallow: /admin/
 
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin/
+
 User-agent: GPTBot
 Disallow: /
 

@@ -23,16 +23,16 @@
   },
   "seo": {
     "en": {
-      "title": "Mohammed Thuhidul Islam Shovo — Automobile Technology, Design & Digital Projects",
-      "description": "Portfolio of Mohammed Thuhidul Islam Shovo — born in Chattogram, based in Dhaka, Bangladesh. Automobile Technology graduate, BMW aftersales internship (Dhaka), visual design, IT support, digital projects, and German B1 (progressing towards B2)."
+      "title": "Mohammed Thuhidul Islam Shovo | Digital Design, IT Support & Automotive Technology",
+      "description": "Official portfolio of Mohammed Thuhidul Islam Shovo — Automobile Technology graduate (Dhaka Polytechnic Institute), BMW aftersales intern, Co-founder & Field Coordinator at FSWO, visual designer, IT support practitioner, and digital project builder based in Dhaka, Bangladesh."
     },
     "de": {
-      "title": "Mohammed Thuhidul Islam Shovo — Automobiltechnik, Design & digitale Projekte",
-      "description": "Portfolio von Mohammed Thuhidul Islam Shovo – geboren in Chattogram, ansässig in Dhaka, Bangladesch. Automobiltechnik, BMW-Aftersales-Praktikum (Dhaka), visuelles Design, IT-Support, digitale Projekte und Deutsch B1 (Ziel B2)."
+      "title": "Mohammed Thuhidul Islam Shovo | Digitales Design, IT-Support & Automobiltechnik",
+      "description": "Offizielles Portfolio von Mohammed Thuhidul Islam Shovo – Absolvent der Automobiltechnik (Dhaka Polytechnic Institute), BMW-Aftersales-Praktikant, Mitgründer & Feldkoordinator bei FSWO, visuelles Design, IT-Support und digitale Projekte in Dhaka, Bangladesch."
     },
     "bn": {
-      "title": "মোহাম্মদ তৌহিদুল ইসলাম শুভ — অটোমোবাইল টেকনোলজি, ডিজাইন ও ডিজিটাল প্রকল্প",
-      "description": "মোহাম্মদ তৌহিদুল ইসলাম শুভ-এর পোর্টফোলিও — জন্মস্থান চট্টগ্রাম, বর্তমান অবস্থান ঢাকা, বাংলাদেশ। অটোমোবাইল টেকনোলজি, BMW আফটারসেলস ইন্টার্নশিপ (ঢাকা), ভিজ্যুয়াল ডিজাইন, আইটি সাপোর্ট, ডিজিটাল প্রকল্প ও জার্মান B1 (B2 প্রস্তুতি)।"
+      "title": "মোহাম্মদ তৌহিদুল ইসলাম শুভ | ডিজিটাল ডিজাইন, আইটি সাপোর্ট ও অটোমোবাইল টেকনোলজি",
+      "description": "মোহাম্মদ তৌহিদুল ইসলাম শুভ-এর অফিশিয়াল পোর্টফোলিও — ঢাকা পলিটেকনিক ইনস্টিটিউট থেকে অটোমোবাইল টেকনোলজিতে ডিপ্লোমা, BMW আফটারসেলস ইন্টার্নশিপ, FSWO-এর সহ-প্রতিষ্ঠাতা ও ফিল্ড কো-অর্ডিনেটর, ভিজ্যুয়াল ডিজাইন, আইটি সাপোর্ট ও ডিজিটাল প্রকল্প।"
     }
   },
   "ui": {
@@ -73,9 +73,9 @@
         "eyebrow": "01 / Profile",
         "title": "Practical curiosity, <em>structured execution</em>",
         "paragraphs": [
-          "I am Mohammed Thuhidul Islam Shovo — known professionally as Shovo. Born in Chattogram, Bangladesh and currently based in Dhaka, Bangladesh, I focus on clear visual communication, practical IT support, structured documentation, and purposeful digital projects.",
-          "My background brings together hands-on exposure during my BMW aftersales service internship in Dhaka, independent digital initiatives such as Lerne Deutsch Mit Technologie, and ongoing community engagement with Friends Social Welfare Organization (FSWO) since 2019.",
-          "German — B1 certified; currently progressing towards B2. I continue to strengthen my work across graphic design, multimedia editing, technical documentation, and international collaboration."
+          "Born in Chattogram and currently based in Dhaka, Bangladesh, I am an Automobile Technology diploma graduate from Dhaka Polytechnic Institute (2021–2025) who connects structured engineering thinking with visual communication, IT support, and practical digital projects.",
+          "During my BMW Aftersales Service internship at Executive Motors Limited in Dhaka (June–October 2024), I gained hands-on exposure to systematic vehicle diagnosis, fault-analysis workflows, technical service processes, and clear customer communication. Alongside my technical background, I completed verified certifications in graphic design, Google AI, Microsoft 365 with Generative AI, prompt engineering, and Excel-assisted data analysis.",
+          "Beyond study and digital work, I serve as Co-founder and Field Coordinator of Friends Social Welfare Organization (FSWO), coordinating community initiatives across Bangladesh since 2019. I am also a TELC German B1 holder preparing for B2, which inspired Lerne Deutsch Mit Technologie—a live platform built to support independent German learners."
         ],
         "facts": [
           {
@@ -98,10 +98,12 @@
         "studioCaption": "Editorial Studio Portrait · Full Frame"
       },
       "skills": {
-        "eyebrow": "02 / Capabilities",
-        "title": "Disciplines & <em>practical focus</em>",
-        "lead": "Grouped honestly by practical experience, working knowledge, and active learning — without invented scores or percentage bars.",
-        "note": "Capabilities are grouped transparently by practical exposure, coursework, and active learning — without percentage bars or inflated engineering titles."
+        "eyebrow": "02 / Skills & Languages",
+        "title": "Professional <em>Skills</em> &amp; Languages",
+        "lead": "Capabilities grounded in verified certificates, diploma coursework, internship exposure, and public projects—organized clearly without invented ratings or percentage bars.",
+        "note": "Repository technologies reflect project exposure rather than senior software engineering claims. Proficiency levels are never represented with arbitrary percentages.",
+        "languagesTitle": "Languages",
+        "languagesLead": "Clear, honest representation of native, certified, and practical communication languages."
       },
       "projects": {
         "eyebrow": "03 / Selected Work",
@@ -142,8 +144,8 @@
       "community": {
         "eyebrow": "07 / Community",
         "title": "Friends Social Welfare <em>Organization</em>",
-        "badge": "Community Engagement · 2019–Present",
-        "body": "Community Engagement — Friends Social Welfare Organization (FSWO), Bangladesh | 2019–Present. Contributing to community initiatives focused on education, essential supplies, seasonal assistance and support for disadvantaged families.",
+        "badge": "Co-founder & Field Coordinator · 2019–Present",
+        "body": "Co-founder and Field Coordinator at Friends Social Welfare Organization (FSWO), Bangladesh (2019–Present). Coordinating grassroots community initiatives focused on food assistance, education support, winter clothing drives, emergency aid, blood donation, and support for disadvantaged families.",
         "activities": [
           "Food Assistance",
           "Family Support",
@@ -221,9 +223,9 @@
         "eyebrow": "01 / Profil",
         "title": "Praktische Neugier, <em>strukturierte Umsetzung</em>",
         "paragraphs": [
-          "Ich bin Mohammed Thuhidul Islam Shovo – bekannt als Shovo. Geboren in Chattogram, Bangladesch und derzeit ansässig in Dhaka, Bangladesch, verbinde ich klare visuelle Kommunikation, praxisorientierten IT-Support, strukturierte Dokumentation und sinnvolle digitale Projekte.",
-          "Mein Hintergrund vereint praktische Einblicke während meines BMW-Aftersales-Praktikums in Dhaka, eigenständige Initiativen wie Lerne Deutsch Mit Technologie sowie kontinuierliches gesellschaftliches Engagement bei der Friends Social Welfare Organization (FSWO) seit 2019.",
-          "Deutsch — B1-zertifiziert; aktuell in Weiterentwicklung Richtung B2. Ich vertiefe meine Arbeit kontinuierlich in Grafikdesign, Medienbearbeitung, technischer Dokumentation und internationaler Zusammenarbeit."
+          "Geboren in Chattogram und ansässig in Dhaka, Bangladesch, bin ich Absolvent der Automobiltechnik (Diploma in Engineering, Dhaka Polytechnic Institute, 2021–2025) und verbinde strukturiertes technisches Denken mit visueller Kommunikation, IT-Support und praxisnahen digitalen Projekten.",
+          "Während meines BMW-Aftersales-Praktikums bei Executive Motors Limited in Dhaka (Juni–Oktober 2024) erhielt ich Einblicke in systematische Fahrzeugdiagnose, Fehleranalyse-Prozesse, Serviceabläufe und Kundenkommunikation. Ergänzend dazu habe ich verifizierte Zertifikate in Grafikdesign, Google AI, Microsoft 365 mit GenAI, Prompt Engineering und KI-gestützter Datenanalyse mit Excel erworben.",
+          "Neben Studium und digitalen Projekten engagiere ich mich seit 2019 als Mitgründer und Feldkoordinator der Friends Social Welfare Organization (FSWO) in Bangladesch. Zudem habe ich TELC Deutsch B1 bestanden, bereite mich auf B2 vor und betreibe mit Lerne Deutsch Mit Technologie eine frei zugängliche Lernplattform."
         ],
         "facts": [
           {
@@ -246,10 +248,12 @@
         "studioCaption": "Redaktionelles Studioporträt · Vollbild"
       },
       "skills": {
-        "eyebrow": "02 / Kompetenzen",
-        "title": "Bereiche & <em>praktischer Fokus</em>",
-        "lead": "Ehrlich gegliedert nach praktischer Erfahrung, anwendungsbereitem Wissen und aktivem Lernen – ohne erfundene Prozentwerte oder Skill-Balken.",
-        "note": "Kompetenzen werden sachlich nach praktischer Erfahrung, Weiterbildung und aktivem Lernen gegliedert – ohne Prozentbalken oder übertriebene Titel."
+        "eyebrow": "02 / Fähigkeiten & Sprachen",
+        "title": "Berufliche <em>Fähigkeiten</em> &amp; Sprachen",
+        "lead": "Kompetenzen auf Basis verifizierter Zertifikate, Diplomstudium, Praktikumserfahrung und öffentlicher Projekte – klar gegliedert ohne erfundene Prozentbalken.",
+        "note": "Technologien aus Repositories stehen für Projekterfahrung und nicht für erfahrene Softwareentwicklung. Es werden keine willkürlichen Prozentwerte verwendet.",
+        "languagesTitle": "Sprachen",
+        "languagesLead": "Transparente Darstellung von Muttersprache, zertifizierten Kenntnissen und praktischer Kommunikation."
       },
       "projects": {
         "eyebrow": "03 / Ausgewählte Arbeiten",
@@ -290,8 +294,8 @@
       "community": {
         "eyebrow": "07 / Engagement",
         "title": "Friends Social Welfare <em>Organization</em>",
-        "badge": "Gesellschaftliches Engagement · Seit 2019",
-        "body": "Gesellschaftliches Engagement — Friends Social Welfare Organization (FSWO), Bangladesch | 2019–heute. Mitarbeit an Gemeinschaftsinitiativen mit Fokus auf Bildung, Grundversorgung, saisonale Unterstützung und Hilfe für benachteiligte Familien.",
+        "badge": "Mitgründer & Feldkoordinator · 2019–heute",
+        "body": "Mitgründer und Feldkoordinator der Friends Social Welfare Organization (FSWO) in Bangladesch (2019–heute). Koordination sozialer Initiativen wie Lebensmittelhilfe, Bildungsförderung, Winterkleidungssammlungen, Soforthilfe, Blutspenden und Unterstützung bedürftiger Familien.",
         "activities": [
           "Lebensmittelhilfe",
           "Familienunterstützung",
@@ -369,9 +373,9 @@
         "eyebrow": "০১ / পরিচিতি",
         "title": "বাস্তব কৌতূহল, <em>গোছানো উপস্থাপনা</em>",
         "paragraphs": [
-          "আমি মোহাম্মদ তৌহিদুল ইসলাম শুভ। আমার জন্মস্থান চট্টগ্রাম, বাংলাদেশ এবং বর্তমানে ঢাকা, বাংলাদেশে অবস্থান করছি। স্পষ্ট ভিজ্যুয়াল কমিউনিকেশন, কার্যকর আইটি সাপোর্ট, সুশৃঙ্খল ডকুমেন্টেশন এবং বাস্তবমুখী ডিজিটাল প্রকল্পে আমার আগ্রহ।",
-          "আমার অভিজ্ঞতায় রয়েছে ঢাকায় BMW আফটারসেলস সার্ভিস ইন্টার্নশিপ, Lerne Deutsch Mit Technologie-এর মতো স্বাধীন উদ্যোগ এবং ২০১৯ সাল থেকে Friends Social Welfare Organization (FSWO)-এর মাধ্যমে সামাজিক কার্যক্রম।",
-          "জার্মান — B1 সনদপ্রাপ্ত; বর্তমানে B2-এর লক্ষ্যে অগ্রসরমান। পাশাপাশি গ্রাফিক ডিজাইন, মাল্টিমিডিয়া এডিটিং ও কারিগরি ডকুমেন্টেশনে দক্ষতা বাড়াচ্ছি।"
+          "জন্মস্থান চট্টগ্রাম এবং বর্তমান অবস্থান ঢাকা, বাংলাদেশ। আমি ঢাকা পলিটেকনিক ইনস্টিটিউট থেকে অটোমোবাইল টেকনোলজিতে ডিপ্লোমা ইন ইঞ্জিনিয়ারিং (২০২১–২০২৫) সম্পন্ন করেছি এবং কারিগরি চিন্তাধারাকে ভিজ্যুয়াল কমিউনিকেশন, আইটি সাপোর্ট ও ব্যবহারিক ডিজিটাল প্রকল্পের সঙ্গে যুক্ত করে কাজ করি।",
+          "ঢাকার Executive Motors Limited (BMW)-এ আফটারসেলস সার্ভিস ইন্টার্নশিপ (জুন–অক্টোবর ২০২৪) চলাকালে পদ্ধতিগত যানবাহন ডায়াগনোসিস, ফল্ট-অ্যানালাইসিস ওয়ার্কফ্লো, সার্ভিস প্রক্রিয়া ও গ্রাহক যোগাযোগ সম্পর্কে বাস্তব ধারণা অর্জন করেছি। পাশাপাশি গ্রাফিক ডিজাইন, Google AI, Microsoft 365 with Generative AI, প্রম্পট ইঞ্জিনিয়ারিং ও Excel ডেটা অ্যানালাইসিসে যাচাইকৃত সনদ সম্পন্ন করেছি।",
+          "প্রযুক্তি ও পড়াশোনার পাশাপাশি ২০১৯ সাল থেকে Friends Social Welfare Organization (FSWO)-এর সহ-প্রতিষ্ঠাতা ও ফিল্ড কো-অর্ডিনেটর হিসেবে সামাজিক কার্যক্রম সমন্বয় করছি। আমি TELC জার্মান B1 সনদপ্রাপ্ত এবং B2-এর প্রস্তুতি নিচ্ছি; এই আগ্রহ থেকেই তৈরি হয়েছে Lerne Deutsch Mit Technologie।"
         ],
         "facts": [
           {
@@ -394,10 +398,12 @@
         "studioCaption": "এডিটোরিয়াল স্টুডিও পোর্ট্রেট · পূর্ণ ফ্রেম"
       },
       "skills": {
-        "eyebrow": "০২ / দক্ষতা ও সক্ষমতা",
-        "title": "কাজের ক্ষেত্র ও <em>বাস্তব সক্ষমতা</em>",
-        "lead": "কোনো কাল্পনিক শতাংশ বা স্কিল বার ছাড়াই ব্যবহারিক অভিজ্ঞতা, কার্যকর জ্ঞান এবং চলমান শিক্ষার ভিত্তিতে সাজানো।",
-        "note": "কোনো কাল্পনিক শতাংশ বা অতিরঞ্জিত উপাধি ছাড়াই বাস্তব অভিজ্ঞতা, কোর্সওয়ার্ক ও চলমান শিক্ষার ভিত্তিতে সাজানো।"
+        "eyebrow": "০২ / দক্ষতা ও ভাষা",
+        "title": "পেশাগত <em>দক্ষতা</em> ও ভাষা",
+        "lead": "যাচাইকৃত সনদ, ডিপ্লোমা পড়াশোনা, ইন্টার্নশিপ অভিজ্ঞতা ও পাবলিক প্রকল্পের ওপর ভিত্তি করে সাজানো দক্ষতা — কোনো কাল্পনিক শতকরা হার বা রেটিং ছাড়াই।",
+        "note": "রিপোজিটরির প্রযুক্তিগুলো প্রকল্প সংযুক্তি নির্দেশ করে; কোনো জ্যেষ্ঠ সফটওয়্যার ইঞ্জিনিয়ারিং দাবি নয়।",
+        "languagesTitle": "ভাষাগত দক্ষতা",
+        "languagesLead": "মাতৃভাষা, সনদপ্রাপ্ত দক্ষতা এবং ব্যবহারিক যোগাযোগ ভাষার স্বচ্ছ বিবরণ।"
       },
       "projects": {
         "eyebrow": "০৩ / নির্বাচিত কাজ",
@@ -438,8 +444,8 @@
       "community": {
         "eyebrow": "০৭ / সামাজিক কার্যক্রম",
         "title": "Friends Social Welfare <em>Organization</em>",
-        "badge": "সামাজিক কার্যক্রম · ২০১৯–বর্তমান",
-        "body": "সামাজিক কার্যক্রম — Friends Social Welfare Organization (FSWO), বাংলাদেশ | ২০১৯–বর্তমান। শিক্ষা, নিত্যপ্রয়োজনীয় সহায়তা, মৌসুমি সাহায্য এবং অসহায় পরিবারের পাশে দাঁড়ানোর বিভিন্ন সামাজিক উদ্যোগে অংশগ্রহণ।",
+        "badge": "সহ-প্রতিষ্ঠাতা ও ফিল্ড কো-অর্ডিনেটর · ২০১৯–বর্তমান",
+        "body": "Friends Social Welfare Organization (FSWO), বাংলাদেশ-এর সহ-প্রতিষ্ঠাতা ও ফিল্ড কো-অর্ডিনেটর (২০১৯–বর্তমান)। খাদ্য সহায়তা, শিক্ষা সহায়তা, শীতবস্ত্র বিতরণ, জরুরি আর্থিক সহায়তা, রক্তদান ও অসচ্ছল পরিবারগুলোর পাশে দাঁড়ানোর মাঠপর্যায়ের কার্যক্রম সমন্বয় করে আসছি।",
         "activities": [
           "খাদ্য সহায়তা",
           "অসহায় পরিবার সহায়তা",
@@ -490,9 +496,14 @@
         "bn": "ডিজিটাল ডিজাইন ও ভিজ্যুয়াল কমিউনিকেশন"
       },
       "level": {
-        "en": "Practical experience & coursework (Adobe Graphic Designer)",
-        "de": "Praktische Erfahrung & Weiterbildung (Adobe Graphic Designer)",
-        "bn": "ব্যবহারিক অভিজ্ঞতা ও কোর্সওয়ার্ক (Adobe Graphic Designer)"
+        "en": "Practical & Certified",
+        "de": "Praxis & zertifiziert",
+        "bn": "ব্যবহারিক ও সনদপ্রাপ্ত"
+      },
+      "summary": {
+        "en": "Creating clear layouts, visual identities, and structured digital graphics focused on readability and audience clarity.",
+        "de": "Gestaltung klarer Layouts, visueller Identitäten und strukturierter Grafiken mit Fokus auf Lesbarkeit.",
+        "bn": "পাঠযোগ্যতা ও পরিচ্ছন্নতার ওপর গুরুত্ব দিয়ে লেআউট, ভিজ্যুয়াল আইডেন্টিটি ও ডিজিটাল গ্রাফিক্স তৈরি।"
       },
       "items": {
         "en": [
@@ -519,94 +530,242 @@
           "ভিজ্যুয়াল কনটেন্ট তৈরি",
           "ইমেজ এডিটিং"
         ]
-      }
+      },
+      "evidence": [
+        {
+          "label": {
+            "en": "Adobe Graphic Designer Certificate",
+            "de": "Adobe-Grafikdesign-Zertifikat",
+            "bn": "Adobe গ্রাফিক ডিজাইনার সনদ"
+          },
+          "href": "https://coursera.org/verify/professional-cert/UIZ8FKXLK1TK",
+          "external": true
+        }
+      ]
     },
     {
       "code": "B",
       "title": {
-        "en": "Digital Productivity & Research",
-        "de": "Digitale Produktivität & Recherche",
-        "bn": "ডিজিটাল উৎপাদনশীলতা ও গবেষণা"
+        "en": "AI Tools & Digital Productivity",
+        "de": "KI-Werkzeuge & digitale Produktivität",
+        "bn": "এআই টুলস ও ডিজিটাল প্রোডাক্টিভিটি"
       },
       "level": {
-        "en": "Verified coursework & practical office use",
-        "de": "Verifizierte Weiterbildung & praktische Anwendung",
-        "bn": "যাচাইকৃত কোর্সওয়ার্ক ও ব্যবহারিক অনুশীলন"
+        "en": "Certified & Applied",
+        "de": "Zertifiziert & angewandt",
+        "bn": "সনদপ্রাপ্ত ও প্রয়োগকৃত"
+      },
+      "summary": {
+        "en": "Using modern AI assistants, structured prompts, and spreadsheet workflows to organize data, research efficiently, and accelerate daily tasks.",
+        "de": "Einsatz moderner KI-Werkzeuge, strukturierter Prompts und Tabellen-Workflows für Recherche, Datenorganisation und effizientere Abläufe.",
+        "bn": "আধুনিক এআই টুল, স্ট্রাকচার্ড প্রম্পট এবং স্প্রেডশিট ব্যবহার করে তথ্য বিন্যাস, গবেষণা ও দৈনন্দিন কাজের গতি বৃদ্ধি।"
       },
       "items": {
         "en": [
+          "AI Tools",
+          "Prompt Engineering",
+          "AI-Assisted Productivity",
+          "AI-Enhanced Research & Problem-Solving",
           "Microsoft 365",
-          "Structured Research",
           "Spreadsheet & Data Organization",
-          "Digital Workflow Improvement",
-          "Information Synthesis"
+          "Digital Workflow Improvement"
         ],
         "de": [
+          "KI-Werkzeuge",
+          "Prompt Engineering",
+          "KI-gestützte Produktivität",
+          "KI-gestützte Recherche & Problemlösung",
           "Microsoft 365",
-          "Strukturierte Recherche",
           "Tabellen- & Datenorganisation",
-          "Digitale Workflow-Verbesserung",
-          "Informationsaufbereitung"
+          "Digitale Workflow-Verbesserung"
         ],
         "bn": [
+          "এআই টুলস",
+          "প্রম্পট ইঞ্জিনিয়ারিং",
+          "এআই-সহায়ক উৎপাদনশীলতা",
+          "এআই-সহায়ক গবেষণা ও সমস্যা সমাধান",
           "Microsoft 365",
-          "কাঠামোবদ্ধ গবেষণা",
-          "স্প্রেডশিট ও ডেটা ব্যবস্থাপনা",
-          "ডিজিটাল ওয়ার্কফ্লো উন্নয়ন",
-          "তথ্য সংকলন"
+          "স্প্রেডশিট ও ডেটা বিন্যাস",
+          "ডিজিটাল ওয়ার্কফ্লো উন্নয়ন"
         ]
-      }
+      },
+      "evidence": [
+        {
+          "label": {
+            "en": "Google AI Professional Certificate",
+            "de": "Google AI Professional Certificate",
+            "bn": "Google AI সনদ"
+          },
+          "href": "https://coursera.org/verify/professional-cert/KB40F2HZWNKP",
+          "external": true
+        },
+        {
+          "label": {
+            "en": "Microsoft 365 with GenAI",
+            "de": "Microsoft 365 mit GenAI",
+            "bn": "Microsoft 365 with GenAI"
+          },
+          "href": "https://coursera.org/verify/professional-cert/XCT6JLV38OAB",
+          "external": true
+        },
+        {
+          "label": {
+            "en": "Prompt Engineering",
+            "de": "Prompt Engineering",
+            "bn": "প্রম্পট ইঞ্জিনিয়ারিং"
+          },
+          "href": "https://coursera.org/verify/specialization/D6BCPN38RX0H",
+          "external": true
+        },
+        {
+          "label": {
+            "en": "ChatGPT + Excel",
+            "de": "ChatGPT + Excel",
+            "bn": "ChatGPT + Excel"
+          },
+          "href": "https://coursera.org/verify/specialization/9E4Q6AB6ABMJ",
+          "external": true
+        }
+      ]
     },
     {
       "code": "C",
       "title": {
-        "en": "Digital Projects & Technology",
-        "de": "Digitale Projekte & Technologie",
-        "bn": "ডিজিটাল প্রকল্প ও প্রযুক্তি"
+        "en": "IT Support & Technical Troubleshooting",
+        "de": "IT-Support & technische Fehlerbehebung",
+        "bn": "আইটি সাপোর্ট ও কারিগরি সমস্যা সমাধান"
       },
       "level": {
-        "en": "Working knowledge & independent exploration",
-        "de": "Anwendungsbereites Wissen & selbstständige Exploration",
-        "bn": "কার্যকর জ্ঞান ও স্বাধীন অনুসন্ধান"
+        "en": "Practical Experience & Project Exposure",
+        "de": "Praxis & Projekterfahrung",
+        "bn": "ব্যবহারিক অভিজ্ঞতা ও প্রকল্প সংযুক্তি"
+      },
+      "summary": {
+        "en": "Diagnosing everyday computer, software, and mobile system issues step by step, supported by clear documentation.",
+        "de": "Schrittweise Eingrenzung alltäglicher Computer-, Software- und Mobilgeräteprobleme mit verständlicher Dokumentation.",
+        "bn": "কম্পিউটার, সফটওয়্যার ও মোবাইল ডিভাইসের সাধারণ সমস্যা ধাপে ধাপে নির্ণয় ও নথিবদ্ধকরণ।"
+      },
+      "items": {
+        "en": [
+          "IT Support",
+          "Computer Troubleshooting",
+          "Practical Technology Research",
+          "Device & Software Troubleshooting",
+          "Technical Documentation"
+        ],
+        "de": [
+          "IT-Support",
+          "Computer-Fehlerbehebung",
+          "Praxisnahe Technologierecherche",
+          "Geräte- & Software-Fehlerbehebung",
+          "Technische Dokumentation"
+        ],
+        "bn": [
+          "আইটি সাপোর্ট",
+          "কম্পিউটার ট্রাবলশুটিং",
+          "ব্যবহারিক প্রযুক্তি গবেষণা",
+          "ডিভাইস ও সফটওয়্যার সমস্যা সমাধান",
+          "কারিগরি ডকুমেন্টেশন"
+        ]
+      },
+      "evidence": [
+        {
+          "label": {
+            "en": "Noti-Fixer Project",
+            "de": "Noti-Fixer-Projekt",
+            "bn": "Noti-Fixer প্রকল্প"
+          },
+          "href": "/projects/noti-fixer/",
+          "external": false
+        },
+        {
+          "label": {
+            "en": "Circle to Search Project",
+            "de": "Circle-to-Search-Projekt",
+            "bn": "Circle to Search প্রকল্প"
+          },
+          "href": "/projects/circle-to-search/",
+          "external": false
+        }
+      ]
+    },
+    {
+      "code": "D",
+      "title": {
+        "en": "Digital Projects & Web Technology",
+        "de": "Digitale Projekte & Webtechnologie",
+        "bn": "ডিজিটাল প্রকল্প ও ওয়েব প্রযুক্তি"
+      },
+      "level": {
+        "en": "Project Exposure",
+        "de": "Projekterfahrung",
+        "bn": "প্রকল্প অভিজ্ঞতা"
+      },
+      "summary": {
+        "en": "Planning, organizing, and maintaining public web projects and structured documentation, with familiarity in React from project exposure.",
+        "de": "Planung, Strukturierung und Pflege öffentlicher Webprojekte sowie Dokumentation – mit React-Grundkenntnissen aus Projekten.",
+        "bn": "পাবলিক ওয়েব প্রকল্পের পরিকল্পনা, কনটেন্ট ব্যবস্থাপনা ও ডকুমেন্টেশন; প্রকল্পের সূত্রে React সম্পর্কে পরিচিতি।"
       },
       "items": {
         "en": [
           "Digital Project Planning",
           "Website Content & Project Management",
-          "IT Support & Computer Troubleshooting",
-          "Technology Research",
           "Digital Product Exploration",
-          "Technical Documentation"
+          "Technical Documentation",
+          "React Familiarity (Project Exposure)"
         ],
         "de": [
           "Digitale Projektplanung",
-          "Website-Content- & Projektmanagement",
-          "IT-Support & Computer-Fehlerbehebung",
-          "Technologie-Recherche",
-          "Digitale Produkt-Exploration",
-          "Technische Dokumentation"
+          "Website-Content & Projektmanagement",
+          "Digitale Produkterkundung",
+          "Technische Dokumentation",
+          "React-Grundlagen (Projekterfahrung)"
         ],
         "bn": [
-          "ডিজিটাল প্রজেক্ট প্ল্যানিং",
-          "ওয়েবসাইট কনটেন্ট ও প্রজেক্ট ম্যানেজমেন্ট",
-          "আইটি সাপোর্ট ও কম্পিউটার ট্রাবলশুটিং",
-          "প্রযুক্তি গবেষণা",
-          "ডিজিটাল প্রোডাক্ট অনুসন্ধান",
-          "টেকনিক্যাল ডকুমেন্টেশন"
+          "ডিজিটাল প্রকল্প পরিকল্পনা",
+          "ওয়েবসাইট কনটেন্ট ও প্রকল্প ব্যবস্থাপনা",
+          "ডিজিটাল পণ্য অনুসন্ধান",
+          "কারিগরি ডকুমেন্টেশন",
+          "React পরিচিতি (প্রকল্প সূত্রে)"
         ]
-      }
+      },
+      "evidence": [
+        {
+          "label": {
+            "en": "Lerne Deutsch Mit Technologie",
+            "de": "Lerne Deutsch Mit Technologie",
+            "bn": "Lerne Deutsch Mit Technologie"
+          },
+          "href": "/projects/lerne-deutsch-mit-technologie/",
+          "external": false
+        },
+        {
+          "label": {
+            "en": "Kostenlos AI",
+            "de": "Kostenlos AI",
+            "bn": "Kostenlos AI"
+          },
+          "href": "/projects/kostenlos-ai/",
+          "external": false
+        }
+      ]
     },
     {
-      "code": "D",
+      "code": "E",
       "title": {
         "en": "Creative Media",
         "de": "Kreative Medien",
-        "bn": "ক্রিয়েটিভ মিডিয়া"
+        "bn": "সৃজনশীল মিডিয়া"
       },
       "level": {
-        "en": "Practical interest & content production",
-        "de": "Praktisches Interesse & Content-Produktion",
-        "bn": "ব্যবহারিক আগ্রহ ও কনটেন্ট উৎপাদন"
+        "en": "Ongoing Practice",
+        "de": "Laufende Praxis",
+        "bn": "চলমান চর্চা"
+      },
+      "summary": {
+        "en": "Capturing authentic photography, editing short-form video, and structuring multimedia assets to tell grounded stories.",
+        "de": "Authentische Fotografie, Videoschnitt und Aufbereitung multimedialer Inhalte für klare visuelle Geschichten.",
+        "bn": "মৌলিক ফটোগ্রাফি, ভিডিও এডিটিং এবং মাল্টিমিডিয়া কনটেন্টের মাধ্যমে বাস্তবধর্মী গল্প তুলে ধরা।"
       },
       "items": {
         "en": [
@@ -617,7 +776,7 @@
         ],
         "de": [
           "Fotografie",
-          "Videobearbeitung",
+          "Videoschnitt",
           "Multimediale Content-Erstellung",
           "Visuelles Storytelling"
         ],
@@ -627,46 +786,131 @@
           "মাল্টিমিডিয়া কনটেন্ট তৈরি",
           "ভিজ্যুয়াল স্টোরিটেলিং"
         ]
-      }
+      },
+      "evidence": [
+        {
+          "label": {
+            "en": "Original Photography Gallery",
+            "de": "Fotogalerie",
+            "bn": "ফটোগ্রাফি গ্যালারি"
+          },
+          "href": "#gallery",
+          "external": false
+        }
+      ]
     },
     {
-      "code": "E",
+      "code": "F",
       "title": {
-        "en": "Communication & Personal Development",
-        "de": "Kommunikation & persönliche Entwicklung",
-        "bn": "যোগাযোগ ও ব্যক্তিগত উন্নয়ন"
+        "en": "Automotive Technology",
+        "de": "Automobiltechnik",
+        "bn": "অটোমোবাইল টেকনোলজি"
       },
       "level": {
-        "en": "Ongoing development & community practice",
-        "de": "Laufende Weiterentwicklung & Engagement",
-        "bn": "চলমান উন্নয়ন ও সামাজিক অনুশীলন"
+        "en": "Diploma & Internship Exposure",
+        "de": "Diplom & Praktikum",
+        "bn": "ডিপ্লোমা ও ইন্টার্নশিপ অভিজ্ঞতা"
+      },
+      "summary": {
+        "en": "Foundational knowledge of automotive systems and structured aftersales workflows gained through diploma coursework and a BMW internship in Dhaka.",
+        "de": "Grundlagen der Automobiltechnik und strukturierter Aftersales-Abläufe durch Diplomstudium und BMW-Praktikum in Dhaka.",
+        "bn": "ডিপ্লোমা পড়াশোনা ও ঢাকার BMW ইন্টার্নশিপ থেকে অর্জিত অটোমোবাইল সিস্টেম ও আফটারসেলস সেবার মৌলিক ধারণা।"
       },
       "items": {
         "en": [
-          "German Language Development",
-          "Multilingual Communication",
+          "Automotive Systems",
+          "Technical & Diagnostic Fundamentals",
+          "Systematic Fault-Analysis Workflow Exposure",
+          "Aftersales Service Processes",
+          "Customer-Support Communication"
+        ],
+        "de": [
+          "Automobilsysteme",
+          "Technische & Diagnose-Grundlagen",
+          "Einblick in systematische Fehleranalyse",
+          "Aftersales-Serviceprozesse",
+          "Kundenkommunikation im Service"
+        ],
+        "bn": [
+          "অটোমোবাইল সিস্টেমস",
+          "কারিগরি ও ডায়াগনস্টিক ভিত্তি",
+          "পদ্ধতিগত ফল্ট-অ্যানালাইসিস ওয়ার্কফ্লো পরিচিতি",
+          "আফটারসেলস সার্ভিস প্রক্রিয়া",
+          "গ্রাহক সহায়তা যোগাযোগ"
+        ]
+      },
+      "evidence": [
+        {
+          "label": {
+            "en": "BMW Internship (Dhaka)",
+            "de": "BMW-Praktikum (Dhaka)",
+            "bn": "BMW ইন্টার্নশিপ (ঢাকা)"
+          },
+          "href": "#experience",
+          "external": false
+        },
+        {
+          "label": {
+            "en": "Dhaka Polytechnic Institute",
+            "de": "Dhaka Polytechnic Institute",
+            "bn": "ঢাকা পলিটেকনিক ইনস্টিটিউট"
+          },
+          "href": "#education",
+          "external": false
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "title": {
+        "en": "Communication & Collaboration",
+        "de": "Kommunikation & Zusammenarbeit",
+        "bn": "যোগাযোগ ও দলগত কাজ"
+      },
+      "level": {
+        "en": "Ongoing Development",
+        "de": "Kontinuierliche Entwicklung",
+        "bn": "চলমান উন্নয়ন"
+      },
+      "summary": {
+        "en": "Coordinating people, speaking clearly across teams, and sustaining long-term community initiatives alongside independent learning.",
+        "de": "Koordination im Team, klare Kommunikation und langfristiges gesellschaftliches Engagement neben selbstständigem Lernen.",
+        "bn": "দলীয় সমন্বয়, স্পষ্ট যোগাযোগ, স্ব-অধ্যয়ন এবং দীর্ঘমেয়াদি সামাজিক উদ্যোগ পরিচালনা।"
+      },
+      "items": {
+        "en": [
+          "English & German Communication",
+          "Teamwork & Collaboration",
           "Public Speaking",
-          "Collaboration",
           "Community Engagement",
           "Independent Learning"
         ],
         "de": [
-          "Deutsch-Sprachentwicklung",
-          "Mehrsprachige Kommunikation",
+          "Englische & deutsche Kommunikation",
+          "Teamarbeit & Zusammenarbeit",
           "Öffentliches Sprechen",
-          "Zusammenarbeit",
           "Gesellschaftliches Engagement",
           "Selbstständiges Lernen"
         ],
         "bn": [
-          "জার্মান ভাষা উন্নয়ন",
-          "বহুভাষিক যোগাযোগ",
-          "জনসমক্ষে বক্তব্য প্রদান",
-          "দলগত সহযোগিতা",
+          "ইংরেজি ও জার্মান যোগাযোগ",
+          "দলগত কাজ ও সহযোগিতা",
+          "পাবলিক স্পিকিং",
           "সামাজিক সম্পৃক্ততা",
-          "স্বাধীন শিক্ষা"
+          "স্বাধীনভাবে শেখা"
         ]
-      }
+      },
+      "evidence": [
+        {
+          "label": {
+            "en": "FSWO — Co-founder & Field Coordinator",
+            "de": "FSWO — Mitgründer & Feldkoordinator",
+            "bn": "FSWO — সহ-প্রতিষ্ঠাতা ও ফিল্ড কো-অর্ডিনেটর"
+          },
+          "href": "#community",
+          "external": false
+        }
+      ]
     }
   ],
   "projects": [
@@ -1445,6 +1689,62 @@
         "en": "I am actively progressing from B1 towards German B2, deepening practical visual communication and multimedia editing, and refining structured AI-assisted research and workflow habits.",
         "de": "Ich entwickle meine Deutschkenntnisse gezielt von B1 Richtung B2 weiter, vertiefe visuelle Kommunikation und Medienbearbeitung und verfeinere strukturierte KI-gestützte Arbeitsabläufe.",
         "bn": "আমি জার্মান B1 থেকে B2-এর লক্ষ্যে অগ্রসর হচ্ছি এবং পাশাপাশি ভিজ্যুয়াল কমিউনিকেশন, মাল্টিমিডিয়া এডিটিং ও কাঠামোবদ্ধ এআই-সহায়তা ওয়ার্কফ্লো অনুশীলন করছি।"
+      }
+    }
+  ],
+  "languages": [
+    {
+      "code": "bn",
+      "name": {
+        "en": "Bengali",
+        "de": "Bengalisch",
+        "bn": "বাংলা"
+      },
+      "level": {
+        "en": "Native",
+        "de": "Muttersprache",
+        "bn": "মাতৃভাষা"
+      },
+      "note": {
+        "en": "Native spoken and written communication across professional and community contexts.",
+        "de": "Muttersprachliche mündliche und schriftliche Kommunikation im beruflichen und gesellschaftlichen Alltag.",
+        "bn": "পেশাগত ও সামাজিক সব ক্ষেত্রে সাবলীল মাতৃভাষা।"
+      }
+    },
+    {
+      "code": "de",
+      "name": {
+        "en": "German",
+        "de": "Deutsch",
+        "bn": "জার্মান"
+      },
+      "level": {
+        "en": "TELC B1 Certified · Progressing towards B2",
+        "de": "TELC B1 zertifiziert · Aufbau auf B2",
+        "bn": "TELC B1 সনদপ্রাপ্ত · B2-এর প্রস্তুতি চলছে"
+      },
+      "note": {
+        "en": "Actively building exam-ready reading, listening, writing, and speaking skills through daily study and Lerne Deutsch Mit Technologie.",
+        "de": "Aktiver Ausbau von Lese-, Hör-, Schreib- und Sprechkompetenzen durch tägliches Lernen und Lerne Deutsch Mit Technologie.",
+        "bn": "নিয়মিত অনুশীলন এবং Lerne Deutsch Mit Technologie প্রকল্পের মাধ্যমে B2-এর দক্ষতা বিকাশ চলছে।"
+      }
+    },
+    {
+      "code": "en",
+      "name": {
+        "en": "English",
+        "de": "Englisch",
+        "bn": "ইংরেজি"
+      },
+      "level": {
+        "en": "Communication · Level not formally assessed",
+        "de": "Kommunikation · Nicht formell eingestuft",
+        "bn": "যোগাযোগ · আনুষ্ঠানিকভাবে স্তর নির্ধারিত নয়"
+      },
+      "note": {
+        "en": "Used regularly for technical documentation, online coursework, project communication, and digital research.",
+        "de": "Regelmäßige Nutzung für technische Dokumentation, Online-Kurse, Projektkommunikation und Recherche.",
+        "bn": "কারিগরি নথি, অনলাইন কোর্স, প্রকল্প যোগাযোগ ও গবেষণায় নিয়মিত ব্যবহৃত।"
       }
     }
   ]

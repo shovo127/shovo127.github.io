@@ -127,7 +127,7 @@
 
   const MODAL_I18N = {
     en: {
-      openFullPage: 'Open Full Page',
+      openFullPage: 'View Full Case Study',
       viewFullSize: 'Open Full Size',
       fullscreen: 'Full Screen',
       exitFullscreen: 'Exit Full Screen',
@@ -135,7 +135,7 @@
       clickZoom: 'Click image to enlarge'
     },
     de: {
-      openFullPage: 'Vollständige Seite',
+      openFullPage: 'Vollständige Fallstudie',
       viewFullSize: 'In voller Größe öffnen',
       fullscreen: 'Vollbild',
       exitFullscreen: 'Vollbild beenden',
@@ -143,7 +143,7 @@
       clickZoom: 'Bild zum Vergrößern anklicken'
     },
     bn: {
-      openFullPage: 'পূর্ণ পেজ দেখুন',
+      openFullPage: 'পূর্ণ কেস স্টাডি দেখুন',
       viewFullSize: 'পূর্ণ আকারে দেখুন',
       fullscreen: 'ফুল স্ক্রিন',
       exitFullscreen: 'ফুল স্ক্রিন বন্ধ করুন',
@@ -335,6 +335,22 @@
   });
 
   document.addEventListener('keydown', (e) => {
+    if (e.key === 'Tab' && modal && modal.classList.contains('open')) {
+      const focusable = Array.from(modal.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'))
+        .filter(el => el.offsetParent !== null);
+      if (focusable.length > 0) {
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+      return;
+    }
     if (e.key === 'Escape') {
       if (document.fullscreenElement) {
         document.exitFullscreen().catch(() => {});
@@ -546,6 +562,30 @@
         submitBtn.disabled = false;
       }
     });
+  }
+
+  /* ---- Staggered Reveal Delay & Active Nav Scrollspy ---- */
+  document.querySelectorAll('.capabilities-grid .cap-card, .projects-grid .project-card, .languages-grid .language-card').forEach((el, idx) => {
+    el.style.setProperty('--stagger', String(idx % 6));
+  });
+
+  const navAnchorLinks = Array.from(document.querySelectorAll('.primary-nav .nav-link[href^="#"]'));
+  if (navAnchorLinks.length > 0) {
+    const targets = navAnchorLinks
+      .map(link => ({ link, el: document.getElementById(link.getAttribute('href').slice(1)) }))
+      .filter(t => t.el);
+    function updateActiveNav() {
+      const y = window.scrollY + 180;
+      let current = null;
+      targets.forEach(t => {
+        const top = t.el.offsetTop;
+        const bottom = top + t.el.offsetHeight;
+        if (y >= top && y < bottom) current = t.link;
+      });
+      navAnchorLinks.forEach(l => l.classList.toggle('is-active', l === current));
+    }
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    updateActiveNav();
   }
 
   /* ---- GSAP + ScrollTrigger Hyper-Scroll Choreography ---- */
