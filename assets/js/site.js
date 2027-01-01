@@ -422,37 +422,6 @@
         });
       }
 
-      // Chapter 4: Pinned Horizontal Project Gallery
-      const pinWrap = document.querySelector('.projects-pin-wrap');
-      const track = document.getElementById('projects-track');
-      const counter = document.getElementById('projects-counter');
-      const pFill = document.getElementById('projects-progress-fill');
-      if (pinWrap && track) {
-        const cards = track.querySelectorAll('.project-card');
-        const total = cards.length || 1;
-        const getDistance = () => Math.max(0, track.scrollWidth - track.parentElement.clientWidth + 48);
-        gsap.to(track, {
-          x: () => -getDistance(),
-          ease: 'none',
-          scrollTrigger: {
-            trigger: pinWrap,
-            start: 'top top+=72',
-            end: () => `+=${Math.max(400, getDistance())}`,
-            pin: true,
-            scrub: 0.7,
-            invalidateOnRefresh: true,
-            onUpdate: (self) => {
-              const p = self.progress;
-              if (pFill) pFill.style.transform = `scaleX(${Math.max(0.25, p)})`;
-              if (counter) {
-                const idx = Math.min(total, Math.max(1, Math.round(p * (total - 1)) + 1));
-                counter.textContent = `${String(idx).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
-              }
-            }
-          }
-        });
-      }
-
       // Chapter 5: Community live capture subtle depth glide
       gsap.fromTo('.community-media', { y: 24 }, {
         y: -18,
