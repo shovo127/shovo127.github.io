@@ -285,6 +285,111 @@
       })
       .catch(() => { /* Keep graceful static baseline */ });
   }
+  /* ---- Desktop Navigation Dropdown ---- */
+  document.querySelectorAll('.nav-dropdown').forEach(dd => {
+    const trigger = dd.querySelector('.nav-dropdown-trigger');
+    if (!trigger) return;
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = !dd.classList.contains('open');
+      document.querySelectorAll('.nav-dropdown').forEach(other => {
+        other.classList.remove('open');
+        const t = other.querySelector('.nav-dropdown-trigger');
+        if (t) t.setAttribute('aria-expanded', 'false');
+      });
+      dd.classList.toggle('open', open);
+      trigger.setAttribute('aria-expanded', String(open));
+    });
+  });
+  document.addEventListener('click', () => {
+    document.querySelectorAll('.nav-dropdown').forEach(dd => {
+      dd.classList.remove('open');
+      const t = dd.querySelector('.nav-dropdown-trigger');
+      if (t) t.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* ---- FAQ Search, Category Filter & Accessible Accordion ---- */
+  const faqList = document.getElementById('faq-list');
+  if (faqList) {
+    const searchInput = document.getElementById('faq-search');
+    const catBtns = document.querySelectorAll('[data-faq-cat]');
+    const items = [...faqList.querySelectorAll('.faq-item')];
+    const emptyMsg = document.getElementById('faq-empty');
+    let activeCat = 'all';
+
+    function filterFaq() {
+      const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+      let shown = 0;
+      items.forEach(item => {
+        const matchCat = activeCat === 'all' || item.getAttribute('data-cat') === activeCat;
+        const matchText = !q || item.textContent.toLowerCase().includes(q);
+        const show = matchCat && matchText;
+        item.hidden = !show;
+        if (show) shown++;
+      });
+      if (emptyMsg) emptyMsg.hidden = shown > 0;
+    }
+
+    if (searchInput) searchInput.addEventListener('input', filterFaq);
+    catBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.getAttribute('data-faq-cat');
+        catBtns.forEach(b => {
+          b.classList.toggle('active', b === btn);
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
+        filterFaq();
+      });
+    });
+
+    faqList.querySelectorAll('.faq-trigger').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        const panel = document.getElementById(btn.getAttribute('aria-controls'));
+        btn.setAttribute('aria-expanded', String(!expanded));
+        const icon = btn.querySelector('.faq-icon');
+        if (icon) icon.textContent = expanded ? '+' : '−';
+        if (panel) panel.hidden = expanded;
+      });
+    });
+  }
+
+  /* ---- Q&A Question Form (reuses existing /api/public/contact safely) ---- */
+  const qaForm = document.getElementById('qa-form');
+  if (qaForm) {
+    qaForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const status = qaForm.querySelector('.form-status');
+      const submitBtn = qaForm.querySelector('button[type="submit"]');
+      const payload = {
+        name: qaForm.name.value.trim(),
+        email: qaForm.email.value.trim(),
+        subject: '[Q&A Question] ' + (qaForm.subject.value.trim() || 'Portfolio Question'),
+        message: qaForm.message.value.trim(),
+        lang,
+        website: qaForm.website ? qaForm.website.value : ''
+      };
+      if (!payload.name || !payload.email || !payload.message) return;
+      submitBtn.disabled = true;
+      status.textContent = qaForm.getAttribute('data-sending') || 'Submitting…';
+      try {
+        const res = await fetch(`${apiBase}/api/public/contact`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        status.textContent = qaForm.getAttribute('data-sent') || 'Question submitted for review.';
+        qaForm.reset();
+      } catch (_) {
+        status.textContent = qaForm.getAttribute('data-error') || 'Unable to submit right now. Please use the Contact page.';
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+  }
+
   /* ---- GSAP + ScrollTrigger Hyper-Scroll Choreography ---- */
   function initHyperScroll() {
     if (prefersReduced || !window.gsap || !window.ScrollTrigger) return;

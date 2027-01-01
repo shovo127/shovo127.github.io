@@ -17,7 +17,9 @@
     "github": "https://github.com/shovo127/",
     "linkedin": "https://www.linkedin.com/in/itsshovo/",
     "ldmt": "https://lernedeutschmittechnologie.tech/",
-    "fswo": "https://fswo-bd.social/"
+    "fswo": "https://fswo-bd.social/",
+    "facebook": "https://www.facebook.com/thuhidulisla",
+    "instagram": "https://www.instagram.com/thuhidul_islamshovo/"
   },
   "seo": {
     "en": {
@@ -76,10 +78,22 @@
           "After completing B1 certification, I am currently progressing towards German B2 while continuing to refine my work across visual communication, AI-assisted workflows, and multimedia storytelling."
         ],
         "facts": [
-          { "label": "Based In", "value": "Dhaka, Bangladesh" },
-          { "label": "Born In", "value": "Chattogram, Bangladesh" },
-          { "label": "Education", "value": "Diploma in Automobile Technology (2025)" },
-          { "label": "German", "value": "German — B1 certified; currently progressing towards B2." }
+          {
+            "label": "Based In",
+            "value": "Dhaka, Bangladesh"
+          },
+          {
+            "label": "Born In",
+            "value": "Chattogram, Bangladesh"
+          },
+          {
+            "label": "Education",
+            "value": "Diploma in Automobile Technology (2025)"
+          },
+          {
+            "label": "German",
+            "value": "German — B1 certified; currently progressing towards B2."
+          }
         ],
         "studioCaption": "Editorial Studio Portrait · Full Frame"
       },
@@ -212,10 +226,22 @@
           "Nach bestandener B1-Zertifizierung entwickle ich meine Deutschkenntnisse derzeit gezielt Richtung B2 weiter und vertiefe meine Arbeit in visueller Kommunikation, KI-gestützten Workflows und multimedialer Gestaltung."
         ],
         "facts": [
-          { "label": "Wohnhaft in", "value": "Dhaka, Bangladesch" },
-          { "label": "Geboren in", "value": "Chattogram, Bangladesch" },
-          { "label": "Ausbildung", "value": "Diplom in Automobiltechnik (2025)" },
-          { "label": "Deutsch", "value": "Deutsch — B1-zertifiziert; aktuell in Weiterentwicklung Richtung B2." }
+          {
+            "label": "Wohnhaft in",
+            "value": "Dhaka, Bangladesch"
+          },
+          {
+            "label": "Geboren in",
+            "value": "Chattogram, Bangladesch"
+          },
+          {
+            "label": "Ausbildung",
+            "value": "Diplom in Automobiltechnik (2025)"
+          },
+          {
+            "label": "Deutsch",
+            "value": "Deutsch — B1-zertifiziert; aktuell in Weiterentwicklung Richtung B2."
+          }
         ],
         "studioCaption": "Redaktionelles Studioporträt · Vollbild"
       },
@@ -348,10 +374,22 @@
           "জার্মান B1 সনদ অর্জনের পর বর্তমানে আমি B2-এর লক্ষ্যে অগ্রসরমান এবং পাশাপাশি ভিজ্যুয়াল কমিউনিকেশন, এআই-সহায়তা ওয়ার্কফ্লো ও মাল্টিমিডিয়া কনটেন্ট নির্মাণে দক্ষতা বাড়াচ্ছি।"
         ],
         "facts": [
-          { "label": "বর্তমান অবস্থান", "value": "ঢাকা, বাংলাদেশ" },
-          { "label": "জন্মস্থান", "value": "চট্টগ্রাম, বাংলাদেশ" },
-          { "label": "শিক্ষা", "value": "ডিপ্লোমা ইন অটোমোবাইল টেকনোলজি (২০২৫)" },
-          { "label": "জার্মান ভাষা", "value": "জার্মান — B1 সনদপ্রাপ্ত; বর্তমানে B2-এর লক্ষ্যে অগ্রসরমান।" }
+          {
+            "label": "বর্তমান অবস্থান",
+            "value": "ঢাকা, বাংলাদেশ"
+          },
+          {
+            "label": "জন্মস্থান",
+            "value": "চট্টগ্রাম, বাংলাদেশ"
+          },
+          {
+            "label": "শিক্ষা",
+            "value": "ডিপ্লোমা ইন অটোমোবাইল টেকনোলজি (২০২৫)"
+          },
+          {
+            "label": "জার্মান ভাষা",
+            "value": "জার্মান — B1 সনদপ্রাপ্ত; বর্তমানে B2-এর লক্ষ্যে অগ্রসরমান।"
+          }
         ],
         "studioCaption": "এডিটোরিয়াল স্টুডিও পোর্ট্রেট · পূর্ণ ফ্রেম"
       },
@@ -457,9 +495,30 @@
         "bn": "ব্যবহারিক অভিজ্ঞতা ও কোর্সওয়ার্ক (Adobe Graphic Designer)"
       },
       "items": {
-        "en": ["Graphic Design", "Visual Communication", "Digital Design", "UI/UX Design", "Visual Content Creation", "Image Editing"],
-        "de": ["Grafikdesign", "Visuelle Kommunikation", "Digitales Design", "UI/UX-Design", "Visuelle Content-Erstellung", "Bildbearbeitung"],
-        "bn": ["গ্রাফিক ডিজাইন", "ভিজ্যুয়াল কমিউনিকেশন", "ডিজিটাল ডিজাইন", "UI/UX ডিজাইন", "ভিজ্যুয়াল কনটেন্ট তৈরি", "ইমেজ এডিটিং"]
+        "en": [
+          "Graphic Design",
+          "Visual Communication",
+          "Digital Design",
+          "UI/UX Design",
+          "Visual Content Creation",
+          "Image Editing"
+        ],
+        "de": [
+          "Grafikdesign",
+          "Visuelle Kommunikation",
+          "Digitales Design",
+          "UI/UX-Design",
+          "Visuelle Content-Erstellung",
+          "Bildbearbeitung"
+        ],
+        "bn": [
+          "গ্রাফিক ডিজাইন",
+          "ভিজ্যুয়াল কমিউনিকেশন",
+          "ডিজিটাল ডিজাইন",
+          "UI/UX ডিজাইন",
+          "ভিজ্যুয়াল কনটেন্ট তৈরি",
+          "ইমেজ এডিটিং"
+        ]
       }
     },
     {
@@ -475,9 +534,30 @@
         "bn": "যাচাইকৃত কোর্সওয়ার্ক ও নিয়মিত ব্যবহারিক অনুশীলন"
       },
       "items": {
-        "en": ["Artificial Intelligence Tools", "Prompt Engineering", "AI-Assisted Productivity", "AI-Enhanced Research & Problem-Solving", "Digital Workflow Improvement", "Microsoft 365"],
-        "de": ["KI-Werkzeuge", "Prompt Engineering", "KI-gestützte Produktivität", "KI-unterstützte Recherche & Problemlösung", "Digitale Workflow-Verbesserung", "Microsoft 365"],
-        "bn": ["এআই টুলস", "প্রম্পট ইঞ্জিনিয়ারিং", "এআই-সহায়তা উৎপাদনশীলতা", "এআই-ভিত্তিক গবেষণা ও সমস্যা সমাধান", "ডিজিটাল ওয়ার্কফ্লো উন্নয়ন", "Microsoft 365"]
+        "en": [
+          "Artificial Intelligence Tools",
+          "Prompt Engineering",
+          "AI-Assisted Productivity",
+          "AI-Enhanced Research & Problem-Solving",
+          "Digital Workflow Improvement",
+          "Microsoft 365"
+        ],
+        "de": [
+          "KI-Werkzeuge",
+          "Prompt Engineering",
+          "KI-gestützte Produktivität",
+          "KI-unterstützte Recherche & Problemlösung",
+          "Digitale Workflow-Verbesserung",
+          "Microsoft 365"
+        ],
+        "bn": [
+          "এআই টুলস",
+          "প্রম্পট ইঞ্জিনিয়ারিং",
+          "এআই-সহায়তা উৎপাদনশীলতা",
+          "এআই-ভিত্তিক গবেষণা ও সমস্যা সমাধান",
+          "ডিজিটাল ওয়ার্কফ্লো উন্নয়ন",
+          "Microsoft 365"
+        ]
       }
     },
     {
@@ -493,9 +573,30 @@
         "bn": "কার্যকর জ্ঞান ও স্বাধীন অনুসন্ধান"
       },
       "items": {
-        "en": ["Digital Project Planning", "Website Content & Project Management", "IT Support & Computer Troubleshooting", "Technology Research", "Digital Product Exploration", "Technical Documentation"],
-        "de": ["Digitale Projektplanung", "Website-Content- & Projektmanagement", "IT-Support & Computer-Fehlerbehebung", "Technologie-Recherche", "Digitale Produkt-Exploration", "Technische Dokumentation"],
-        "bn": ["ডিজিটাল প্রজেক্ট প্ল্যানিং", "ওয়েবসাইট কনটেন্ট ও প্রজেক্ট ম্যানেজমেন্ট", "আইটি সাপোর্ট ও কম্পিউটার ট্রাবলশুটিং", "প্রযুক্তি গবেষণা", "ডিজিটাল প্রোডাক্ট অনুসন্ধান", "টেকনিক্যাল ডকুমেন্টেশন"]
+        "en": [
+          "Digital Project Planning",
+          "Website Content & Project Management",
+          "IT Support & Computer Troubleshooting",
+          "Technology Research",
+          "Digital Product Exploration",
+          "Technical Documentation"
+        ],
+        "de": [
+          "Digitale Projektplanung",
+          "Website-Content- & Projektmanagement",
+          "IT-Support & Computer-Fehlerbehebung",
+          "Technologie-Recherche",
+          "Digitale Produkt-Exploration",
+          "Technische Dokumentation"
+        ],
+        "bn": [
+          "ডিজিটাল প্রজেক্ট প্ল্যানিং",
+          "ওয়েবসাইট কনটেন্ট ও প্রজেক্ট ম্যানেজমেন্ট",
+          "আইটি সাপোর্ট ও কম্পিউটার ট্রাবলশুটিং",
+          "প্রযুক্তি গবেষণা",
+          "ডিজিটাল প্রোডাক্ট অনুসন্ধান",
+          "টেকনিক্যাল ডকুমেন্টেশন"
+        ]
       }
     },
     {
@@ -511,9 +612,24 @@
         "bn": "ব্যবহারিক আগ্রহ ও কনটেন্ট উৎপাদন"
       },
       "items": {
-        "en": ["Photography", "Video Editing", "Multimedia Content Creation", "Visual Storytelling"],
-        "de": ["Fotografie", "Videobearbeitung", "Multimediale Content-Erstellung", "Visuelles Storytelling"],
-        "bn": ["ফটোগ্রাফি", "ভিডিও এডিটিং", "মাল্টিমিডিয়া কনটেন্ট তৈরি", "ভিজ্যুয়াল স্টোরিটেলিং"]
+        "en": [
+          "Photography",
+          "Video Editing",
+          "Multimedia Content Creation",
+          "Visual Storytelling"
+        ],
+        "de": [
+          "Fotografie",
+          "Videobearbeitung",
+          "Multimediale Content-Erstellung",
+          "Visuelles Storytelling"
+        ],
+        "bn": [
+          "ফটোগ্রাফি",
+          "ভিডিও এডিটিং",
+          "মাল্টিমিডিয়া কনটেন্ট তৈরি",
+          "ভিজ্যুয়াল স্টোরিটেলিং"
+        ]
       }
     },
     {
@@ -529,9 +645,30 @@
         "bn": "চলমান উন্নয়ন ও সামাজিক অনুশীলন"
       },
       "items": {
-        "en": ["German Language Development", "Multilingual Communication", "Public Speaking", "Collaboration", "Community Engagement", "Independent Learning"],
-        "de": ["Deutsch-Sprachentwicklung", "Mehrsprachige Kommunikation", "Öffentliches Sprechen", "Zusammenarbeit", "Gesellschaftliches Engagement", "Selbstständiges Lernen"],
-        "bn": ["জার্মান ভাষা উন্নয়ন", "বহুভাষিক যোগাযোগ", "জনসমক্ষে বক্তব্য প্রদান", "দলগত সহযোগিতা", "সামাজিক সম্পৃক্ততা", "স্বাধীন শিক্ষা"]
+        "en": [
+          "German Language Development",
+          "Multilingual Communication",
+          "Public Speaking",
+          "Collaboration",
+          "Community Engagement",
+          "Independent Learning"
+        ],
+        "de": [
+          "Deutsch-Sprachentwicklung",
+          "Mehrsprachige Kommunikation",
+          "Öffentliches Sprechen",
+          "Zusammenarbeit",
+          "Gesellschaftliches Engagement",
+          "Selbstständiges Lernen"
+        ],
+        "bn": [
+          "জার্মান ভাষা উন্নয়ন",
+          "বহুভাষিক যোগাযোগ",
+          "জনসমক্ষে বক্তব্য প্রদান",
+          "দলগত সহযোগিতা",
+          "সামাজিক সম্পৃক্ততা",
+          "স্বাধীন শিক্ষা"
+        ]
       }
     }
   ],
@@ -556,7 +693,13 @@
         "de": "Kostenlose Online-Plattform zum Deutschlernen für die Niveaus A1–C2 mit Prüfungsfokus auf TELC, Goethe-Zertifikat und ÖSD.",
         "bn": "A1–C2 স্তরের জন্য বিনামূল্যে অনলাইন জার্মান শেখার প্ল্যাটফর্ম — TELC, Goethe-Zertifikat এবং ÖSD প্রস্তুতি কাঠামোসহ।"
       },
-      "tags": ["German A1–C2", "TELC", "Goethe", "ÖSD", "Web Platform"],
+      "tags": [
+        "German A1–C2",
+        "TELC",
+        "Goethe",
+        "ÖSD",
+        "Web Platform"
+      ],
       "liveUrl": "https://lernedeutschmittechnologie.tech/",
       "repoUrl": null,
       "caseStudy": {
@@ -571,9 +714,24 @@
           "bn": "TELC, Goethe ও ÖSD পরীক্ষার জন্য স্বশিক্ষিত শিক্ষার্থীরা প্রায়ই বিচ্ছিন্ন রিসোর্সের সমস্যায় পড়েন।"
         },
         "features": {
-          "en": ["Live public website returning HTTP 200 (362 KB HTML)", "Structured coverage across A1, A2, B1, B2, and C1+ exam content", "References TELC, Goethe-Zertifikat, and ÖSD preparation formats", "Grammar, vocabulary, listening, reading, writing, and speaking focus"],
-          "de": ["Aktive Live-Website (HTTP 200, 362 KB HTML)", "Strukturierte Abdeckung von A1, A2, B1, B2 und C1+", "Ausrichtung auf TELC, Goethe-Zertifikat und ÖSD", "Fokus auf Grammatik, Wortschatz, Hören, Lesen, Schreiben und Sprechen"],
-          "bn": ["সক্রিয় লাইভ ওয়েবসাইট (HTTP 200, ৩৬২ কেবি HTML)", "A1, A2, B1, B2 ও C1+ বিষয়বস্তুর কাঠামোবদ্ধ উপস্থাপনা", "TELC, Goethe-Zertifikat এবং ÖSD প্রস্তুতির নির্দেশনা", "ব্যাকরণ, শব্দভাণ্ডার, শোনা, পড়া, লেখা ও বলার অনুশীলন"]
+          "en": [
+            "Live public website returning HTTP 200 (362 KB HTML)",
+            "Structured coverage across A1, A2, B1, B2, and C1+ exam content",
+            "References TELC, Goethe-Zertifikat, and ÖSD preparation formats",
+            "Grammar, vocabulary, listening, reading, writing, and speaking focus"
+          ],
+          "de": [
+            "Aktive Live-Website (HTTP 200, 362 KB HTML)",
+            "Strukturierte Abdeckung von A1, A2, B1, B2 und C1+",
+            "Ausrichtung auf TELC, Goethe-Zertifikat und ÖSD",
+            "Fokus auf Grammatik, Wortschatz, Hören, Lesen, Schreiben und Sprechen"
+          ],
+          "bn": [
+            "সক্রিয় লাইভ ওয়েবসাইট (HTTP 200, ৩৬২ কেবি HTML)",
+            "A1, A2, B1, B2 ও C1+ বিষয়বস্তুর কাঠামোবদ্ধ উপস্থাপনা",
+            "TELC, Goethe-Zertifikat এবং ÖSD প্রস্তুতির নির্দেশনা",
+            "ব্যাকরণ, শব্দভাণ্ডার, শোনা, পড়া, লেখা ও বলার অনুশীলন"
+          ]
         },
         "tools": {
           "en": "Web platform (source repository is not publicly listed under shovo127)",
@@ -590,7 +748,8 @@
           "de": "Da das Quellcode-Repository nicht öffentlich zugänglich ist, werden hier keine unbelegten Angaben zur Code-Architektur gemacht.",
           "bn": "সোর্স রিপোজিটরি পাবলিক না হওয়ায় এখানে অভ্যন্তরীণ কোড আর্কিটেকচার সম্পর্কে কোনো অযাচাইকৃত দাবি করা হয়নি।"
         }
-      }
+      },
+      "slug": "lerne-deutsch-mit-technologie"
     },
     {
       "id": "noti-fixer",
@@ -603,7 +762,12 @@
         "index": "02",
         "repo": "shovo127/Noti-Fixer-for-Chinese-Devices",
         "language": "Python 3.8+ / ADB",
-        "metrics": ["~85 commits", "6 stars", "CI badge", "Zero root"]
+        "metrics": [
+          "~85 commits",
+          "6 stars",
+          "CI badge",
+          "Zero root"
+        ]
       },
       "isLive": false,
       "status": {
@@ -618,7 +782,12 @@
         "de": "Root-freies Utility für Push-Benachrichtigungen und umkehrbare Akku-Optimierung auf chinesischen Android-ROMs.",
         "bn": "চাইনিজ অ্যান্ড্রয়েড রম (HyperOS, OriginOS, ColorOS, HarmonyOS)-এর জন্য রুট-মুক্ত পুশ নোটিফিকেশন ও ব্যাটারি অপটিমাইজেশন ইউটিলিটি।"
       },
-      "tags": ["Python", "ADB", "Android", "Documentation"],
+      "tags": [
+        "Python",
+        "ADB",
+        "Android",
+        "Documentation"
+      ],
       "liveUrl": null,
       "repoUrl": "https://github.com/shovo127/Noti-Fixer-for-Chinese-Devices",
       "caseStudy": {
@@ -633,9 +802,21 @@
           "bn": "HyperOS, OriginOS, ColorOS ও HarmonyOS ব্যবহারকারীরা প্রায়ই রিয়েল-টাইম নোটিফিকেশন মিস করেন।"
         },
         "features": {
-          "en": ["Rootless ADB-based approach with documented reversible defaults", "Covers Xiaomi HyperOS/MIUI, Vivo OriginOS, Oppo ColorOS, Huawei HarmonyOS, Meizu Flyme", "Includes LICENSE (Personal Non-Commercial), SECURITY.md, docs, tests, and CI badge"],
-          "de": ["Root-freier ADB-Ansatz mit dokumentierter Umkehrbarkeit", "Unterstützt HyperOS/MIUI, OriginOS, ColorOS, HarmonyOS und Flyme", "Enthält Lizenz, SECURITY.md, Dokumentation, Tests und CI-Badge"],
-          "bn": ["রুট-মুক্ত ADB পদ্ধতি ও পূর্বাবস্থায় ফেরার নির্দেশনা", "HyperOS/MIUI, OriginOS, ColorOS, HarmonyOS ও Flyme সমর্থন", "লাইসেন্স, SECURITY.md, ডকুমেন্টেশন ও টেস্ট অন্তর্ভুক্ত"]
+          "en": [
+            "Rootless ADB-based approach with documented reversible defaults",
+            "Covers Xiaomi HyperOS/MIUI, Vivo OriginOS, Oppo ColorOS, Huawei HarmonyOS, Meizu Flyme",
+            "Includes LICENSE (Personal Non-Commercial), SECURITY.md, docs, tests, and CI badge"
+          ],
+          "de": [
+            "Root-freier ADB-Ansatz mit dokumentierter Umkehrbarkeit",
+            "Unterstützt HyperOS/MIUI, OriginOS, ColorOS, HarmonyOS und Flyme",
+            "Enthält Lizenz, SECURITY.md, Dokumentation, Tests und CI-Badge"
+          ],
+          "bn": [
+            "রুট-মুক্ত ADB পদ্ধতি ও পূর্বাবস্থায় ফেরার নির্দেশনা",
+            "HyperOS/MIUI, OriginOS, ColorOS, HarmonyOS ও Flyme সমর্থন",
+            "লাইসেন্স, SECURITY.md, ডকুমেন্টেশন ও টেস্ট অন্তর্ভুক্ত"
+          ]
         },
         "tools": {
           "en": "Python 3.8+, Android Debug Bridge (ADB), GitHub Actions CI (present in repository)",
@@ -652,7 +833,8 @@
           "de": "Für dieses CLI-Werkzeug liegt kein öffentlicher UI-Screenshot vor; daher wird eine sachliche Spezifikationskarte statt künstlicher Grafik genutzt.",
           "bn": "এই CLI ইউটিলিটির কোনো পাবলিক UI স্ক্রিনশট না থাকায় কাল্পনিক চিত্রের বদলে তথ্যভিত্তিক স্পেসিফিকেশন প্লেট ব্যবহৃত হয়েছে।"
         }
-      }
+      },
+      "slug": "noti-fixer"
     },
     {
       "id": "circle-to-search",
@@ -665,7 +847,12 @@
         "index": "03",
         "repo": "shovo127/Circle-to-Search-for-Xiaomi",
         "language": "Android / PowerShell",
-        "metrics": ["~55 commits", "2 stars", "v1.1.0", "API 28–36"]
+        "metrics": [
+          "~55 commits",
+          "2 stars",
+          "v1.1.0",
+          "API 28–36"
+        ]
       },
       "isLive": false,
       "status": {
@@ -680,7 +867,12 @@
         "de": "Minimaler transparenter Launcher zum Aufrufen von Googles nativer Circle-to-Search-Schnittstelle per HyperOS Double Back Tap.",
         "bn": "HyperOS Double Back Tap-এর মাধ্যমে গুগলের নেটিভ Circle to Search চালু করার মিনিমাল ট্রান্সপারেন্ট লঞ্চার ইউটিলিটি।"
       },
-      "tags": ["Android", "PowerShell", "HyperOS", "Utility"],
+      "tags": [
+        "Android",
+        "PowerShell",
+        "HyperOS",
+        "Utility"
+      ],
       "liveUrl": null,
       "repoUrl": "https://github.com/shovo127/Circle-to-Search-for-Xiaomi",
       "caseStudy": {
@@ -695,9 +887,21 @@
           "bn": "কিছু Xiaomi HyperOS সংস্করণে গুগলের নেটিভ Circle to Search চালুর দ্রুত জেসচার শর্টকাট থাকে না।"
         },
         "features": {
-          "en": ["Transparent launcher invoking Android VIS entry point and exiting immediately", "No overlay permission, screenshot permission, or accessibility service", "Includes explicit compatibility boundary documentation regarding Google device eligibility"],
-          "de": ["Transparenter Launcher, der Android-VIS aufruft und sofort schließt", "Keine Overlay-, Screenshot- oder Bedienungshilfen-Berechtigung", "Ehrliche Dokumentation der Google-seitigen Geräte-Einschränkungen"],
-          "bn": ["Android VIS কল করে সাথে সাথে বন্ধ হওয়া ট্রান্সপারেন্ট লঞ্চার", "কোনো ওভারলে, স্ক্রিনশট বা অ্যাক্সেসিবিলিটি পারমিশন প্রয়োজন নেই", "গুগলের ডিভাইস-যোগ্যতা সীমাবদ্ধতার স্বচ্ছ ডকুমেন্টেশন"]
+          "en": [
+            "Transparent launcher invoking Android VIS entry point and exiting immediately",
+            "No overlay permission, screenshot permission, or accessibility service",
+            "Includes explicit compatibility boundary documentation regarding Google device eligibility"
+          ],
+          "de": [
+            "Transparenter Launcher, der Android-VIS aufruft und sofort schließt",
+            "Keine Overlay-, Screenshot- oder Bedienungshilfen-Berechtigung",
+            "Ehrliche Dokumentation der Google-seitigen Geräte-Einschränkungen"
+          ],
+          "bn": [
+            "Android VIS কল করে সাথে সাথে বন্ধ হওয়া ট্রান্সপারেন্ট লঞ্চার",
+            "কোনো ওভারলে, স্ক্রিনশট বা অ্যাক্সেসিবিলিটি পারমিশন প্রয়োজন নেই",
+            "গুগলের ডিভাইস-যোগ্যতা সীমাবদ্ধতার স্বচ্ছ ডকুমেন্টেশন"
+          ]
         },
         "tools": {
           "en": "Android (API 28–36), PowerShell helper script (RUN_ALL.ps1)",
@@ -714,7 +918,8 @@
           "de": "Die Funktion ohne Root hängt von Googles Gerätefreigabe ab. Da der Launcher bewusst unsichtbar arbeitet, wird eine sachliche Spezifikationskarte gezeigt.",
           "bn": "রুট-মুক্ত কার্যকারিতা গুগলের ডিভাইস-অনুমোদনের ওপর নির্ভরশীল। লঞ্চারটির নিজস্ব দৃশ্যমান UI না থাকায় তথ্যভিত্তিক স্পেসিফিকেশন প্লেট ব্যবহৃত হয়েছে।"
         }
-      }
+      },
+      "slug": "circle-to-search"
     },
     {
       "id": "kostenlos-ai",
@@ -727,7 +932,12 @@
         "index": "04",
         "repo": "shovo127/kostenlos-ai",
         "language": "React / TypeScript",
-        "metrics": ["~12 commits", "BYOK", "Appwrite", "Failover"]
+        "metrics": [
+          "~12 commits",
+          "BYOK",
+          "Appwrite",
+          "Failover"
+        ]
       },
       "isLive": false,
       "status": {
@@ -742,7 +952,12 @@
         "de": "BYOK-Multi-KI-Chat-Prototyp mit Failover zwischen Groq, Gemini, OpenAI und Mistral sowie optionaler Websuche.",
         "bn": "Groq, Gemini, OpenAI ও Mistral-এর মধ্যে ফেইলওভার এবং ঐচ্ছিক ওয়েব সার্চসহ BYOK মাল্টি-এআই চ্যাট প্রোটোটাইপ।"
       },
-      "tags": ["React", "TypeScript", "Appwrite", "BYOK"],
+      "tags": [
+        "React",
+        "TypeScript",
+        "Appwrite",
+        "BYOK"
+      ],
       "liveUrl": null,
       "repoUrl": "https://github.com/shovo127/kostenlos-ai",
       "caseStudy": {
@@ -757,9 +972,21 @@
           "bn": "আলাদা আলাদা এআই টুলের মধ্যে বারবার পরিবর্তন ও রেট-লিমিট গবেষণার গতি কমিয়ে দেয়।"
         },
         "features": {
-          "en": ["Documented React + TypeScript + Tailwind stack", "Appwrite auth/database structure for user-owned keys", "Cloudflare Pages Function route (/api/chat) for failover requests"],
-          "de": ["Dokumentierter React-, TypeScript- und Tailwind-Stack", "Appwrite-Struktur für benutzereigene Schlüssel", "Cloudflare Pages Function (/api/chat) für Failover"],
-          "bn": ["React, TypeScript ও Tailwind কাঠামো", "ব্যবহারকারীর নিজস্ব কী-এর জন্য Appwrite কাঠামো", "ফেইলওভারের জন্য Cloudflare Pages Function (/api/chat)"]
+          "en": [
+            "Documented React + TypeScript + Tailwind stack",
+            "Appwrite auth/database structure for user-owned keys",
+            "Cloudflare Pages Function route (/api/chat) for failover requests"
+          ],
+          "de": [
+            "Dokumentierter React-, TypeScript- und Tailwind-Stack",
+            "Appwrite-Struktur für benutzereigene Schlüssel",
+            "Cloudflare Pages Function (/api/chat) für Failover"
+          ],
+          "bn": [
+            "React, TypeScript ও Tailwind কাঠামো",
+            "ব্যবহারকারীর নিজস্ব কী-এর জন্য Appwrite কাঠামো",
+            "ফেইলওভারের জন্য Cloudflare Pages Function (/api/chat)"
+          ]
         },
         "tools": {
           "en": "React, TypeScript, Tailwind CSS, Appwrite, Cloudflare Pages Functions (documented in repository README)",
@@ -776,7 +1003,8 @@
           "de": "Auf GitHub ist keine Live-URL hinterlegt. Daher wird eine sachliche Spezifikationskarte statt künstlicher UI-Grafik gezeigt.",
           "bn": "GitHub-এ কোনো লাইভ লিংক সেট করা নেই। তাই কাল্পনিক ছবির বদলে তথ্যভিত্তিক স্পেসিফিকেশন প্লেট ব্যবহৃত হয়েছে।"
         }
-      }
+      },
+      "slug": "kostenlos-ai"
     }
   ],
   "experience": [
@@ -880,5 +1108,360 @@
       "url": "https://coursera.org/verify/professional-cert/KB40F2HZWNKP"
     }
   ],
-  "gallery": []
+  "gallery": [],
+  "faqCategories": [
+    {
+      "id": "about",
+      "label": {
+        "en": "About Shovo",
+        "de": "Über Shovo",
+        "bn": "শুভ সম্পর্কে"
+      }
+    },
+    {
+      "id": "education",
+      "label": {
+        "en": "Education & Experience",
+        "de": "Ausbildung & Erfahrung",
+        "bn": "শিক্ষা ও অভিজ্ঞতা"
+      }
+    },
+    {
+      "id": "skills",
+      "label": {
+        "en": "Skills & Tools",
+        "de": "Kompetenzen & Werkzeuge",
+        "bn": "দক্ষতা ও টুলস"
+      }
+    },
+    {
+      "id": "projects",
+      "label": {
+        "en": "Projects",
+        "de": "Projekte",
+        "bn": "প্রকল্পসমূহ"
+      }
+    },
+    {
+      "id": "german",
+      "label": {
+        "en": "German Learning",
+        "de": "Deutschlernen",
+        "bn": "জার্মান ভাষা"
+      }
+    },
+    {
+      "id": "certs",
+      "label": {
+        "en": "Certifications",
+        "de": "Zertifikate",
+        "bn": "সনদপত্র"
+      }
+    },
+    {
+      "id": "community",
+      "label": {
+        "en": "Community",
+        "de": "Engagement",
+        "bn": "সামাজিক কার্যক্রম"
+      }
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Collaboration & Contact",
+        "de": "Zusammenarbeit & Kontakt",
+        "bn": "সহযোগিতা ও যোগাযোগ"
+      }
+    },
+    {
+      "id": "privacy",
+      "label": {
+        "en": "Privacy & Usage",
+        "de": "Datenschutz & Nutzung",
+        "bn": "গোপনীয়তা ও ব্যবহার"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "cat": "about",
+      "q": {
+        "en": "Who is Mohammed Thuhidul Islam Shovo?",
+        "de": "Wer ist Mohammed Thuhidul Islam Shovo?",
+        "bn": "মোহাম্মদ তৌহিদুল ইসলাম শুভ কে?"
+      },
+      "a": {
+        "en": "I am an Automobile Technology diploma graduate born in Chattogram and currently based in Dhaka, Bangladesh. My focus spans visual design, AI-assisted digital workflows, practical troubleshooting, German-language learning initiatives, and community welfare participation.",
+        "de": "Ich bin Absolvent eines Diploms in Automobiltechnik, geboren in Chattogram und derzeit ansässig in Dhaka, Bangladesch. Meine Schwerpunkte umfassen visuelles Design, KI-gestützte digitale Workflows, praktische Fehlerbehebung, Deutsch-Lerninitiativen und gesellschaftliches Engagement.",
+        "bn": "আমি চট্টগ্রাম, বাংলাদেশে জন্মগ্রহণকারী এবং বর্তমানে ঢাকা, বাংলাদেশে অবস্থানরত একজন অটোমোবাইল টেকনোলজি ডিপ্লোমা গ্র্যাজুয়েট। আমার কাজের ক্ষেত্র ভিজ্যুয়াল ডিজাইন, এআই-সহায়তা ডিজিটাল ওয়ার্কফ্লো, ব্যবহারিক সমস্যা সমাধান, জার্মান ভাষা শিক্ষামূলক উদ্যোগ এবং সামাজিক কল্যাণমূলক কার্যক্রম।"
+      }
+    },
+    {
+      "cat": "about",
+      "q": {
+        "en": "Where are you currently based?",
+        "de": "Wo leben Sie derzeit?",
+        "bn": "আপনি বর্তমানে কোথায় থাকেন?"
+      },
+      "a": {
+        "en": "I am currently based in Dhaka, Bangladesh. I was born in Chattogram, Bangladesh, and my education, internship, and portfolio activities are associated with Dhaka unless explicitly stated otherwise.",
+        "de": "Ich bin derzeit in Dhaka, Bangladesch ansässig. Geboren wurde ich in Chattogram, Bangladesch; meine Ausbildung, mein Praktikum und meine Portfolio-Aktivitäten sind mit Dhaka verbunden.",
+        "bn": "আমি বর্তমানে ঢাকা, বাংলাদেশে অবস্থান করছি। আমার জন্মস্থান চট্টগ্রাম, বাংলাদেশ; তবে আমার শিক্ষা, ইন্টার্নশিপ ও পোর্টফোলিও কার্যক্রম ঢাকার সাথে যুক্ত।"
+      }
+    },
+    {
+      "cat": "education",
+      "q": {
+        "en": "What is your academic background?",
+        "de": "Welchen schulischen und akademischen Hintergrund haben Sie?",
+        "bn": "আপনার শিক্ষাগত যোগ্যতা কী?"
+      },
+      "a": {
+        "en": "I completed a four-year Diploma in Engineering (Automobile Technology) at Dhaka Polytechnic Institute (2021–2025) after finishing my Secondary School Certificate (SSC) in Science at Mitali Bidyapith High School (2020). Full academic details are listed on the Education page.",
+        "de": "Ich habe ein vierjähriges Diplom in Automobiltechnik am Dhaka Polytechnic Institute (2021–2025) sowie das Secondary School Certificate (SSC, Naturwissenschaften) an der Mitali Bidyapith High School (2020) abgeschlossen.",
+        "bn": "আমি ঢাকা পলিটেকনিক ইনস্টিটিউট থেকে অটোমোবাইল টেকনোলজিতে চার বছর মেয়াদি ডিপ্লোমা (২০২১–২০২৫) এবং মিতালী বিদ্যাপীঠ হাই স্কুল থেকে বিজ্ঞান বিভাগে এসএসসি (২০২০) সম্পন্ন করেছি।"
+      }
+    },
+    {
+      "cat": "education",
+      "q": {
+        "en": "What did your BMW internship involve?",
+        "de": "Was umfasste Ihr BMW-Praktikum?",
+        "bn": "আপনার BMW ইন্টার্নশিপে কী কী ছিল?"
+      },
+      "a": {
+        "en": "From June to October 2024, I completed an Aftersales Service internship at Executive Motors Limited (BMW) in Dhaka, Bangladesh. It provided structured exposure to vehicle diagnosis, technical fault-analysis workflows, service processes, and customer communication.",
+        "de": "Von Juni bis Oktober 2024 absolvierte ich ein Aftersales-Service-Praktikum bei Executive Motors Limited (BMW) in Dhaka. Es bot Einblick in Fahrzeugdiagnose, technische Fehleranalyse, Serviceabläufe und Kundenkommunikation.",
+        "bn": "জুন থেকে অক্টোবর ২০২৪ পর্যন্ত ঢাকায় Executive Motors Limited (BMW)-এ আফটারসেলস সার্ভিস ইন্টার্নশিপ সম্পন্ন করেছি। এতে যানবাহন ডায়াগনসিস, ত্রুটি বিশ্লেষণ, সার্ভিস ওয়ার্কফ্লো ও গ্রাহক যোগাযোগ সম্পর্কে বাস্তব ধারণা পেয়েছি।"
+      }
+    },
+    {
+      "cat": "skills",
+      "q": {
+        "en": "Do you claim to be a senior software engineer?",
+        "de": "Bezeichnen Sie sich als Senior Software Engineer?",
+        "bn": "আপনি কি নিজেকে সিনিয়র সফটওয়্যার ইঞ্জিনিয়ার হিসেবে দাবি করেন?"
+      },
+      "a": {
+        "en": "No. This portfolio deliberately avoids inflated titles, percentage skill bars, or unsupported coding claims. I present my practical capabilities honestly across visual design, AI-assisted workflows, digital project planning, IT troubleshooting, creative media, and communication.",
+        "de": "Nein. Dieses Portfolio verzichtet bewusst auf übertriebene Titel, Prozentbalken oder unbelegte Programmierbehauptungen. Meine Fähigkeiten werden ehrlich in den Bereichen Design, KI-gestützte Workflows, Projektplanung, IT-Support, Medien und Kommunikation dargestellt.",
+        "bn": "না। এই পোর্টফোলিওতে কোনো অতিরঞ্জিত উপাধি, শতাংশ স্কিল বার বা অযাচাইকৃত কোডিং দাবি নেই। ডিজাইন, এআই-সহায়তা ওয়ার্কফ্লো, প্রজেক্ট প্ল্যানিং, আইটি সাপোর্ট, মিডিয়া ও যোগাযোগের বাস্তব সক্ষমতাই এখানে তুলে ধরা হয়েছে।"
+      }
+    },
+    {
+      "cat": "skills",
+      "q": {
+        "en": "How do you use AI tools in your work?",
+        "de": "Wie setzen Sie KI-Werkzeuge in Ihrer Arbeit ein?",
+        "bn": "আপনার কাজে এআই টুল কীভাবে ব্যবহার করেন?"
+      },
+      "a": {
+        "en": "I use AI tools and prompt engineering for structured research, productivity, drafting, visual direction, and prototyping digital workflows — always clearly distinguishing AI-assisted output from verified factual evidence.",
+        "de": "Ich nutze KI-Werkzeuge und Prompt Engineering für Recherche, Produktivität, Entwürfe, visuelle Konzepte und das Prototyping digitaler Workflows – stets klar getrennt von verifizierten Fakten.",
+        "bn": "গবেষণা, উৎপাদনশীলতা, খসড়া তৈরি, ভিজ্যুয়াল দিকনির্দেশনা এবং ডিজিটাল ওয়ার্কফ্লো প্রোটোটাইপিংয়ে আমি এআই টুল ও প্রম্পট ইঞ্জিনিয়ারিং ব্যবহার করি — সবসময় যাচাইকৃত তথ্যের সাথে পার্থক্য রেখে।"
+      }
+    },
+    {
+      "cat": "projects",
+      "q": {
+        "en": "Are all GitHub repositories listed in the main portfolio?",
+        "de": "Sind alle GitHub-Repositories im Hauptportfolio aufgeführt?",
+        "bn": "সবগুলো GitHub রিপোজিটরি কি মূল পোর্টফোলিওতে রাখা হয়েছে?"
+      },
+      "a": {
+        "en": "No. Only projects with clear evidence and relevance are featured. Repositories still marked Planned / Coming Soon (such as Smart-Scanner-Pro) or without verified public source ownership are intentionally withheld from the main showcase.",
+        "de": "Nein. Nur Projekte mit klarer Beleglage und Relevanz werden hervorgehoben. Als geplant markierte Repositories (wie Smart-Scanner-Pro) werden bewusst nicht als fertige Produkte präsentiert.",
+        "bn": "না। কেবল স্পষ্ট প্রমাণ ও প্রাসঙ্গিকতাসম্পন্ন প্রকল্পগুলোই মূল পোর্টফোলিওতে দেখানো হয়েছে। পরিকল্পিত অবস্থায় থাকা রিপোজিটরিগুলো (যেমন Smart-Scanner-Pro) ইচ্ছাকৃতভাবে মূল তালিকা থেকে বাদ রাখা হয়েছে।"
+      }
+    },
+    {
+      "cat": "projects",
+      "q": {
+        "en": "Are the project screenshots real?",
+        "de": "Sind die Projekt-Screenshots echt?",
+        "bn": "প্রকল্পের স্ক্রিনশটগুলো কি আসল?"
+      },
+      "a": {
+        "en": "Yes. Lerne Deutsch Mit Technologie and FSWO display genuine, uncropped captures of their live websites. Repositories without public user-interface screenshots use factual repository specification plates and official project banners/icons instead of fabricated mockups.",
+        "de": "Ja. Lerne Deutsch Mit Technologie und FSWO zeigen echte, ungeschnittene Aufnahmen ihrer Live-Websites. Repositories ohne öffentliche UI-Screenshots nutzen sachliche Spezifikationskarten und offizielle Logos statt künstlicher Mockups.",
+        "bn": "হ্যাঁ। Lerne Deutsch Mit Technologie এবং FSWO-তে আসল লাইভ ওয়েবসাইটের পূর্ণাঙ্গ স্ক্রিনশট ব্যবহৃত হয়েছে। যেগুলোর পাবলিক UI স্ক্রিনশট নেই, সেগুলোর জন্য কাল্পনিক ছবির বদলে তথ্যভিত্তিক স্পেসিফিকেশন প্লেট ও অফিসিয়াল লোগো দেখানো হয়েছে।"
+      }
+    },
+    {
+      "cat": "german",
+      "q": {
+        "en": "What is your current German language level?",
+        "de": "Welches Deutschniveau haben Sie aktuell?",
+        "bn": "আপনার বর্তমান জার্মান ভাষার স্তর কী?"
+      },
+      "a": {
+        "en": "German — B1 certified; currently progressing towards B2. No numerical examination score is published on this portfolio.",
+        "de": "Deutsch — B1-zertifiziert; aktuell in Weiterentwicklung Richtung B2. Es werden keine Prüfungspunktzahlen öffentlich angezeigt.",
+        "bn": "জার্মান — B1 সনদপ্রাপ্ত; বর্তমানে B2-এর লক্ষ্যে অগ্রসরমান। এই পোর্টফোলিওতে কোনো পরীক্ষার সংখ্যাগত স্কোর প্রকাশ করা হয়নি।"
+      }
+    },
+    {
+      "cat": "certs",
+      "q": {
+        "en": "Can visitors independently verify your Coursera certificates?",
+        "de": "Können Besucher Ihre Coursera-Zertifikate unabhängig prüfen?",
+        "bn": "Coursera সনদগুলো কি সরাসরি যাচাই করা যায়?"
+      },
+      "a": {
+        "en": "Yes. All five Coursera credentials on the Certifications page link directly to their live Coursera verification pages, which returned HTTP 200 matching the recipient name MOHAMMED THUHIDUL ISLAM.",
+        "de": "Ja. Alle fünf Coursera-Nachweise auf der Zertifikatsseite verlinken direkt zu den offiziellen Verifizierungsseiten (HTTP 200, Empfängername: MOHAMMED THUHIDUL ISLAM).",
+        "bn": "হ্যাঁ। সনদ পাতায় থাকা পাঁচটি Coursera সনদ সরাসরি লাইভ যাচাই লিংকের সাথে যুক্ত (HTTP 200, নাম: MOHAMMED THUHIDUL ISLAM)।"
+      }
+    },
+    {
+      "cat": "community",
+      "q": {
+        "en": "Is Friends Social Welfare Organization (FSWO) a registered NGO?",
+        "de": "Ist die Friends Social Welfare Organization (FSWO) eine registrierte NGO?",
+        "bn": "Friends Social Welfare Organization (FSWO) কি নিবন্ধিত এনজিও?"
+      },
+      "a": {
+        "en": "No. FSWO is an unregistered community welfare initiative active since 2019. It is not a formally registered NGO or licensed charity, and this portfolio never implies otherwise.",
+        "de": "Nein. FSWO ist eine nicht registrierte Gemeinschaftsinitiative, aktiv seit 2019. Sie ist keine eingetragene NGO oder lizenzierte Wohltätigkeitsorganisation.",
+        "bn": "না। FSWO ২০১৯ সাল থেকে সক্রিয় একটি অনিবন্ধিত সামাজিক কল্যাণমূলক উদ্যোগ। এটি নিবন্ধিত এনজিও বা সরকারিভাবে নিবন্ধিত দাতব্য সংস্থা নয়।"
+      }
+    },
+    {
+      "cat": "contact",
+      "q": {
+        "en": "How can I get in touch or collaborate?",
+        "de": "Wie kann ich Sie kontaktieren oder zusammenarbeiten?",
+        "bn": "কীভাবে যোগাযোগ বা সহযোগিতা করা যায়?"
+      },
+      "a": {
+        "en": "You can use the contact form on the Contact page or reach out via the verified GitHub, LinkedIn, Facebook, or Instagram links. Phone numbers and residential addresses are intentionally kept private.",
+        "de": "Nutzen Sie das Kontaktformular auf der Kontaktseite oder die verifizierten Links zu GitHub, LinkedIn, Facebook oder Instagram. Telefonnummern und Wohnadressen bleiben privat.",
+        "bn": "যোগাযোগ পাতার ফর্ম ব্যবহার করতে পারেন অথবা যাচাইকৃত GitHub, LinkedIn, Facebook বা Instagram লিংকের মাধ্যমে বার্তা পাঠাতে পারেন। ফোন নম্বর ও বাসার ঠিকানা গোপন রাখা হয়েছে।"
+      }
+    },
+    {
+      "cat": "privacy",
+      "q": {
+        "en": "Is my personal data sold or used for advertising?",
+        "de": "Werden meine Daten verkauft oder für Werbung genutzt?",
+        "bn": "আমার ব্যক্তিগত তথ্য কি বিক্রি বা বিজ্ঞাপনে ব্যবহৃত হয়?"
+      },
+      "a": {
+        "en": "No. This portfolio runs no advertising trackers or data sales. Messages submitted through the contact or question forms are stored solely in a private Cloudflare D1 database to review and respond to your inquiry.",
+        "de": "Nein. Dieses Portfolio nutzt keine Werbe-Tracker und verkauft keine Daten. Nachrichten aus Kontakt- oder Frageformularen werden ausschließlich zur Bearbeitung in einer privaten Cloudflare-D1-Datenbank gespeichert.",
+        "bn": "না। এই পোর্টফোলিওতে কোনো বিজ্ঞাপন ট্র্যাকার নেই এবং কোনো তথ্য বিক্রি করা হয় না। ফর্মের মাধ্যমে পাঠানো বার্তা কেবল আপনার প্রশ্নের উত্তর দেওয়ার জন্যই নিরাপদ Cloudflare D1 ডেটাবেজে সংরক্ষিত হয়।"
+      }
+    }
+  ],
+  "qa": [
+    {
+      "id": "approach",
+      "topic": {
+        "en": "Working Approach",
+        "de": "Arbeitsweise",
+        "bn": "কাজের পদ্ধতি"
+      },
+      "q": {
+        "en": "How do you approach a new digital project or idea?",
+        "de": "Wie gehen Sie an ein neues digitales Projekt heran?",
+        "bn": "একটি নতুন ডিজিটাল প্রকল্প কীভাবে শুরু করেন?"
+      },
+      "a": {
+        "en": "I start by clarifying the real problem and checking what actually exists before choosing visual styling or tools. I prefer structured outlines, clear visual hierarchy, factual documentation, and step-by-step iteration over rushed output or exaggerated claims.",
+        "de": "Ich beginne damit, das tatsächliche Problem zu klären und vorhandene Fakten zu prüfen, bevor ich Gestaltung oder Werkzeuge auswähle. Strukturierte Planung, klare visuelle Hierarchie und ehrliche Dokumentation stehen vor schnellen Ergebnissen.",
+        "bn": "আমি প্রথমে প্রকৃত সমস্যা ও বাস্তব তথ্য যাচাই করি, তারপর ভিজ্যুয়াল ডিজাইন ও টুল বেছে নিই। তাড়াহুড়ো বা অতিরঞ্জনের বদলে কাঠামোবদ্ধ পরিকল্পনা, স্পষ্ট হায়ারার্কি ও স্বচ্ছ ডকুমেন্টেশনে গুরুত্ব দিই।"
+      }
+    },
+    {
+      "id": "contribution",
+      "topic": {
+        "en": "Contribution & Transparency",
+        "de": "Beitrag & Transparenz",
+        "bn": "অবদান ও স্বচ্ছতা"
+      },
+      "q": {
+        "en": "What is your actual role across the featured projects?",
+        "de": "Welche Rolle hatten Sie konkret bei den vorgestellten Projekten?",
+        "bn": "উপস্থাপিত প্রকল্পগুলোতে আপনার প্রকৃত ভূমিকা কী?"
+      },
+      "a": {
+        "en": "Across these projects, my contribution centres on concept initiation, problem definition, learner/user perspective, content direction, visual curation, AI-assisted prototyping, documentation, and ongoing repository or platform stewardship under shovo127.",
+        "de": "Mein Beitrag konzentriert sich auf Konzeptinitiative, Problemdefinition, Nutzerperspektive, Inhaltssteuerung, visuelle Auswahl, KI-gestütztes Prototyping, Dokumentation und Pflege unter shovo127.",
+        "bn": "প্রকল্পগুলোতে আমার অবদান মূলত ধারণা সূচনা, সমস্যা নির্ধারণ, ব্যবহারকারী দৃষ্টিভঙ্গি, কনটেন্ট দিকনির্দেশনা, ভিজ্যুয়াল নির্বাচন, এআই-সহায়তা প্রোটোটাইপিং, ডকুমেন্টেশন ও shovo127-এর অধীনে রক্ষণাবেক্ষণ।"
+      }
+    },
+    {
+      "id": "tools",
+      "topic": {
+        "en": "Technologies & Evidence",
+        "de": "Technologien & Belege",
+        "bn": "প্রযুক্তি ও প্রমাণ"
+      },
+      "q": {
+        "en": "Which technologies are genuinely documented in your projects?",
+        "de": "Welche Technologien sind in Ihren Projekten tatsächlich belegt?",
+        "bn": "আপনার প্রকল্পগুলোতে কোন প্রযুক্তিগুলো প্রকৃতপক্ষে নথিভুক্ত?"
+      },
+      "a": {
+        "en": "Each public repository documents its own stack: Noti-Fixer uses Python 3.8+ and ADB; Circle to Search uses Android (API 28–36) and PowerShell helper scripts; Kostenlos AI documents React, TypeScript, Tailwind CSS, Appwrite, and Cloudflare Pages Functions. Documenting a stack in a project does not mean claiming senior solo software engineering mastery.",
+        "de": "Jedes öffentliche Repository belegt seinen eigenen Stack: Noti-Fixer nutzt Python 3.8+ und ADB; Circle to Search nutzt Android (API 28–36) und PowerShell; Kostenlos AI dokumentiert React, TypeScript, Tailwind, Appwrite und Cloudflare Pages Functions.",
+        "bn": "প্রতিটি পাবলিক রিপোজিটরিতে ব্যবহৃত প্রযুক্তি আলাদাভাবে নথিভুক্ত: Noti-Fixer-এ Python ও ADB; Circle to Search-এ Android ও PowerShell; Kostenlos AI-এ React, TypeScript, Tailwind, Appwrite ও Cloudflare Pages Functions।"
+      }
+    },
+    {
+      "id": "status",
+      "topic": {
+        "en": "Status & Roadmap",
+        "de": "Status & Planung",
+        "bn": "বর্তমান অবস্থা"
+      },
+      "q": {
+        "en": "How do you distinguish live work from experimental or planned repositories?",
+        "de": "Wie trennen Sie fertige Projekte von experimentellen oder geplanten?",
+        "bn": "লাইভ প্রকল্প ও পরীক্ষামূলক বা পরিকল্পিত কাজের পার্থক্য কীভাবে করেন?"
+      },
+      "a": {
+        "en": "Live platforms like Lerne Deutsch Mit Technologie return verified HTTP 200 responses and genuine screenshots. Public utilities like Noti-Fixer and Circle to Search link directly to active GitHub repositories. Unreleased concepts like Smart-Scanner-Pro remain excluded from the main portfolio until working builds exist.",
+        "de": "Live-Plattformen wie Lerne Deutsch Mit Technologie sind per HTTP 200 erreichbar und durch echte Screenshots belegt. Unveröffentlichte Konzepte wie Smart-Scanner-Pro bleiben bewusst außen vor.",
+        "bn": "লাইভ প্ল্যাটফর্ম যেমন Lerne Deutsch Mit Technologie সরাসরি HTTP 200 ও আসল স্ক্রিনশটে যাচাইকৃত। Smart-Scanner-Pro-এর মতো অপ্রকাশিত পরিকল্পনা মূল তালিকা থেকে আলাদা রাখা হয়েছে।"
+      }
+    },
+    {
+      "id": "collaboration",
+      "topic": {
+        "en": "Collaboration",
+        "de": "Zusammenarbeit",
+        "bn": "সহযোগিতা"
+      },
+      "q": {
+        "en": "What kinds of collaborations or opportunities are welcome?",
+        "de": "Welche Art von Zusammenarbeit oder Anfragen sind willkommen?",
+        "bn": "কোন ধরনের সহযোগিতা বা কাজের প্রস্তাব গ্রহণ করেন?"
+      },
+      "a": {
+        "en": "I welcome conversations about visual design, digital content workflows, IT support/troubleshooting roles, German-language educational projects, automotive aftersales environments, and meaningful community initiatives.",
+        "de": "Ich freue mich über Gespräche zu visuellem Design, digitalen Content-Workflows, IT-Support, deutschsprachigen Bildungsprojekten, Automobil-Aftersales und sinnvollen Gemeinschaftsinitiativen.",
+        "bn": "ভিজ্যুয়াল ডিজাইন, ডিজিটাল কনটেন্ট ওয়ার্কফ্লো, আইটি সাপোর্ট, জার্মান ভাষাভিত্তিক শিক্ষামূলক প্রকল্প, অটোমোটিভ আফটারসেলস এবং অর্থবহ সামাজিক উদ্যোগ নিয়ে যোগাযোগকে স্বাগত জানাই।"
+      }
+    },
+    {
+      "id": "learning",
+      "topic": {
+        "en": "Current Learning",
+        "de": "Aktuelles Lernen",
+        "bn": "চলমান শিক্ষা"
+      },
+      "q": {
+        "en": "What are you actively learning right now?",
+        "de": "Woran arbeiten und lernen Sie aktuell?",
+        "bn": "বর্তমানে আপনি কী শিখছেন?"
+      },
+      "a": {
+        "en": "I am actively progressing from B1 towards German B2, deepening practical visual communication and multimedia editing, and refining structured AI-assisted research and workflow habits.",
+        "de": "Ich entwickle meine Deutschkenntnisse gezielt von B1 Richtung B2 weiter, vertiefe visuelle Kommunikation und Medienbearbeitung und verfeinere strukturierte KI-gestützte Arbeitsabläufe.",
+        "bn": "আমি জার্মান B1 থেকে B2-এর লক্ষ্যে অগ্রসর হচ্ছি এবং পাশাপাশি ভিজ্যুয়াল কমিউনিকেশন, মাল্টিমিডিয়া এডিটিং ও কাঠামোবদ্ধ এআই-সহায়তা ওয়ার্কফ্লো অনুশীলন করছি।"
+      }
+    }
+  ]
 }

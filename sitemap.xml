@@ -12,15 +12,391 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/"/>
     <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/"/>
-    <priority>0.9</priority>
+    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://shovo127.github.io/bn/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/"/>
     <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/"/>
-    <priority>0.9</priority>
+    <priority>1.0</priority>
   </url>
-  <url><loc>https://shovo127.github.io/privacy/</loc><priority>0.3</priority></url>
-  <url><loc>https://shovo127.github.io/usage-policy/</loc><priority>0.3</priority></url>
+  <url>
+    <loc>https://shovo127.github.io/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/about/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/about/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/about/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/projects/lerne-deutsch-mit-technologie/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/lerne-deutsch-mit-technologie/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/lerne-deutsch-mit-technologie/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/lerne-deutsch-mit-technologie/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/projects/lerne-deutsch-mit-technologie/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/lerne-deutsch-mit-technologie/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/lerne-deutsch-mit-technologie/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/lerne-deutsch-mit-technologie/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/projects/lerne-deutsch-mit-technologie/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/lerne-deutsch-mit-technologie/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/lerne-deutsch-mit-technologie/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/lerne-deutsch-mit-technologie/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/projects/noti-fixer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/noti-fixer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/noti-fixer/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/noti-fixer/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/projects/noti-fixer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/noti-fixer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/noti-fixer/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/noti-fixer/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/projects/noti-fixer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/noti-fixer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/noti-fixer/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/noti-fixer/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/projects/circle-to-search/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/circle-to-search/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/circle-to-search/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/circle-to-search/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/projects/circle-to-search/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/circle-to-search/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/circle-to-search/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/circle-to-search/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/projects/circle-to-search/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/circle-to-search/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/circle-to-search/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/circle-to-search/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/projects/kostenlos-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/kostenlos-ai/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/kostenlos-ai/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/kostenlos-ai/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/projects/kostenlos-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/kostenlos-ai/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/kostenlos-ai/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/kostenlos-ai/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/projects/kostenlos-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/kostenlos-ai/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/kostenlos-ai/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/kostenlos-ai/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/experience/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/experience/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/experience/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/experience/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/experience/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/experience/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/experience/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/experience/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/experience/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/experience/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/experience/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/experience/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/education/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/education/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/education/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/education/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/education/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/education/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/education/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/education/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/education/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/education/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/education/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/education/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/skills/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/skills/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/skills/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/skills/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/skills/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/skills/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/skills/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/skills/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/skills/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/skills/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/skills/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/skills/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/certifications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/certifications/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/certifications/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/certifications/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/certifications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/certifications/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/certifications/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/certifications/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/certifications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/certifications/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/certifications/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/certifications/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/community/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/community/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/community/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/community/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/community/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/community/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/community/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/community/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/community/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/community/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/community/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/community/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/photography/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/photography/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/photography/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/photography/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/photography/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/photography/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/photography/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/photography/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/photography/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/photography/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/photography/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/photography/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/faq/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/faq/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/faq/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/faq/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/faq/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/faq/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/faq/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/faq/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/faq/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/qa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/qa/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/qa/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/qa/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/qa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/qa/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/qa/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/qa/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/qa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/qa/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/qa/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/qa/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/contact/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/contact/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/contact/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/privacy/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/privacy/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/privacy/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/usage-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/usage-policy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/usage-policy/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/usage-policy/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/usage-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/usage-policy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/usage-policy/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/usage-policy/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/usage-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/usage-policy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/usage-policy/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/usage-policy/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/accessibility/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/accessibility/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/accessibility/"/>
+    <priority>0.6</priority>
+  </url>
 </urlset>
