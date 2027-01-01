@@ -299,14 +299,47 @@ html[lang="bn"] .section-title em {
   50% { opacity: 0.42; transform: scale(0.86); }
 }
 
+/* Refined single-entrance SVG monogram reveal (Jesko-inspired restraint, zero continuous blinking) */
+@keyframes mono-stroke {
+  from { stroke-dashoffset: 64; opacity: 0.25; }
+  to { stroke-dashoffset: 0; opacity: 1; }
+}
+@keyframes mono-fade {
+  from { opacity: 0; transform: scale(0.75); }
+  to { opacity: 1; transform: scale(1); }
+}
+.brand-monogram .mono-s {
+  stroke-dasharray: 64;
+  stroke-dashoffset: 0;
+  animation: mono-stroke 950ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.brand-monogram .mono-dot {
+  transform-origin: 23.5px 8.5px;
+  animation: mono-fade 650ms cubic-bezier(0.22, 1, 0.36, 1) 420ms both;
+}
+.brand:hover .brand-monogram .mono-frame {
+  stroke: var(--accent-warm);
+  transition: stroke 260ms ease;
+}
+.project-media.editorial-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  transition: transform 700ms var(--ease-out);
+}
+.project-card:hover .project-media.editorial-frame img {
+  transform: scale(1.025);
+}
+
 .logo-pulse {
-  animation: logo-breathe 4.4s ease-in-out infinite;
+  animation: none;
 }
 
 .pulse-dot {
   transform-origin: center;
   transform-box: fill-box;
-  animation: dot-pulse 3.4s ease-in-out infinite;
+  animation: none;
 }
 
 .live-pulse,

@@ -19,20 +19,21 @@
     "ldmt": "https://lernedeutschmittechnologie.tech/",
     "fswo": "https://fswo-bd.social/",
     "facebook": "https://www.facebook.com/thuhidulisla",
-    "instagram": "https://www.instagram.com/thuhidul_islamshovo/"
+    "instagram": "https://www.instagram.com/thuhidul_islamshovo/",
+    "email": "tshovo127@gmail.com"
   },
   "seo": {
     "en": {
-      "title": "Mohammed Thuhidul Islam Shovo — Based in Dhaka, Bangladesh",
-      "description": "Personal portfolio of Mohammed Thuhidul Islam Shovo — born in Chattogram and based in Dhaka, Bangladesh. Automobile Technology graduate, BMW aftersales internship (Dhaka), visual design, AI-assisted workflows, German (B1 certified, progressing towards B2), and verified projects."
+      "title": "Mohammed Thuhidul Islam Shovo — Automobile Technology, Design & Digital Projects",
+      "description": "Portfolio of Mohammed Thuhidul Islam Shovo — born in Chattogram, based in Dhaka, Bangladesh. Automobile Technology graduate, BMW aftersales internship (Dhaka), visual design, IT support, digital projects, and German B1 (progressing towards B2)."
     },
     "de": {
-      "title": "Mohammed Thuhidul Islam Shovo — Ansässig in Dhaka, Bangladesch",
-      "description": "Persönliches Portfolio von Mohammed Thuhidul Islam Shovo – geboren in Chattogram, wohnhaft in Dhaka, Bangladesch. Automobiltechnik, BMW-Aftersales-Praktikum (Dhaka), visuelles Design, KI-gestützte Workflows, Deutsch (B1-zertifiziert, Ziel B2) und verifizierte Projekte."
+      "title": "Mohammed Thuhidul Islam Shovo — Automobiltechnik, Design & digitale Projekte",
+      "description": "Portfolio von Mohammed Thuhidul Islam Shovo – geboren in Chattogram, ansässig in Dhaka, Bangladesch. Automobiltechnik, BMW-Aftersales-Praktikum (Dhaka), visuelles Design, IT-Support, digitale Projekte und Deutsch B1 (Ziel B2)."
     },
     "bn": {
-      "title": "মোহাম্মদ তৌহিদুল ইসলাম শুভ — ঢাকা, বাংলাদেশ",
-      "description": "মোহাম্মদ তৌহিদুল ইসলাম শুভ-এর ব্যক্তিগত পোর্টফোলিও — জন্মস্থান চট্টগ্রাম, বর্তমান অবস্থান ঢাকা, বাংলাদেশ। অটোমোবাইল টেকনোলজি, BMW আফটারসেলস ইন্টার্নশিপ (ঢাকা), ভিজ্যুয়াল ডিজাইন, এআই-সহায়তা ওয়ার্কফ্লো, জার্মান (B1 সনদপ্রাপ্ত, B2-এর লক্ষ্যে অগ্রসরমান) এবং যাচাইকৃত প্রকল্পসমূহ।"
+      "title": "মোহাম্মদ তৌহিদুল ইসলাম শুভ — অটোমোবাইল টেকনোলজি, ডিজাইন ও ডিজিটাল প্রকল্প",
+      "description": "মোহাম্মদ তৌহিদুল ইসলাম শুভ-এর পোর্টফোলিও — জন্মস্থান চট্টগ্রাম, বর্তমান অবস্থান ঢাকা, বাংলাদেশ। অটোমোবাইল টেকনোলজি, BMW আফটারসেলস ইন্টার্নশিপ (ঢাকা), ভিজ্যুয়াল ডিজাইন, আইটি সাপোর্ট, ডিজিটাল প্রকল্প ও জার্মান B1 (B2 প্রস্তুতি)।"
     }
   },
   "ui": {
@@ -53,7 +54,7 @@
         "eyebrow": "Based in Dhaka, Bangladesh",
         "titleLine1": "Mohammed Thuhidul",
         "titleLine2": "Islam Shovo",
-        "subtitle": "Automobile Technology diploma graduate working across visual design, AI-assisted digital workflows, practical troubleshooting, and German-language learning initiatives.",
+        "subtitle": "Automobile Technology graduate focused on visual design, IT support, practical troubleshooting, digital project coordination, and German-language education.",
         "ctaPrimary": "Explore Projects",
         "ctaSecondary": "Get in Touch",
         "portraitCaptionLeft": "Original Portrait · Uncropped",
@@ -62,8 +63,8 @@
           "Based in Dhaka, Bangladesh",
           "Automobile Technology",
           "Visual Design",
-          "AI-Assisted Workflows",
-          "Digital Project Planning",
+          "IT Support & Troubleshooting",
+          "Digital Project Coordination",
           "BMW Aftersales Internship",
           "German B1 → B2",
           "Community Engagement"
@@ -73,9 +74,9 @@
         "eyebrow": "01 / Profile",
         "title": "Practical curiosity, <em>structured execution</em>",
         "paragraphs": [
-          "I am Mohammed Thuhidul Islam Shovo — known professionally as Shovo. Born in Chattogram, Bangladesh and currently based in Dhaka, Bangladesh, I bring together clear visual thinking, practical technology tools, and disciplined documentation.",
-          "My background combines structured technical exposure during my BMW aftersales service internship in Dhaka, independent digital project creation such as Lerne Deutsch Mit Technologie, and ongoing community welfare participation through Friends Social Welfare Organization (FSWO) since 2019.",
-          "After completing B1 certification, I am currently progressing towards German B2 while continuing to refine my work across visual communication, AI-assisted workflows, and multimedia storytelling."
+          "I am Mohammed Thuhidul Islam Shovo — known professionally as Shovo. Born in Chattogram, Bangladesh and currently based in Dhaka, Bangladesh, I focus on clear visual communication, practical IT support, structured documentation, and purposeful digital projects.",
+          "My background brings together hands-on exposure during my BMW aftersales service internship in Dhaka, independent digital initiatives such as Lerne Deutsch Mit Technologie, and ongoing community engagement with Friends Social Welfare Organization (FSWO) since 2019.",
+          "German — B1 certified; currently progressing towards B2. I continue to strengthen my work across graphic design, multimedia editing, technical documentation, and international collaboration."
         ],
         "facts": [
           {
@@ -101,12 +102,12 @@
         "eyebrow": "02 / Capabilities",
         "title": "Disciplines & <em>practical focus</em>",
         "lead": "Grouped honestly by practical experience, working knowledge, and active learning — without invented scores or percentage bars.",
-        "note": "AI-assisted work is presented transparently as workflow improvement, direction, and structured exploration rather than unverified manual software engineering."
+        "note": "Capabilities are grouped transparently by practical exposure, coursework, and active learning — without percentage bars or inflated engineering titles."
       },
       "projects": {
         "eyebrow": "03 / Selected Work",
         "title": "Evidence-backed <em>projects</em>",
-        "lead": "Genuine live captures represent shipped websites; repositories without public UI screenshots are presented with honest editorial specification plates — never fake mockups or generic AI artwork.",
+        "lead": "Selected projects supported by public repositories and live websites. Each project is presented with a dedicated editorial visual — never presented as a fabricated product screenshot.",
         "viewCase": "Read Case Study",
         "liveLink": "Visit Live Site",
         "repoLink": "Public Repository",
@@ -119,7 +120,7 @@
           "contribution": "Actual Contribution",
           "status": "Current Status",
           "decisions": "Scope & Limitations",
-          "visualNoteReal": "Genuine live capture · Uncropped",
+          "visualNoteReal": "Editorial visual representation",
           "visualNoteSpec": "Editorial repository specification — no fabricated screenshot"
         }
       },
@@ -142,8 +143,8 @@
       "community": {
         "eyebrow": "07 / Community",
         "title": "Friends Social Welfare <em>Organization</em>",
-        "badge": "Unregistered Community Initiative · Since 2019",
-        "body": "Active involvement since 2019 in Bangladesh-focused grassroots welfare activities through Friends Social Welfare Organization (FSWO). FSWO is an unregistered community initiative — it is not a formally registered NGO or licensed charity, and no beneficiary identities or unsupported counts are published here.",
+        "badge": "Community Engagement · 2019–Present",
+        "body": "Community Engagement — Friends Social Welfare Organization (FSWO), Bangladesh | 2019–Present. Contributing to community initiatives focused on education, essential supplies, seasonal assistance and support for disadvantaged families.",
         "activities": [
           "Food Assistance",
           "Family Support",
@@ -201,7 +202,7 @@
         "eyebrow": "Ansässig in Dhaka, Bangladesch",
         "titleLine1": "Mohammed Thuhidul",
         "titleLine2": "Islam Shovo",
-        "subtitle": "Absolvent der Automobiltechnik mit Schwerpunkt auf visuellem Design, KI-gestützten digitalen Workflows, praktischer Fehleranalyse und Deutsch-Lerninitiativen.",
+        "subtitle": "Absolvent der Automobiltechnik mit Fokus auf visuelles Design, IT-Support, praktische Fehleranalyse, digitale Projektkoordination und Deutsch-Lerninitiativen.",
         "ctaPrimary": "Projekte ansehen",
         "ctaSecondary": "Kontakt aufnehmen",
         "portraitCaptionLeft": "Originalporträt · Ungeschnitten",
@@ -210,8 +211,8 @@
           "Ansässig in Dhaka, Bangladesch",
           "Automobiltechnik",
           "Visuelles Design",
-          "KI-gestützte Workflows",
-          "Digitale Projektplanung",
+          "IT-Support & Fehleranalyse",
+          "Digitale Projektkoordination",
           "BMW Aftersales-Praktikum",
           "Deutsch B1 → B2",
           "Gesellschaftliches Engagement"
@@ -221,9 +222,9 @@
         "eyebrow": "01 / Profil",
         "title": "Praktische Neugier, <em>strukturierte Umsetzung</em>",
         "paragraphs": [
-          "Ich bin Mohammed Thuhidul Islam Shovo – bekannt als Shovo. Geboren in Chattogram, Bangladesch und derzeit ansässig in Dhaka, Bangladesch, verbinde ich klare visuelle Kommunikation, praxisorientierte digitale Werkzeuge und saubere Dokumentation.",
-          "Mein Hintergrund vereint strukturierte Einblicke während meines BMW-Aftersales-Praktikums in Dhaka, eigenständige digitale Projekte wie Lerne Deutsch Mit Technologie sowie kontinuierliches soziales Engagement bei der Friends Social Welfare Organization (FSWO) seit 2019.",
-          "Nach bestandener B1-Zertifizierung entwickle ich meine Deutschkenntnisse derzeit gezielt Richtung B2 weiter und vertiefe meine Arbeit in visueller Kommunikation, KI-gestützten Workflows und multimedialer Gestaltung."
+          "Ich bin Mohammed Thuhidul Islam Shovo – bekannt als Shovo. Geboren in Chattogram, Bangladesch und derzeit ansässig in Dhaka, Bangladesch, verbinde ich klare visuelle Kommunikation, praxisorientierten IT-Support, strukturierte Dokumentation und sinnvolle digitale Projekte.",
+          "Mein Hintergrund vereint praktische Einblicke während meines BMW-Aftersales-Praktikums in Dhaka, eigenständige Initiativen wie Lerne Deutsch Mit Technologie sowie kontinuierliches gesellschaftliches Engagement bei der Friends Social Welfare Organization (FSWO) seit 2019.",
+          "Deutsch — B1-zertifiziert; aktuell in Weiterentwicklung Richtung B2. Ich vertiefe meine Arbeit kontinuierlich in Grafikdesign, Medienbearbeitung, technischer Dokumentation und internationaler Zusammenarbeit."
         ],
         "facts": [
           {
@@ -249,12 +250,12 @@
         "eyebrow": "02 / Kompetenzen",
         "title": "Bereiche & <em>praktischer Fokus</em>",
         "lead": "Ehrlich gegliedert nach praktischer Erfahrung, anwendungsbereitem Wissen und aktivem Lernen – ohne erfundene Prozentwerte oder Skill-Balken.",
-        "note": "KI-gestützte Arbeit wird transparent als Workflow-Optimierung, Steuerung und strukturierte Exploration dargestellt – nicht als unbelegte Softwareentwicklung."
+        "note": "Kompetenzen werden sachlich nach praktischer Erfahrung, Weiterbildung und aktivem Lernen gegliedert – ohne Prozentbalken oder übertriebene Titel."
       },
       "projects": {
         "eyebrow": "03 / Ausgewählte Arbeiten",
         "title": "Belegte <em>Projekte</em>",
-        "lead": "Echte Live-Aufnahmen zeigen aktive Websites; Repositories ohne öffentliche UI-Screenshots werden mit sachlichen Spezifikationskarten dargestellt – ohne erfundene Mockups oder KI-Grafiken.",
+        "lead": "Ausgewählte Projekte mit öffentlichen Repositories und Live-Websites. Jedes Projekt wird mit einer eigenen redaktionellen Grafik präsentiert – nicht als erfundener Screenshot.",
         "viewCase": "Fallstudie öffnen",
         "liveLink": "Live-Seite besuchen",
         "repoLink": "Öffentliches Repository",
@@ -267,7 +268,7 @@
           "contribution": "Tatsächlicher Beitrag",
           "status": "Aktueller Status",
           "decisions": "Umfang & Grenzen",
-          "visualNoteReal": "Echte Live-Aufnahme · Ungeschnitten",
+          "visualNoteReal": "Redaktionelle Darstellung",
           "visualNoteSpec": "Sachliche Repository-Spezifikation – kein erfundener Screenshot"
         }
       },
@@ -290,8 +291,8 @@
       "community": {
         "eyebrow": "07 / Engagement",
         "title": "Friends Social Welfare <em>Organization</em>",
-        "badge": "Nicht registrierte Gemeinschaftsinitiative · Seit 2019",
-        "body": "Engagement seit 2019 in lokalen Hilfsaktivitäten in Bangladesch über die Friends Social Welfare Organization (FSWO). FSWO ist eine nicht registrierte Gemeinschaftsinitiative – keine formell eingetragene NGO oder gemeinnützige Stiftung.",
+        "badge": "Gesellschaftliches Engagement · Seit 2019",
+        "body": "Gesellschaftliches Engagement — Friends Social Welfare Organization (FSWO), Bangladesch | 2019–heute. Mitarbeit an Gemeinschaftsinitiativen mit Fokus auf Bildung, Grundversorgung, saisonale Unterstützung und Hilfe für benachteiligte Familien.",
         "activities": [
           "Lebensmittelhilfe",
           "Familienunterstützung",
@@ -349,7 +350,7 @@
         "eyebrow": "বর্তমান অবস্থান: ঢাকা, বাংলাদেশ",
         "titleLine1": "মোহাম্মদ তৌহিদুল",
         "titleLine2": "ইসলাম শুভ",
-        "subtitle": "অটোমোবাইল টেকনোলজি ডিপ্লোমা গ্র্যাজুয়েট — ভিজ্যুয়াল ডিজাইন, এআই-সহায়তা ডিজিটাল ওয়ার্কফ্লো, ব্যবহারিক সমস্যা সমাধান এবং জার্মান ভাষা শিক্ষামূলক উদ্যোগে কাজ করছি।",
+        "subtitle": "অটোমোবাইল টেকনোলজি গ্র্যাজুয়েট — ভিজ্যুয়াল ডিজাইন, আইটি সাপোর্ট, ব্যবহারিক সমস্যা সমাধান, ডিজিটাল প্রজেক্ট সমন্বয় এবং জার্মান ভাষা শিক্ষামূলক উদ্যোগে কাজ করছি।",
         "ctaPrimary": "প্রকল্প দেখুন",
         "ctaSecondary": "যোগাযোগ করুন",
         "portraitCaptionLeft": "মূল পোর্ট্রেট · পূর্ণ ফ্রেম",
@@ -358,8 +359,8 @@
           "বর্তমান অবস্থান: ঢাকা, বাংলাদেশ",
           "অটোমোবাইল টেকনোলজি",
           "ভিজ্যুয়াল ডিজাইন",
-          "এআই-সহায়তা ওয়ার্কফ্লো",
-          "ডিজিটাল প্রজেক্ট প্ল্যানিং",
+          "আইটি সাপোর্ট ও ট্রাবলশুটিং",
+          "ডিজিটাল প্রজেক্ট সমন্বয়",
           "BMW আফটারসেলস ইন্টার্নশিপ",
           "জার্মান B1 → B2",
           "সামাজিক কার্যক্রম"
@@ -369,9 +370,9 @@
         "eyebrow": "০১ / পরিচিতি",
         "title": "বাস্তব কৌতূহল, <em>গোছানো উপস্থাপনা</em>",
         "paragraphs": [
-          "আমি মোহাম্মদ তৌহিদুল ইসলাম শুভ। আমার জন্মস্থান চট্টগ্রাম, বাংলাদেশ এবং বর্তমানে আমি ঢাকা, বাংলাদেশে অবস্থান করছি। স্পষ্ট ভিজ্যুয়াল চিন্তা, কার্যকর ডিজিটাল টুল এবং নির্ভরযোগ্য ডকুমেন্টেশনের সমন্বয়ে কাজ করাই আমার লক্ষ্য।",
-          "আমার অভিজ্ঞতায় রয়েছে ঢাকায় BMW আফটারসেলস সার্ভিসে সুশৃঙ্খল প্রযুক্তিগত ইন্টার্নশিপ, Lerne Deutsch Mit Technologie-এর মতো স্বাধীন ডিজিটাল প্রকল্প এবং ২০১৯ সাল থেকে Friends Social Welfare Organization (FSWO)-এর মাধ্যমে সামাজিক কল্যাণমূলক কার্যক্রম।",
-          "জার্মান B1 সনদ অর্জনের পর বর্তমানে আমি B2-এর লক্ষ্যে অগ্রসরমান এবং পাশাপাশি ভিজ্যুয়াল কমিউনিকেশন, এআই-সহায়তা ওয়ার্কফ্লো ও মাল্টিমিডিয়া কনটেন্ট নির্মাণে দক্ষতা বাড়াচ্ছি।"
+          "আমি মোহাম্মদ তৌহিদুল ইসলাম শুভ। আমার জন্মস্থান চট্টগ্রাম, বাংলাদেশ এবং বর্তমানে ঢাকা, বাংলাদেশে অবস্থান করছি। স্পষ্ট ভিজ্যুয়াল কমিউনিকেশন, কার্যকর আইটি সাপোর্ট, সুশৃঙ্খল ডকুমেন্টেশন এবং বাস্তবমুখী ডিজিটাল প্রকল্পে আমার আগ্রহ।",
+          "আমার অভিজ্ঞতায় রয়েছে ঢাকায় BMW আফটারসেলস সার্ভিস ইন্টার্নশিপ, Lerne Deutsch Mit Technologie-এর মতো স্বাধীন উদ্যোগ এবং ২০১৯ সাল থেকে Friends Social Welfare Organization (FSWO)-এর মাধ্যমে সামাজিক কার্যক্রম।",
+          "জার্মান — B1 সনদপ্রাপ্ত; বর্তমানে B2-এর লক্ষ্যে অগ্রসরমান। পাশাপাশি গ্রাফিক ডিজাইন, মাল্টিমিডিয়া এডিটিং ও কারিগরি ডকুমেন্টেশনে দক্ষতা বাড়াচ্ছি।"
         ],
         "facts": [
           {
@@ -397,12 +398,12 @@
         "eyebrow": "০২ / দক্ষতা ও সক্ষমতা",
         "title": "কাজের ক্ষেত্র ও <em>বাস্তব সক্ষমতা</em>",
         "lead": "কোনো কাল্পনিক শতাংশ বা স্কিল বার ছাড়াই ব্যবহারিক অভিজ্ঞতা, কার্যকর জ্ঞান এবং চলমান শিক্ষার ভিত্তিতে সাজানো।",
-        "note": "এআই-সহায়তা কাজকে স্বচ্ছভাবে ওয়ার্কফ্লো উন্নয়ন, দিকনির্দেশনা ও কাঠামোবদ্ধ অনুসন্ধান হিসেবে উপস্থাপন করা হয়েছে।"
+        "note": "কোনো কাল্পনিক শতাংশ বা অতিরঞ্জিত উপাধি ছাড়াই বাস্তব অভিজ্ঞতা, কোর্সওয়ার্ক ও চলমান শিক্ষার ভিত্তিতে সাজানো।"
       },
       "projects": {
         "eyebrow": "০৩ / নির্বাচিত কাজ",
         "title": "প্রমাণভিত্তিক <em>প্রকল্পসমূহ</em>",
-        "lead": "লাইভ ওয়েবসাইটগুলো আসল স্ক্রিনশট দিয়ে দেখানো হয়েছে; যেগুলোর পাবলিক UI স্ক্রিনশট নেই, সেগুলোর জন্য তথ্যভিত্তিক স্পেসিফিকেশন প্লেট ব্যবহৃত হয়েছে — কোনো কৃত্রিম মকআপ বা এআই চিত্র নেই।",
+        "lead": "পাবলিক রিপোজিটরি ও লাইভ ওয়েবসাইটভিত্তিক নির্বাচিত প্রকল্পসমূহ। প্রতিটি প্রকল্পে নিজস্ব এডিটোরিয়াল চিত্র ব্যবহৃত হয়েছে — কোনো কাল্পনিক স্ক্রিনশট নয়।",
         "viewCase": "কেস স্টাডি দেখুন",
         "liveLink": "লাইভ সাইট দেখুন",
         "repoLink": "পাবলিক রিপোজিটরি",
@@ -415,7 +416,7 @@
           "contribution": "প্রকৃত অবদান",
           "status": "বর্তমান অবস্থা",
           "decisions": "পরিধি ও সীমাবদ্ধতা",
-          "visualNoteReal": "আসল লাইভ স্ক্রিনশট · পূর্ণ প্রস্থ",
+          "visualNoteReal": "এডিটোরিয়াল চিত্রকর্ম",
           "visualNoteSpec": "তথ্যভিত্তিক রিপোজিটরি স্পেসিফিকেশন — কোনো কাল্পনিক স্ক্রিনশট নয়"
         }
       },
@@ -438,8 +439,8 @@
       "community": {
         "eyebrow": "০৭ / সামাজিক কার্যক্রম",
         "title": "Friends Social Welfare <em>Organization</em>",
-        "badge": "অনিবন্ধিত সামাজিক উদ্যোগ · ২০১৯ থেকে",
-        "body": "২০১৯ সাল থেকে Friends Social Welfare Organization (FSWO)-এর মাধ্যমে বাংলাদেশকেন্দ্রিক বিভিন্ন সামাজিক কল্যাণমূলক কার্যক্রমে সক্রিয় অংশগ্রহণ। FSWO একটি অনিবন্ধিত সামাজিক উদ্যোগ — এটি নিবন্ধিত এনজিও বা সরকারিভাবে নিবন্ধিত দাতব্য সংস্থা নয়।",
+        "badge": "সামাজিক কার্যক্রম · ২০১৯–বর্তমান",
+        "body": "সামাজিক কার্যক্রম — Friends Social Welfare Organization (FSWO), বাংলাদেশ | ২০১৯–বর্তমান। শিক্ষা, নিত্যপ্রয়োজনীয় সহায়তা, মৌসুমি সাহায্য এবং অসহায় পরিবারের পাশে দাঁড়ানোর বিভিন্ন সামাজিক উদ্যোগে অংশগ্রহণ।",
         "activities": [
           "খাদ্য সহায়তা",
           "অসহায় পরিবার সহায়তা",
@@ -524,39 +525,36 @@
     {
       "code": "B",
       "title": {
-        "en": "Digital Tools & AI-Assisted Workflows",
-        "de": "Digitale Werkzeuge & KI-gestützte Workflows",
-        "bn": "ডিজিটাল টুলস ও এআই-সহায়তা ওয়ার্কফ্লো"
+        "en": "Digital Productivity & Research",
+        "de": "Digitale Produktivität & Recherche",
+        "bn": "ডিজিটাল উৎপাদনশীলতা ও গবেষণা"
       },
       "level": {
-        "en": "Verified coursework & active daily workflow practice",
-        "de": "Verifizierte Weiterbildung & tägliche Praxis",
-        "bn": "যাচাইকৃত কোর্সওয়ার্ক ও নিয়মিত ব্যবহারিক অনুশীলন"
+        "en": "Verified coursework & practical office use",
+        "de": "Verifizierte Weiterbildung & praktische Anwendung",
+        "bn": "যাচাইকৃত কোর্সওয়ার্ক ও ব্যবহারিক অনুশীলন"
       },
       "items": {
         "en": [
-          "Artificial Intelligence Tools",
-          "Prompt Engineering",
-          "AI-Assisted Productivity",
-          "AI-Enhanced Research & Problem-Solving",
+          "Microsoft 365",
+          "Structured Research",
+          "Spreadsheet & Data Organization",
           "Digital Workflow Improvement",
-          "Microsoft 365"
+          "Information Synthesis"
         ],
         "de": [
-          "KI-Werkzeuge",
-          "Prompt Engineering",
-          "KI-gestützte Produktivität",
-          "KI-unterstützte Recherche & Problemlösung",
+          "Microsoft 365",
+          "Strukturierte Recherche",
+          "Tabellen- & Datenorganisation",
           "Digitale Workflow-Verbesserung",
-          "Microsoft 365"
+          "Informationsaufbereitung"
         ],
         "bn": [
-          "এআই টুলস",
-          "প্রম্পট ইঞ্জিনিয়ারিং",
-          "এআই-সহায়তা উৎপাদনশীলতা",
-          "এআই-ভিত্তিক গবেষণা ও সমস্যা সমাধান",
+          "Microsoft 365",
+          "কাঠামোবদ্ধ গবেষণা",
+          "স্প্রেডশিট ও ডেটা ব্যবস্থাপনা",
           "ডিজিটাল ওয়ার্কফ্লো উন্নয়ন",
-          "Microsoft 365"
+          "তথ্য সংকলন"
         ]
       }
     },
@@ -676,10 +674,10 @@
     {
       "id": "ldmt",
       "featured": true,
-      "visualType": "screenshot",
+      "visualType": "editorial",
       "logo": "/assets/images/logos/ldmt-logo.png",
       "logoKind": "official",
-      "image": "/assets/images/projects/ldmt-live.webp",
+      "image": "/assets/images/projects/editorial-ldmt.webp",
       "isLive": true,
       "status": {
         "en": "Live Platform",
@@ -754,10 +752,10 @@
     {
       "id": "noti-fixer",
       "featured": false,
-      "visualType": "spec",
+      "visualType": "editorial",
       "logo": "/assets/images/logos/notif-fixer-banner.svg",
       "logoKind": "banner",
-      "image": null,
+      "image": "/assets/images/projects/editorial-notif-fixer.webp",
       "spec": {
         "index": "02",
         "repo": "shovo127/Noti-Fixer-for-Chinese-Devices",
@@ -824,9 +822,9 @@
           "bn": "Python 3.8+, ADB, GitHub Actions CI (রিপোজিটরিতে বিদ্যমান)"
         },
         "contribution": {
-          "en": "Project concept, documentation curation, AI-assisted workflow development, and repository maintenance under shovo127.",
-          "de": "Projektkonzept, Dokumentationspflege, KI-gestützte Entwicklung und Repository-Pflege unter shovo127.",
-          "bn": "প্রকল্পের ধারণা, ডকুমেন্টেশন, এআই-সহায়তা উন্নয়ন এবং shovo127-এর অধীনে রক্ষণাবেক্ষণ।"
+          "en": "Project concept, documentation curation, and repository maintenance under shovo127.",
+          "de": "Projektkonzept, Dokumentationspflege, Repository-Pflege unter shovo127.",
+          "bn": "প্রকল্পের ধারণা, ডকুমেন্টেশন, shovo127-এর অধীনে রক্ষণাবেক্ষণ।"
         },
         "decisions": {
           "en": "No public UI screenshot exists for this command-line utility, so it is presented via an editorial repository specification plate rather than fabricated UI art.",
@@ -839,10 +837,10 @@
     {
       "id": "circle-to-search",
       "featured": false,
-      "visualType": "spec",
+      "visualType": "editorial",
       "logo": "/assets/images/logos/circle-search-icon.png",
       "logoKind": "official",
-      "image": null,
+      "image": "/assets/images/projects/editorial-circle-search.webp",
       "spec": {
         "index": "03",
         "repo": "shovo127/Circle-to-Search-for-Xiaomi",
@@ -909,7 +907,7 @@
           "bn": "Android (API 28–36), PowerShell সহায়ক স্ক্রিপ্ট (RUN_ALL.ps1)"
         },
         "contribution": {
-          "en": "Workflow exploration, compatibility documentation, and AI-assisted repository publishing under shovo127.",
+          "en": "Workflow exploration, compatibility documentation, and repository stewardship under shovo127.",
           "de": "Workflow-Erprobung, Kompatibilitätsdokumentation und Veröffentlichung unter shovo127.",
           "bn": "ওয়ার্কফ্লো অনুসন্ধান, সামঞ্জস্য ডকুমেন্টেশন ও shovo127-এ প্রকাশনা।"
         },
@@ -924,10 +922,10 @@
     {
       "id": "kostenlos-ai",
       "featured": false,
-      "visualType": "spec",
+      "visualType": "editorial",
       "logo": "/assets/images/logos/kostenlos-ai-logo.png",
       "logoKind": "official",
-      "image": null,
+      "image": "/assets/images/projects/editorial-kostenlos-ai.webp",
       "spec": {
         "index": "04",
         "repo": "shovo127/kostenlos-ai",
@@ -994,9 +992,9 @@
           "bn": "React, TypeScript, Tailwind CSS, Appwrite, Cloudflare Pages Functions (README অনুযায়ী)"
         },
         "contribution": {
-          "en": "Product exploration, multi-provider workflow concept, and AI-assisted prototyping.",
-          "de": "Produktexploration, Multi-Provider-Konzept und KI-gestütztes Prototyping.",
-          "bn": "প্রোডাক্ট অনুসন্ধান, মাল্টি-প্রোভাইডার ধারণা ও এআই-সহায়তা প্রোটোটাইপিং।"
+          "en": "Product exploration, multi-provider workflow concept, and workflow prototyping.",
+          "de": "Produktexploration, Multi-Provider-Konzept und Prototyping.",
+          "bn": "প্রোডাক্ট অনুসন্ধান, মাল্টি-প্রোভাইডার ধারণা ও প্রোটোটাইপিং।"
         },
         "decisions": {
           "en": "No live homepage URL is configured on GitHub. Presented via an editorial specification plate instead of fabricated UI imagery.",
@@ -1049,14 +1047,14 @@
       "period": "2021 – 2025",
       "title": {
         "en": "Diploma in Engineering (Automobile Technology)",
-        "de": "Diplom in Ingenieurwesen (Automobiltechnik)",
+        "de": "Diploma in Engineering (Automobiltechnik)",
         "bn": "ডিপ্লোমা ইন ইঞ্জিনিয়ারিং (অটোমোবাইল টেকনোলজি)"
       },
       "org": "Dhaka Polytechnic Institute, Dhaka, Bangladesh",
-      "badge": "CGPA 3.51 / 4.00",
+      "badge": "2025",
       "desc": {
-        "en": "Four-year technical diploma focused on automotive systems, diagnostics, and engineering fundamentals. (No international equivalence claimed.)",
-        "de": "Vierjähriges technisches Diplom mit Schwerpunkt auf Fahrzeugsystemen und Diagnose. (Keine internationale Anerkennung behauptet.)",
+        "en": "Four-year technical diploma focused on automotive systems, diagnostics, and engineering fundamentals.",
+        "de": "Vierjähriges technisches Diplom mit Schwerpunkt auf Fahrzeugsystemen, Diagnose und technischen Grundlagen.",
         "bn": "অটোমোটিভ সিস্টেম, ডায়াগনসিস ও ইঞ্জিনিয়ারিং ভিত্তি বিষয়ের ওপর চার বছর মেয়াদি ডিপ্লোমা।"
       }
     },
@@ -1064,11 +1062,11 @@
       "period": "2020",
       "title": {
         "en": "Secondary School Certificate (SSC), Science",
-        "de": "Secondary School Certificate (SSC), Naturwissenschaften",
-        "bn": "মাধ্যমিক স্কুল সার্টিফিকেট (SSC), বিজ্ঞান"
+        "de": "Secondary School Certificate (SSC), Naturwissenschaftlicher Zweig",
+        "bn": "মাধ্যমিক স্কুল সার্টিফিকেট (এসএসসি), বিজ্ঞান বিভাগ"
       },
       "org": "Mitali Bidyapith High School, Bangladesh",
-      "badge": "GPA 4.89 / 5.00",
+      "badge": "2020",
       "desc": {
         "en": "Secondary education completed in the Science track.",
         "de": "Schulabschluss im naturwissenschaftlichen Zweig.",
@@ -1192,9 +1190,9 @@
         "bn": "মোহাম্মদ তৌহিদুল ইসলাম শুভ কে?"
       },
       "a": {
-        "en": "I am an Automobile Technology diploma graduate born in Chattogram and currently based in Dhaka, Bangladesh. My focus spans visual design, AI-assisted digital workflows, practical troubleshooting, German-language learning initiatives, and community welfare participation.",
-        "de": "Ich bin Absolvent eines Diploms in Automobiltechnik, geboren in Chattogram und derzeit ansässig in Dhaka, Bangladesch. Meine Schwerpunkte umfassen visuelles Design, KI-gestützte digitale Workflows, praktische Fehlerbehebung, Deutsch-Lerninitiativen und gesellschaftliches Engagement.",
-        "bn": "আমি চট্টগ্রাম, বাংলাদেশে জন্মগ্রহণকারী এবং বর্তমানে ঢাকা, বাংলাদেশে অবস্থানরত একজন অটোমোবাইল টেকনোলজি ডিপ্লোমা গ্র্যাজুয়েট। আমার কাজের ক্ষেত্র ভিজ্যুয়াল ডিজাইন, এআই-সহায়তা ডিজিটাল ওয়ার্কফ্লো, ব্যবহারিক সমস্যা সমাধান, জার্মান ভাষা শিক্ষামূলক উদ্যোগ এবং সামাজিক কল্যাণমূলক কার্যক্রম।"
+        "en": "I am an Automobile Technology diploma graduate born in Chattogram and currently based in Dhaka, Bangladesh. My focus spans visual design, practical troubleshooting, German-language learning initiatives, and community welfare participation.",
+        "de": "Ich bin Absolvent eines Diploms in Automobiltechnik, geboren in Chattogram und derzeit ansässig in Dhaka, Bangladesch. Meine Schwerpunkte umfassen visuelles Design, praktische Fehlerbehebung, Deutsch-Lerninitiativen und gesellschaftliches Engagement.",
+        "bn": "আমি চট্টগ্রাম, বাংলাদেশে জন্মগ্রহণকারী এবং বর্তমানে ঢাকা, বাংলাদেশে অবস্থানরত একজন অটোমোবাইল টেকনোলজি ডিপ্লোমা গ্র্যাজুয়েট। আমার কাজের ক্ষেত্র ভিজ্যুয়াল ডিজাইন, ব্যবহারিক সমস্যা সমাধান, জার্মান ভাষা শিক্ষামূলক উদ্যোগ এবং সামাজিক কল্যাণমূলক কার্যক্রম।"
       }
     },
     {
@@ -1234,19 +1232,6 @@
         "en": "From June to October 2024, I completed an Aftersales Service internship at Executive Motors Limited (BMW) in Dhaka, Bangladesh. It provided structured exposure to vehicle diagnosis, technical fault-analysis workflows, service processes, and customer communication.",
         "de": "Von Juni bis Oktober 2024 absolvierte ich ein Aftersales-Service-Praktikum bei Executive Motors Limited (BMW) in Dhaka. Es bot Einblick in Fahrzeugdiagnose, technische Fehleranalyse, Serviceabläufe und Kundenkommunikation.",
         "bn": "জুন থেকে অক্টোবর ২০২৪ পর্যন্ত ঢাকায় Executive Motors Limited (BMW)-এ আফটারসেলস সার্ভিস ইন্টার্নশিপ সম্পন্ন করেছি। এতে যানবাহন ডায়াগনসিস, ত্রুটি বিশ্লেষণ, সার্ভিস ওয়ার্কফ্লো ও গ্রাহক যোগাযোগ সম্পর্কে বাস্তব ধারণা পেয়েছি।"
-      }
-    },
-    {
-      "cat": "skills",
-      "q": {
-        "en": "Do you claim to be a senior software engineer?",
-        "de": "Bezeichnen Sie sich als Senior Software Engineer?",
-        "bn": "আপনি কি নিজেকে সিনিয়র সফটওয়্যার ইঞ্জিনিয়ার হিসেবে দাবি করেন?"
-      },
-      "a": {
-        "en": "No. This portfolio deliberately avoids inflated titles, percentage skill bars, or unsupported coding claims. I present my practical capabilities honestly across visual design, AI-assisted workflows, digital project planning, IT troubleshooting, creative media, and communication.",
-        "de": "Nein. Dieses Portfolio verzichtet bewusst auf übertriebene Titel, Prozentbalken oder unbelegte Programmierbehauptungen. Meine Fähigkeiten werden ehrlich in den Bereichen Design, KI-gestützte Workflows, Projektplanung, IT-Support, Medien und Kommunikation dargestellt.",
-        "bn": "না। এই পোর্টফোলিওতে কোনো অতিরঞ্জিত উপাধি, শতাংশ স্কিল বার বা অযাচাইকৃত কোডিং দাবি নেই। ডিজাইন, এআই-সহায়তা ওয়ার্কফ্লো, প্রজেক্ট প্ল্যানিং, আইটি সাপোর্ট, মিডিয়া ও যোগাযোগের বাস্তব সক্ষমতাই এখানে তুলে ধরা হয়েছে।"
       }
     },
     {
@@ -1315,19 +1300,6 @@
       }
     },
     {
-      "cat": "community",
-      "q": {
-        "en": "Is Friends Social Welfare Organization (FSWO) a registered NGO?",
-        "de": "Ist die Friends Social Welfare Organization (FSWO) eine registrierte NGO?",
-        "bn": "Friends Social Welfare Organization (FSWO) কি নিবন্ধিত এনজিও?"
-      },
-      "a": {
-        "en": "No. FSWO is an unregistered community welfare initiative active since 2019. It is not a formally registered NGO or licensed charity, and this portfolio never implies otherwise.",
-        "de": "Nein. FSWO ist eine nicht registrierte Gemeinschaftsinitiative, aktiv seit 2019. Sie ist keine eingetragene NGO oder lizenzierte Wohltätigkeitsorganisation.",
-        "bn": "না। FSWO ২০১৯ সাল থেকে সক্রিয় একটি অনিবন্ধিত সামাজিক কল্যাণমূলক উদ্যোগ। এটি নিবন্ধিত এনজিও বা সরকারিভাবে নিবন্ধিত দাতব্য সংস্থা নয়।"
-      }
-    },
-    {
       "cat": "contact",
       "q": {
         "en": "How can I get in touch or collaborate?",
@@ -1351,6 +1323,19 @@
         "en": "No. This portfolio runs no advertising trackers or data sales. Messages submitted through the contact or question forms are stored solely in a private Cloudflare D1 database to review and respond to your inquiry.",
         "de": "Nein. Dieses Portfolio nutzt keine Werbe-Tracker und verkauft keine Daten. Nachrichten aus Kontakt- oder Frageformularen werden ausschließlich zur Bearbeitung in einer privaten Cloudflare-D1-Datenbank gespeichert.",
         "bn": "না। এই পোর্টফোলিওতে কোনো বিজ্ঞাপন ট্র্যাকার নেই এবং কোনো তথ্য বিক্রি করা হয় না। ফর্মের মাধ্যমে পাঠানো বার্তা কেবল আপনার প্রশ্নের উত্তর দেওয়ার জন্যই নিরাপদ Cloudflare D1 ডেটাবেজে সংরক্ষিত হয়।"
+      }
+    },
+    {
+      "cat": "community",
+      "q": {
+        "en": "What is your involvement with FSWO?",
+        "de": "Wie engagieren Sie sich bei FSWO?",
+        "bn": "FSWO-তে আপনার অংশগ্রহণ কী?"
+      },
+      "a": {
+        "en": "Since 2019, I have been contributing to community initiatives with Friends Social Welfare Organization (FSWO) in Bangladesh focused on education, essential supplies, seasonal assistance, and support for disadvantaged families.",
+        "de": "Seit 2019 wirke ich bei Gemeinschaftsinitiativen der Friends Social Welfare Organization (FSWO) in Bangladesch mit – mit Fokus auf Bildung, Grundversorgung, saisonale Hilfe und Unterstützung benachteiligter Familien.",
+        "bn": "২০১৯ সাল থেকে বাংলাদেশে Friends Social Welfare Organization (FSWO)-এর শিক্ষা, নিত্যপ্রয়োজনীয় সহায়তা, মৌসুমি সাহায্য এবং অসহায় পরিবার সহায়তা কার্যক্রমে অংশগ্রহণ করছি।"
       }
     }
   ],
@@ -1386,9 +1371,9 @@
         "bn": "উপস্থাপিত প্রকল্পগুলোতে আপনার প্রকৃত ভূমিকা কী?"
       },
       "a": {
-        "en": "Across these projects, my contribution centres on concept initiation, problem definition, learner/user perspective, content direction, visual curation, AI-assisted prototyping, documentation, and ongoing repository or platform stewardship under shovo127.",
-        "de": "Mein Beitrag konzentriert sich auf Konzeptinitiative, Problemdefinition, Nutzerperspektive, Inhaltssteuerung, visuelle Auswahl, KI-gestütztes Prototyping, Dokumentation und Pflege unter shovo127.",
-        "bn": "প্রকল্পগুলোতে আমার অবদান মূলত ধারণা সূচনা, সমস্যা নির্ধারণ, ব্যবহারকারী দৃষ্টিভঙ্গি, কনটেন্ট দিকনির্দেশনা, ভিজ্যুয়াল নির্বাচন, এআই-সহায়তা প্রোটোটাইপিং, ডকুমেন্টেশন ও shovo127-এর অধীনে রক্ষণাবেক্ষণ।"
+        "en": "Across these projects, my contribution centres on concept initiation, problem definition, learner/user perspective, content direction, visual curation, documentation, and ongoing repository or platform stewardship under shovo127.",
+        "de": "Mein Beitrag konzentriert sich auf Konzeptinitiative, Problemdefinition, Nutzerperspektive, Inhaltssteuerung, visuelle Auswahl, Dokumentation und Pflege unter shovo127.",
+        "bn": "প্রকল্পগুলোতে আমার অবদান মূলত ধারণা সূচনা, সমস্যা নির্ধারণ, ব্যবহারকারী দৃষ্টিভঙ্গি, কনটেন্ট দিকনির্দেশনা, ভিজ্যুয়াল নির্বাচন, ডকুমেন্টেশন ও shovo127-এর অধীনে রক্ষণাবেক্ষণ।"
       }
     },
     {
