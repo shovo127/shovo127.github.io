@@ -265,7 +265,7 @@
     });
   }
 
-  /* ---- Dynamic Gallery Hydration from Public Worker API ---- */
+  /* ---- Dynamic Gallery + Certificates + Qualifications Hydration from Public Worker API ---- */
   if (apiBase && document.getElementById('gallery-container')) {
     fetch(`${apiBase}/api/public/gallery`, { method: 'GET' })
       .then(r => (r.ok ? r.json() : null))
@@ -274,16 +274,49 @@
         const container = document.getElementById('gallery-container');
         container.className = 'gallery-grid';
         container.innerHTML = data.items.map(item => {
-          const caption = (item.caption && (item.caption[lang] || item.caption.en)) || '';
+          const caption = (item.caption && (item.caption[lang] || item.caption.en || item.caption.de || item.caption.bn)) || '';
           const alt = (item.alt && (item.alt[lang] || item.alt.en)) || caption || 'Photograph';
+          const meta = [item.takenDate, item.location].filter(Boolean).join(' · ');
           const imgUrl = item.thumbUrl || item.url;
-          return `<figure class="gallery-item" data-gallery-src="${escapeHtml(item.url)}" data-gallery-title="${escapeHtml(alt)}" data-gallery-caption="${escapeHtml(caption)}">
+          return `<figure class="gallery-item" data-gallery-src="${escapeHtml(item.url)}" data-gallery-title="${escapeHtml(alt)}" data-gallery-caption="${escapeHtml([caption, meta].filter(Boolean).join(' — '))}">
             <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(alt)}" loading="lazy" />
-            ${caption ? `<figcaption class="gallery-caption">${escapeHtml(caption)}</figcaption>` : ''}
+            ${(caption || meta) ? `<figcaption class="gallery-caption">${escapeHtml(caption)}${meta ? `<br><span style="font-size:0.74rem;color:var(--text-muted);">${escapeHtml(meta)}</span>` : ''}</figcaption>` : ''}
           </figure>`;
         }).join('');
       })
       .catch(() => { /* Keep graceful static baseline */ });
+  }
+  const certTable = document.querySelector('#certificates .cert-table');
+  if (apiBase && certTable) {
+    fetch(`${apiBase}/api/public/items/certificates`).then(r => (r.ok ? r.json() : null)).then(data => {
+      if (!data || !Array.isArray(data.items) || !data.items.length) return;
+      data.items.forEach(it => {
+        const d = it.data || {};
+        const title = (d.title && (d.title[lang] || d.title.en)) || '';
+        if (!title) return;
+        const row = document.createElement('div');
+        row.className = 'cert-row reveal visible';
+        row.innerHTML = `<div class="cert-date">${escapeHtml(d.date || '')}</div><div class="cert-name">${escapeHtml(title)}</div><div class="cert-issuer">${escapeHtml(d.issuer || '')}</div>${d.url ? `<a class="cert-link" href="${escapeHtml(d.url)}" target="_blank" rel="noopener noreferrer">Verify Credential ↗</a>` : '<span></span>'}`;
+        certTable.prepend(row);
+      });
+    }).catch(() => {});
+  }
+  const eduLedger = document.querySelector('#education .ledger');
+  if (apiBase && eduLedger) {
+    fetch(`${apiBase}/api/public/items/qualifications`).then(r => (r.ok ? r.json() : null)).then(data => {
+      if (!data || !Array.isArray(data.items) || !data.items.length) return;
+      data.items.forEach(it => {
+        const d = it.data || {};
+        const title = (d.title && (d.title[lang] || d.title.en)) || '';
+        if (!title) return;
+        const period = [d.startDate, d.endDate || (d.ongoing ? 'Present' : '')].filter(Boolean).join(' – ');
+        const desc = (d.description && (d.description[lang] || d.description.en)) || '';
+        const row = document.createElement('div');
+        row.className = 'ledger-row reveal visible';
+        row.innerHTML = `<div class="ledger-period">${escapeHtml(period)}</div><div><h3 class="ledger-title">${escapeHtml(title)}</h3><div class="ledger-org">${escapeHtml([d.institution, d.location].filter(Boolean).join(', '))}</div>${desc ? `<p class="ledger-desc">${escapeHtml(desc)}</p>` : ''}</div><div class="ledger-badge">${escapeHtml(d.credentialType || '')}</div>`;
+        eduLedger.prepend(row);
+      });
+    }).catch(() => {});
   }
   /* ---- Desktop Navigation Dropdown ---- */
   document.querySelectorAll('.nav-dropdown').forEach(dd => {

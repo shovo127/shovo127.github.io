@@ -222,3 +222,38 @@
   border: 1px solid var(--border-strong);
   color: var(--accent-warm);
 }
+.cms-queue-item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-canvas);
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+.cms-queue-item img {
+  width: 180px;
+  height: 135px;
+  object-fit: cover;
+  border: 1px solid var(--border-hairline);
+  flex-shrink: 0;
+}
+.admin-toast {
+  position: fixed;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--text-primary);
+  color: var(--bg-canvas);
+  font-size: 0.86rem;
+  border-radius: 2px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: opacity 220ms, transform 220ms;
+  z-index: 260;
+}
+.admin-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
