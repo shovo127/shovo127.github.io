@@ -174,6 +174,10 @@ button {
   padding-inline: var(--container-pad);
 }
 
+section[id] {
+  scroll-margin-top: var(--nav-h);
+}
+
 .section {
   padding-block: var(--section-gap);
   border-top: 1px solid var(--border-hairline);
@@ -874,6 +878,169 @@ main {
 /* ============================================================================
    PROJECTS & EDITORIAL CASE STUDIES
    ============================================================================ */
+/* Capabilities scroll progress hairline */
+.cap-progress-line {
+  width: 100%;
+  height: 1px;
+  background: var(--border-hairline);
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+.cap-progress-fill {
+  width: 100%;
+  height: 100%;
+  background: var(--accent-warm);
+  transform-origin: left center;
+  transform: scaleX(1);
+}
+
+/* Official project logos & horizontal scroll gallery */
+.project-logo-lockup {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+.project-logo-lockup > div {
+  flex: 1;
+  min-width: 0;
+}
+.project-logo-img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 6px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  padding: 4px;
+}
+.project-wordmark {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-canvas);
+  color: var(--accent-warm);
+}
+.spec-banner-img {
+  width: 100%;
+  height: auto;
+  max-height: 92px;
+  object-fit: contain;
+  border: 1px solid var(--border-hairline);
+  background: #0d0e11;
+  margin-top: 0.65rem;
+  position: relative;
+  z-index: 1;
+}
+.fswo-logo-lockup {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+.fswo-logo-lockup img {
+  width: 68px;
+  height: auto;
+  object-fit: contain;
+  background: #ffffff;
+  border: 1px solid var(--border-hairline);
+  padding: 5px;
+  border-radius: 4px;
+}
+.projects-section {
+  padding-top: clamp(2.5rem, 4.5vw, 3.5rem);
+  padding-bottom: clamp(3rem, 5vw, 4.5rem);
+}
+.projects-pin-wrap {
+  padding-top: 1rem;
+}
+.projects-header {
+  margin-bottom: 1.35rem !important;
+}
+.projects-progress-row {
+  display: none;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+.projects-progress-bar {
+  flex: 1;
+  height: 1px;
+  background: var(--border-hairline);
+  overflow: hidden;
+}
+.projects-progress-fill {
+  width: 100%;
+  height: 100%;
+  background: var(--accent-warm);
+  transform-origin: left center;
+  transform: scaleX(0.25);
+}
+.projects-stage {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--container-pad);
+}
+.projects-track {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+@media (min-width: 720px) and (max-width: 1023px) {
+  .projects-track {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .projects-progress-row { display: flex; }
+  .projects-stage {
+    max-width: none;
+    overflow: hidden;
+    padding-inline: var(--container-pad);
+  }
+  .projects-track {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 2rem;
+    width: max-content;
+    will-change: transform;
+  }
+  .projects-track .project-card {
+    width: min(640px, 52vw);
+    flex-shrink: 0;
+  }
+  .projects-track .project-card.featured-slide {
+    width: min(740px, 60vw);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .projects-progress-row { display: none !important; }
+  .projects-track {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)) !important;
+    width: auto !important;
+    transform: none !important;
+  }
+  .projects-track .project-card,
+  .projects-track .project-card.featured-slide {
+    width: auto !important;
+  }
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: 1fr;

@@ -145,6 +145,9 @@
     modalTitle.textContent = p.title;
     const isScreenshot = p.visualType === 'screenshot' && p.image;
     const visualNote = isScreenshot ? labels.visualNoteReal : labels.visualNoteSpec;
+    const logoBadge = (p.logo && p.logoKind === 'official')
+      ? `<img src="${escapeHtml(p.logo)}" alt="${escapeHtml(p.title)} logo" style="width:40px;height:40px;object-fit:contain;border-radius:6px;border:1px solid var(--border-hairline);background:var(--bg-canvas);padding:4px;" />`
+      : '';
     const linksHtml = [
       p.liveUrl ? `<a class="btn btn-primary" href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml((portfolioData.ui[lang]?.projects?.liveLink) || 'Live Site')} ↗</a>` : '',
       p.repoUrl ? `<a class="btn btn-outline" href="${escapeHtml(p.repoUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml((portfolioData.ui[lang]?.projects?.repoLink) || 'Repository')} ↗</a>` : ''
@@ -154,13 +157,14 @@
       : `<div class="spec-plate" style="border:1px solid var(--border-hairline);margin-bottom:1.5rem;min-height:170px;">
            <div class="spec-grid-bg" aria-hidden="true"></div>
            <div class="spec-top"><span class="spec-index">${escapeHtml(p.spec?.index || '')}</span><span class="spec-lang">${escapeHtml(p.spec?.language || '')}</span></div>
+           ${(p.logo && p.logoKind === 'banner') ? `<img class="spec-banner-img" src="${escapeHtml(p.logo)}" alt="${escapeHtml(p.title)} banner" />` : ''}
            <div class="spec-repo"><span class="pulse-dot-inline" aria-hidden="true"></span><span>${escapeHtml(p.spec?.repo || p.title)}</span></div>
            <div class="spec-metrics">${(p.spec?.metrics || []).map(m => `<span class="spec-metric">${escapeHtml(m)}</span>`).join('')}</div>
          </div>`;
 
     modalBody.innerHTML = `
       ${heroVisualHtml}
-      <p class="eyebrow" style="margin-bottom:0.85rem;">${escapeHtml(visualNote)} · ${escapeHtml(pick(p.status))} · ${escapeHtml(p.year || '')}</p>
+      <div style="display:flex;align-items:center;gap:0.85rem;margin-bottom:0.85rem;">${logoBadge}<p class="eyebrow" style="margin:0;">${escapeHtml(visualNote)} · ${escapeHtml(pick(p.status))} · ${escapeHtml(p.year || '')}</p></div>
       <p style="font-size:1.08rem;color:var(--text-primary);margin-bottom:1.5rem;">${escapeHtml(pick(cs.overview) || pick(p.summary))}</p>
       <div class="case-grid">
         <div class="case-block">
@@ -281,4 +285,81 @@
       })
       .catch(() => { /* Keep graceful static baseline */ });
   }
+  /* ---- GSAP + ScrollTrigger Hyper-Scroll Choreography ---- */
+  function initHyperScroll() {
+    if (prefersReduced || !window.gsap || !window.ScrollTrigger) return;
+    const gsap = window.gsap;
+    const ScrollTrigger = window.ScrollTrigger;
+    gsap.registerPlugin(ScrollTrigger);
+
+    const mm = gsap.matchMedia();
+    mm.add('(min-width: 1024px) and (prefers-reduced-motion: no-preference)', () => {
+      // Chapter 1: Hero scrubbed parallax depth
+      gsap.to('.hero-title', {
+        y: -44,
+        opacity: 0.82,
+        ease: 'none',
+        scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: 0.6 }
+      });
+      gsap.to('.hero-portrait-wrap .portrait-frame img', {
+        scale: 1.035,
+        ease: 'none',
+        scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: 0.8 }
+      });
+
+      // Chapter 3: Capabilities scrubbed horizontal rule
+      const capFill = document.querySelector('.cap-progress-fill');
+      if (capFill) {
+        gsap.fromTo(capFill, { scaleX: 0 }, {
+          scaleX: 1,
+          ease: 'none',
+          scrollTrigger: { trigger: '#skills', start: 'top 75%', end: 'bottom 50%', scrub: 0.5 }
+        });
+      }
+
+      // Chapter 4: Pinned Horizontal Project Gallery
+      const pinWrap = document.querySelector('.projects-pin-wrap');
+      const track = document.getElementById('projects-track');
+      const counter = document.getElementById('projects-counter');
+      const pFill = document.getElementById('projects-progress-fill');
+      if (pinWrap && track) {
+        const cards = track.querySelectorAll('.project-card');
+        const total = cards.length || 1;
+        const getDistance = () => Math.max(0, track.scrollWidth - track.parentElement.clientWidth + 48);
+        gsap.to(track, {
+          x: () => -getDistance(),
+          ease: 'none',
+          scrollTrigger: {
+            trigger: pinWrap,
+            start: 'top top+=72',
+            end: () => `+=${Math.max(400, getDistance())}`,
+            pin: true,
+            scrub: 0.7,
+            invalidateOnRefresh: true,
+            onUpdate: (self) => {
+              const p = self.progress;
+              if (pFill) pFill.style.transform = `scaleX(${Math.max(0.25, p)})`;
+              if (counter) {
+                const idx = Math.min(total, Math.max(1, Math.round(p * (total - 1)) + 1));
+                counter.textContent = `${String(idx).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+              }
+            }
+          }
+        });
+      }
+
+      // Chapter 5: Community live capture subtle depth glide
+      gsap.fromTo('.community-media', { y: 24 }, {
+        y: -18,
+        ease: 'none',
+        scrollTrigger: { trigger: '#community', start: 'top 85%', end: 'bottom 20%', scrub: 0.7 }
+      });
+    });
+
+    window.addEventListener('load', () => ScrollTrigger.refresh());
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => ScrollTrigger.refresh());
+    }
+  }
+  initHyperScroll();
 })();

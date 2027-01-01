@@ -22,15 +22,15 @@
   "seo": {
     "en": {
       "title": "Mohammed Thuhidul Islam Shovo — Based in Dhaka, Bangladesh",
-      "description": "Personal portfolio of Mohammed Thuhidul Islam Shovo — born in Chattogram and based in Dhaka, Bangladesh. Automobile Technology diploma, BMW aftersales internship (Dhaka), visual design, AI-assisted workflows, German TELC B1 (preparing B2), and verified projects."
+      "description": "Personal portfolio of Mohammed Thuhidul Islam Shovo — born in Chattogram and based in Dhaka, Bangladesh. Automobile Technology graduate, BMW aftersales internship (Dhaka), visual design, AI-assisted workflows, German (B1 certified, progressing towards B2), and verified projects."
     },
     "de": {
       "title": "Mohammed Thuhidul Islam Shovo — Ansässig in Dhaka, Bangladesch",
-      "description": "Persönliches Portfolio von Mohammed Thuhidul Islam Shovo – geboren in Chattogram, wohnhaft in Dhaka, Bangladesch. Diplom in Automobiltechnik, BMW-Aftersales-Praktikum (Dhaka), visuelles Design, KI-gestützte Workflows, Deutsch TELC B1 (Ziel B2) und verifizierte Projekte."
+      "description": "Persönliches Portfolio von Mohammed Thuhidul Islam Shovo – geboren in Chattogram, wohnhaft in Dhaka, Bangladesch. Automobiltechnik, BMW-Aftersales-Praktikum (Dhaka), visuelles Design, KI-gestützte Workflows, Deutsch (B1-zertifiziert, Ziel B2) und verifizierte Projekte."
     },
     "bn": {
       "title": "মোহাম্মদ তৌহিদুল ইসলাম শুভ — ঢাকা, বাংলাদেশ",
-      "description": "মোহাম্মদ তৌহিদুল ইসলাম শুভ-এর ব্যক্তিগত পোর্টফোলিও — জন্মস্থান চট্টগ্রাম, বর্তমান অবস্থান ঢাকা, বাংলাদেশ। অটোমোবাইল টেকনোলজি ডিপ্লোমা, BMW আফটারসেলস ইন্টার্নশিপ (ঢাকা), ভিজ্যুয়াল ডিজাইন, এআই-সহায়তা ওয়ার্কফ্লো, জার্মান TELC B1 (B2 প্রস্তুতি) এবং যাচাইকৃত প্রকল্পসমূহ।"
+      "description": "মোহাম্মদ তৌহিদুল ইসলাম শুভ-এর ব্যক্তিগত পোর্টফোলিও — জন্মস্থান চট্টগ্রাম, বর্তমান অবস্থান ঢাকা, বাংলাদেশ। অটোমোবাইল টেকনোলজি, BMW আফটারসেলস ইন্টার্নশিপ (ঢাকা), ভিজ্যুয়াল ডিজাইন, এআই-সহায়তা ওয়ার্কফ্লো, জার্মান (B1 সনদপ্রাপ্ত, B2-এর লক্ষ্যে অগ্রসরমান) এবং যাচাইকৃত প্রকল্পসমূহ।"
     }
   },
   "ui": {
@@ -63,7 +63,7 @@
           "AI-Assisted Workflows",
           "Digital Project Planning",
           "BMW Aftersales Internship",
-          "German TELC B1 → B2",
+          "German B1 → B2",
           "Community Engagement"
         ]
       },
@@ -73,13 +73,13 @@
         "paragraphs": [
           "I am Mohammed Thuhidul Islam Shovo — known professionally as Shovo. Born in Chattogram, Bangladesh and currently based in Dhaka, Bangladesh, I bring together clear visual thinking, practical technology tools, and disciplined documentation.",
           "My background combines structured technical exposure during my BMW aftersales service internship in Dhaka, independent digital project creation such as Lerne Deutsch Mit Technologie, and ongoing community welfare participation through Friends Social Welfare Organization (FSWO) since 2019.",
-          "After passing the TELC Deutsch B1 examination (262/300), I am currently preparing for TELC Deutsch B2 while continuing to refine my work across visual communication, AI-assisted workflows, and multimedia storytelling."
+          "After completing B1 certification, I am currently progressing towards German B2 while continuing to refine my work across visual communication, AI-assisted workflows, and multimedia storytelling."
         ],
         "facts": [
           { "label": "Based In", "value": "Dhaka, Bangladesh" },
           { "label": "Born In", "value": "Chattogram, Bangladesh" },
           { "label": "Education", "value": "Diploma in Automobile Technology (2025)" },
-          { "label": "German", "value": "TELC B1 Passed (262/300) · Preparing B2" }
+          { "label": "German", "value": "German — B1 certified; currently progressing towards B2." }
         ],
         "studioCaption": "Editorial Studio Portrait · Full Frame"
       },
@@ -199,7 +199,7 @@
           "KI-gestützte Workflows",
           "Digitale Projektplanung",
           "BMW Aftersales-Praktikum",
-          "Deutsch TELC B1 → B2",
+          "Deutsch B1 → B2",
           "Gesellschaftliches Engagement"
         ]
       },
@@ -209,13 +209,13 @@
         "paragraphs": [
           "Ich bin Mohammed Thuhidul Islam Shovo – bekannt als Shovo. Geboren in Chattogram, Bangladesch und derzeit ansässig in Dhaka, Bangladesch, verbinde ich klare visuelle Kommunikation, praxisorientierte digitale Werkzeuge und saubere Dokumentation.",
           "Mein Hintergrund vereint strukturierte Einblicke während meines BMW-Aftersales-Praktikums in Dhaka, eigenständige digitale Projekte wie Lerne Deutsch Mit Technologie sowie kontinuierliches soziales Engagement bei der Friends Social Welfare Organization (FSWO) seit 2019.",
-          "Nach bestandener TELC-B1-Prüfung (262/300) bereite ich mich derzeit gezielt auf TELC Deutsch B2 vor und entwickle meine Arbeit in den Bereichen visuelles Design, KI-gestützte Workflows und multimediale Gestaltung weiter."
+          "Nach bestandener B1-Zertifizierung entwickle ich meine Deutschkenntnisse derzeit gezielt Richtung B2 weiter und vertiefe meine Arbeit in visueller Kommunikation, KI-gestützten Workflows und multimedialer Gestaltung."
         ],
         "facts": [
           { "label": "Wohnhaft in", "value": "Dhaka, Bangladesch" },
           { "label": "Geboren in", "value": "Chattogram, Bangladesch" },
           { "label": "Ausbildung", "value": "Diplom in Automobiltechnik (2025)" },
-          { "label": "Deutsch", "value": "TELC B1 bestanden (262/300) · Ziel B2" }
+          { "label": "Deutsch", "value": "Deutsch — B1-zertifiziert; aktuell in Weiterentwicklung Richtung B2." }
         ],
         "studioCaption": "Redaktionelles Studioporträt · Vollbild"
       },
@@ -335,7 +335,7 @@
           "এআই-সহায়তা ওয়ার্কফ্লো",
           "ডিজিটাল প্রজেক্ট প্ল্যানিং",
           "BMW আফটারসেলস ইন্টার্নশিপ",
-          "জার্মান TELC B1 → B2",
+          "জার্মান B1 → B2",
           "সামাজিক কার্যক্রম"
         ]
       },
@@ -345,13 +345,13 @@
         "paragraphs": [
           "আমি মোহাম্মদ তৌহিদুল ইসলাম শুভ। আমার জন্মস্থান চট্টগ্রাম, বাংলাদেশ এবং বর্তমানে আমি ঢাকা, বাংলাদেশে অবস্থান করছি। স্পষ্ট ভিজ্যুয়াল চিন্তা, কার্যকর ডিজিটাল টুল এবং নির্ভরযোগ্য ডকুমেন্টেশনের সমন্বয়ে কাজ করাই আমার লক্ষ্য।",
           "আমার অভিজ্ঞতায় রয়েছে ঢাকায় BMW আফটারসেলস সার্ভিসে সুশৃঙ্খল প্রযুক্তিগত ইন্টার্নশিপ, Lerne Deutsch Mit Technologie-এর মতো স্বাধীন ডিজিটাল প্রকল্প এবং ২০১৯ সাল থেকে Friends Social Welfare Organization (FSWO)-এর মাধ্যমে সামাজিক কল্যাণমূলক কার্যক্রম।",
-          "TELC Deutsch B1 (২৬২/৩০০) উত্তীর্ণ হওয়ার পর বর্তমানে আমি TELC B2 পরীক্ষার প্রস্তুতি নিচ্ছি এবং পাশাপাশি ভিজ্যুয়াল কমিউনিকেশন, এআই-সহায়তা ওয়ার্কফ্লো ও মাল্টিমিডিয়া কনটেন্ট নির্মাণে দক্ষতা বাড়াচ্ছি।"
+          "জার্মান B1 সনদ অর্জনের পর বর্তমানে আমি B2-এর লক্ষ্যে অগ্রসরমান এবং পাশাপাশি ভিজ্যুয়াল কমিউনিকেশন, এআই-সহায়তা ওয়ার্কফ্লো ও মাল্টিমিডিয়া কনটেন্ট নির্মাণে দক্ষতা বাড়াচ্ছি।"
         ],
         "facts": [
           { "label": "বর্তমান অবস্থান", "value": "ঢাকা, বাংলাদেশ" },
           { "label": "জন্মস্থান", "value": "চট্টগ্রাম, বাংলাদেশ" },
           { "label": "শিক্ষা", "value": "ডিপ্লোমা ইন অটোমোবাইল টেকনোলজি (২০২৫)" },
-          { "label": "জার্মান ভাষা", "value": "TELC B1 উত্তীর্ণ (২৬২/৩০০) · B2 প্রস্তুতি" }
+          { "label": "জার্মান ভাষা", "value": "জার্মান — B1 সনদপ্রাপ্ত; বর্তমানে B2-এর লক্ষ্যে অগ্রসরমান।" }
         ],
         "studioCaption": "এডিটোরিয়াল স্টুডিও পোর্ট্রেট · পূর্ণ ফ্রেম"
       },
@@ -540,6 +540,8 @@
       "id": "ldmt",
       "featured": true,
       "visualType": "screenshot",
+      "logo": "/assets/images/logos/ldmt-logo.png",
+      "logoKind": "official",
       "image": "/assets/images/projects/ldmt-live.webp",
       "isLive": true,
       "status": {
@@ -594,6 +596,8 @@
       "id": "noti-fixer",
       "featured": false,
       "visualType": "spec",
+      "logo": "/assets/images/logos/notif-fixer-banner.svg",
+      "logoKind": "banner",
       "image": null,
       "spec": {
         "index": "02",
@@ -654,6 +658,8 @@
       "id": "circle-to-search",
       "featured": false,
       "visualType": "spec",
+      "logo": "/assets/images/logos/circle-search-icon.png",
+      "logoKind": "official",
       "image": null,
       "spec": {
         "index": "03",
@@ -714,6 +720,8 @@
       "id": "kostenlos-ai",
       "featured": false,
       "visualType": "spec",
+      "logo": "/assets/images/logos/kostenlos-ai-logo.png",
+      "logoKind": "official",
       "image": null,
       "spec": {
         "index": "04",
