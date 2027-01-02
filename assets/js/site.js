@@ -465,7 +465,7 @@
             ? Array.from(targetEl.querySelectorAll(existingSelector)).map(el => el.textContent.trim().toLowerCase())
             : []
         );
-        data.items.forEach((it, idx) => {
+        data.items.slice().reverse().forEach((it, idx) => {
           const d = it.data || {};
           const key = (pick(d.title) || pick(d.question) || '').trim().toLowerCase();
           if (!key || existingKeys.has(key)) return;
