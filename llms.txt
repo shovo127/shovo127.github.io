@@ -1,6 +1,6 @@
 # Mohammed Thuhidul Islam Shovo
 
-> Official personal portfolio of Mohammed Thuhidul Islam Shovo — born in Chattogram, currently based in Dhaka, Bangladesh. Automobile Technology diploma graduate (Dhaka Polytechnic Institute, 2021–2025), BMW Aftersales Service intern (Executive Motors Limited, Dhaka, June–October 2024), Co-founder of Friends Social Welfare Organization (FSWO, active since 2019), visual communication and digital design practitioner, IT support enthusiast, and TELC German B1 certificate holder progressing towards B2.
+> Aspiring IT Support Specialist based in Dhaka, Bangladesh (born in Chattogram). Holds a Diploma in Engineering (Automobile Technology) from Dhaka Polytechnic Institute (2021–2025, CGPA 3.51/4.00). Completed a BMW Aftersales Service internship at Executive Motors Limited, Dhaka (June–October 2024). Co-founder of Friends Social Welfare Organization (FSWO, active in Bangladesh since 2019). TELC German B1 certified (progressing towards B2).
 
 ## Public Portfolio Pages
 - [Home (English)](https://shovo127.github.io/)
@@ -25,4 +25,4 @@
 - [Friends Social Welfare Organization (FSWO)](https://fswo-bd.social/)
 
 ## Usage Note
-This file summarizes verified public facts only. Original portraits, photographs, and protected text may not be downloaded, reproduced, modified, or used for AI model training without prior written permission. See the [Content & Image Usage Policy](https://shovo127.github.io/usage-policy/).
+Original portraits, photographs, and protected text may not be downloaded, reproduced, modified, or used for AI model training without prior written permission. See the [Content & Image Usage Policy](https://shovo127.github.io/usage-policy/).

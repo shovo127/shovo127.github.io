@@ -19,7 +19,11 @@ assert len(urls) == 30, f"Expected 30 URLs, got {len(urls)}"
 banned = [
     "Field Coordinator", "Feldkoordinator", "ফিল্ড কো-অর্ডিনেটর",
     "LEAD ARCHITECT", "engineered by", "React Familiarity", "Public Speaking",
-    "3.51", "4.89", "৩.৫১", "৪.৮৯", "262/300", "২৬২/৩০০", "unregistered", "Unregistered"
+    "Automobile Engineering Graduate", "Original Portrait · Uncropped", "Full Frame",
+    "without invented ratings", "rather than senior software engineering",
+    "returned HTTP 200", "UNITAR", "Gallery Ready for Uploads",
+    "Level not formally assessed", "4.89", "৪.৮৯", "262/300", "২৬২/৩০০",
+    "unregistered", "Unregistered"
 ]
 errors = []
 ld_ok = 0
@@ -154,6 +158,14 @@ for lang, rel, expected_role in [
         errors.append(f"GMAIL rule failed on {lang}: mailto={mailto_n} vis={vis_email} footer={footer_email}")
     if expected_role not in body:
         errors.append(f"MISSING FSWO role '{expected_role}' on {lang}")
+    # Verify FAQ & Q&A absent from primary navigation
+    m_nav = re.search(r'<nav class="primary-nav"[^>]*>(.*?)</nav>', body, re.S)
+    if m_nav and ('/faq/' in m_nav.group(1) or '/qa/' in m_nav.group(1)):
+        errors.append(f"FAQ/Q&A found in primary nav on {lang}")
+    # Verify section order: Projects immediately before Experience before Skills before Education
+    pos = [body.find(f'id="{sid}"') for sid in ("projects", "experience", "skills", "education", "certificates", "community", "contact")]
+    if any(p == -1 for p in pos) or pos != sorted(pos):
+        errors.append(f"SECTION ORDER mismatch on {lang}: {pos}")
     ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', txt, re.S).group(1))
     org = [n for n in ld["@graph"] if n.get("@type") == "Organization"]
     if not org or org[0].get("founder", {}).get("@id") != "https://shovo127.github.io/#person":

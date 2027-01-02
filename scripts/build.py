@@ -110,9 +110,9 @@ def render_project_card(p, lang, featured_cls=""):
         initials = "".join(w[0] for w in p["title"].split()[:2]).upper()
         logo_html = f'<span class="project-wordmark" title="Portfolio presentation mark">{esc(initials)}</span>'
     if p.get("visualType") == "editorial" and p.get("image"):
-        badge_txt = ui["projects"]["labels"]["visualNoteReal"]
+        badge_txt = {"en": "Editorial illustration", "de": "Redaktionelle Grafik", "bn": "এডিটোরিয়াল চিত্র"}[lang]
         media_html = f'''<div class="project-media editorial-frame">
-          <img src="{esc(p["image"])}" alt="{esc(p["title"])} — editorial visual" width="1280" height="720" loading="lazy" />
+          <img src="{esc(p["image"])}" alt="{esc(p["title"])} — editorial illustration" width="1280" height="720" loading="lazy" />
           <span class="media-badge">{live_dot}{esc(badge_txt)}</span>
         </div>'''
     elif p.get("visualType") == "screenshot" and p.get("image"):
@@ -217,13 +217,12 @@ def locked_shell(lang, rel_path, title, description, body_html, include_gsap=Fal
         <span>Shovo</span>
       </a>
       <nav class="primary-nav" aria-label="Primary navigation">
-        <a class="nav-link" href="{anchor_url(lang, "about", is_home)}">{esc(ui["nav"]["about"])}</a>
-        <a class="nav-link" href="{anchor_url(lang, "skills", is_home)}">{esc(ui["nav"]["skills"])}</a>
         <a class="nav-link" href="{anchor_url(lang, "projects", is_home)}">{esc(ui["nav"]["projects"])}</a>
         <a class="nav-link" href="{anchor_url(lang, "experience", is_home)}">{esc(ui["nav"]["experience"])}</a>
+        <a class="nav-link" href="{anchor_url(lang, "skills", is_home)}">{esc(ui["nav"]["skills"])}</a>
+        <a class="nav-link" href="{anchor_url(lang, "education", is_home)}">{esc(ui["nav"]["education"])}</a>
         <a class="nav-link" href="{anchor_url(lang, "certificates", is_home)}">{esc(ui["nav"]["certificates"])}</a>
-        <a class="nav-link{" active" if rel_path == "faq" else ""}" href="{route_url(lang, "faq")}">{esc(nl["faq"])}</a>
-        <a class="nav-link{" active" if rel_path == "qa" else ""}" href="{route_url(lang, "qa")}">{esc(nl["qa"])}</a>
+        <a class="nav-link" href="{anchor_url(lang, "community", is_home)}">{esc(ui["nav"]["community"])}</a>
         <a class="nav-link" href="{anchor_url(lang, "contact", is_home)}">{esc(ui["nav"]["contact"])}</a>
       </nav>
       <div class="header-controls">
@@ -240,17 +239,15 @@ def locked_shell(lang, rel_path, title, description, body_html, include_gsap=Fal
       <button class="icon-btn" type="button" data-menu-close aria-label="Close menu">{SVG_CLOSE}</button>
     </div>
     <nav class="drawer-links" aria-label="Mobile navigation" style="overflow-y:auto;">
-      <a href="{anchor_url(lang, "about", is_home)}">{esc(ui["nav"]["about"])}</a>
-      <a href="{anchor_url(lang, "skills", is_home)}">{esc(ui["nav"]["skills"])}</a>
       <a href="{anchor_url(lang, "projects", is_home)}">{esc(ui["nav"]["projects"])}</a>
       <a href="{anchor_url(lang, "experience", is_home)}">{esc(ui["nav"]["experience"])}</a>
+      <a href="{anchor_url(lang, "skills", is_home)}">{esc(ui["nav"]["skills"])}</a>
       <a href="{anchor_url(lang, "education", is_home)}">{esc(ui["nav"]["education"])}</a>
       <a href="{anchor_url(lang, "certificates", is_home)}">{esc(ui["nav"]["certificates"])}</a>
       <a href="{anchor_url(lang, "community", is_home)}">{esc(ui["nav"]["community"])}</a>
-      <a href="{anchor_url(lang, "gallery", is_home)}">{esc(ui["nav"]["gallery"])}</a>
+      <a href="{anchor_url(lang, "contact", is_home)}">{esc(ui["nav"]["contact"])}</a>
       <a href="{route_url(lang, "faq")}">{esc(nl["faq"])}</a>
       <a href="{route_url(lang, "qa")}">{esc(nl["qa"])}</a>
-      <a href="{anchor_url(lang, "contact", is_home)}">{esc(ui["nav"]["contact"])}</a>
     </nav>
     <div class="footer-copy">© 2027 {esc(META["fullName"])}</div>
   </div>
@@ -261,11 +258,12 @@ def locked_shell(lang, rel_path, title, description, body_html, include_gsap=Fal
     <div class="container footer-inner">
       <div class="footer-copy">© 2027 {esc(META["fullName"])}. {esc(ui["footer"]["rights"])}</div>
       <div class="footer-right">
-        <nav class="footer-links" aria-label="Legal and utility links">
+        <nav class="footer-links" aria-label="Secondary and legal links">
+          <a href="{route_url(lang, "faq")}">{esc(nl["faq"])}</a>
+          <a href="{route_url(lang, "qa")}">{esc(nl["qa"])}</a>
           <a href="{route_url(lang, "privacy")}">{esc(ui["footer"]["privacy"])}</a>
           <a href="{route_url(lang, "usage-policy")}">{esc(ui["footer"]["usage"])}</a>
           <a href="{route_url(lang, "accessibility")}">{esc(nl["accessibility"])}</a>
-          <a href="/admin/" rel="nofollow">{esc(ui["footer"]["admin"])}</a>
         </nav>
       </div>
     </div>
@@ -368,32 +366,29 @@ def build_all():
         marquee_items = "".join(f'<span class="marquee-item">{esc(x)}</span>' for x in ui["hero"]["marquee"])
         about_paras = "".join(f"<p>{esc(p)}</p>" for p in ui["about"]["paragraphs"])
         about_facts = "".join(f'<div class="fact-cell"><span class="fact-label">{esc(f["label"])}</span><span class="fact-value">{esc(f["value"])}</span></div>' for f in ui["about"]["facts"])
-        cap_cards_list = []
-        for c in DATA["capabilities"]:
-            ev_links = []
-            for ev in c.get("evidence", []):
-                ev_href = ev["href"]
-                if not ev.get("external") and ev_href.startswith("/"):
-                    ev_href = f"{prefix(lang)}{ev_href}"
-                ext_attrs = ' target="_blank" rel="noopener noreferrer"' if ev.get("external") else ""
-                ev_arrow = "↗" if ev.get("external") else "→"
-                ev_links.append(f'<a class="cap-evidence-link" href="{esc(ev_href)}"{ext_attrs}>{esc(pick(ev["label"], lang))} <span aria-hidden="true">{ev_arrow}</span></a>')
-            ev_html = f'<div class="cap-evidence">{"".join(ev_links)}</div>' if ev_links else ""
-            summary_html = f'<p class="cap-summary">{esc(pick(c["summary"], lang))}</p>' if c.get("summary") else ""
-            cap_cards_list.append(
-                f'<article class="cap-card cap-card-{esc(c["code"].lower())} reveal">'
-                f'<div class="cap-card-head"><span class="cap-index">{esc(c["code"])}</span><span class="cap-level">{esc(pick(c["level"], lang))}</span></div>'
-                f'<h3 class="cap-title">{esc(pick(c["title"], lang))}</h3>'
-                f'{summary_html}'
-                f'<ul class="cap-list">{"".join(f"<li>{esc(x)}</li>" for x in pick(c["items"], lang))}</ul>'
-                f'{ev_html}'
+        # Focused 10-skill evidence-backed grid
+        skills_rows = []
+        for idx, sk in enumerate(DATA.get("skillsList", []), 1):
+            ev = sk.get("evidence", {})
+            ev_href = ev.get("href", "#")
+            if not ev.get("external") and ev_href.startswith("/"):
+                ev_href = f"{prefix(lang)}{ev_href}"
+            ext_attrs = ' target="_blank" rel="noopener noreferrer"' if ev.get("external") else ""
+            ev_arrow = "↗" if ev.get("external") else "→"
+            skills_rows.append(
+                f'<article class="skill-item reveal">'
+                f'<div class="skill-item-top"><span class="skill-num">{idx:02d}</span><span class="skill-type">{esc(pick(sk["type"], lang))}</span></div>'
+                f'<h3 class="skill-title">{esc(pick(sk["title"], lang))}</h3>'
+                f'<a class="skill-evidence-link" href="{esc(ev_href)}"{ext_attrs}>{esc(pick(ev.get("label",""), lang))} <span aria-hidden="true">{ev_arrow}</span></a>'
                 f'</article>'
             )
-        cap_cards = "".join(cap_cards_list)
+        skills_grid_html = "".join(skills_rows)
 
         lang_cards = "".join(
             f'<article class="language-card reveal">'
-            f'<div class="language-card-top"><span class="language-code">{esc(lg["code"].upper())}</span> <span class="language-level">{esc(pick(lg["level"], lang))}</span></div>'
+            f'<div class="language-card-top"><span class="language-code">{esc(lg["code"].upper())}</span>'
+            + (f' <span class="language-level">{esc(pick(lg["level"], lang))}</span>' if pick(lg["level"], lang) else '')
+            + f'</div>'
             f'<h4 class="language-name">{esc(pick(lg["name"], lang))}</h4>'
             f'<p class="language-note">{esc(pick(lg["note"], lang))}</p>'
             f'</article>'
@@ -408,8 +403,9 @@ def build_all():
             f'<div class="ledger-row reveal"><div class="ledger-period">{esc(ed["period"])}</div><div><h3 class="ledger-title">{esc(pick(ed["title"], lang))}</h3><div class="ledger-org">{esc(ed["org"])}</div><p class="ledger-desc">{esc(pick(ed["desc"], lang))}</p></div><div class="ledger-badge">{esc(ed["badge"])}</div></div>'
             for ed in DATA["education"]
         )
+        cert_group_label = {"en": "Coursera · Feb 2026", "de": "Coursera · Feb 2026", "bn": "Coursera · ফেব ২০২৬"}[lang]
         cert_rows = "".join(
-            f'<div class="cert-row reveal"><div class="cert-date">{esc(c["date"])}</div><div class="cert-name">{esc(c["title"])}</div><div class="cert-issuer">{esc(c["issuer"])}</div><a class="cert-link" href="{esc(c["url"])}" target="_blank" rel="noopener noreferrer">{esc(ui["certificates"]["verifyBtn"])} ↗</a></div>'
+            f'<div class="cert-row reveal"><div class="cert-date">{esc(cert_group_label)}</div><div class="cert-name">{esc(c["title"])}</div><div class="cert-issuer">{esc(c["issuer"])}</div><a class="cert-link" href="{esc(c["url"])}" target="_blank" rel="noopener noreferrer">{esc(ui["certificates"]["verifyBtn"])} ↗</a></div>'
             for c in DATA["certificates"]
         )
         act_pills = "".join(f"<span>{esc(a)}</span>" for a in ui["community"]["activities"])
@@ -504,10 +500,10 @@ def build_all():
             </div>
             <figure class="hero-portrait-wrap hero-enter hero-enter-3">
               <div class="portrait-frame">
-                <button type="button" class="lightbox-btn" aria-label="{esc(META["fullName"])} — {esc(ui["hero"]["portraitCaptionLeft"])}" data-gallery-src="/assets/images/portraits/shovo-primary-1440w.webp" data-gallery-title="{esc(META["fullName"])}" data-gallery-caption="{esc(ui["hero"]["portraitCaptionLeft"])} · {esc(ui["hero"]["portraitCaptionRight"])}">
+                <button type="button" class="lightbox-btn" aria-label="{esc(META["fullName"])} — {esc(ui["hero"]["portraitCaptionRight"])}" data-gallery-src="/assets/images/portraits/shovo-primary-1440w.webp" data-gallery-title="{esc(META["fullName"])}" data-gallery-caption="{esc(ui["hero"]["portraitCaptionRight"])}">
                   <picture>
                     <source type="image/webp" srcset="/assets/images/portraits/shovo-primary-480w.webp 480w, /assets/images/portraits/shovo-primary-960w.webp 960w, /assets/images/portraits/shovo-primary-1440w.webp 1440w" sizes="(max-width: 919px) 92vw, 460px" />
-                    <img src="/assets/images/portraits/shovo-primary-960w.webp" alt="Mohammed Thuhidul Islam Shovo — original formal portrait" width="960" height="1280" fetchpriority="high" />
+                    <img src="/assets/images/portraits/shovo-primary-960w.webp" alt="Mohammed Thuhidul Islam Shovo" width="960" height="1280" fetchpriority="high" />
                   </picture>
                 </button>
               </div>
@@ -517,46 +513,6 @@ def build_all():
         </section>
 
         <div class="marquee-band" aria-label="Focus areas ticker" title="Click to pause or resume"><div class="marquee-track">{marquee_items}{marquee_items}</div></div>
-
-        <section class="section" id="about">
-          <div class="container">
-            <div class="about-grid">
-              <div class="about-copy">
-                <div class="about-sticky-head">
-                  <span class="eyebrow" style="margin-bottom:0.85rem;">{esc(ui["about"]["eyebrow"])}</span>
-                  <h2 class="section-title" style="margin-bottom:1.75rem;">{ui["about"]["title"]}</h2>
-                </div>
-                <div class="reveal">{about_paras}</div>
-                <div class="about-facts reveal">{about_facts}</div>
-              </div>
-              <figure class="about-secondary-photo reveal">
-                <button type="button" class="lightbox-btn" aria-label="{esc(META["fullName"])} — {esc(ui["about"]["studioCaption"])}" data-gallery-src="/assets/images/portraits/shovo-studio-864w.webp" data-gallery-title="{esc(META["fullName"])}" data-gallery-caption="{esc(ui["about"]["studioCaption"])}">
-                  <img src="/assets/images/portraits/shovo-studio-864w.webp" alt="Mohammed Thuhidul Islam Shovo — editorial studio portrait" width="864" height="1184" loading="lazy" />
-                </button>
-                <figcaption class="photo-note">{esc(ui["about"]["studioCaption"])}</figcaption>
-              </figure>
-            </div>
-          </div>
-        </section>
-
-        <section class="section" id="skills">
-          <div class="container">
-            <div class="section-header reveal">
-              <span class="eyebrow">{esc(ui["skills"]["eyebrow"])}</span>
-              <div><h2 class="section-title">{ui["skills"]["title"]}</h2><p class="section-lead">{esc(ui["skills"]["lead"])}</p></div>
-            </div>
-            <div class="cap-progress-line" aria-hidden="true"><div class="cap-progress-fill"></div></div>
-            <div class="capabilities-grid capabilities-grid-7">{cap_cards}</div>
-            <div class="languages-panel reveal">
-              <div class="languages-panel-head">
-                <h3 class="languages-title">{esc(ui["skills"].get("languagesTitle", "Languages"))}</h3>
-                <p class="languages-lead">{esc(ui["skills"].get("languagesLead", ""))}</p>
-              </div>
-              <div class="languages-grid">{lang_cards}</div>
-            </div>
-            <p class="project-note reveal">{esc(ui["skills"]["note"])}</p>
-          </div>
-        </section>
 
         <section class="section" id="projects">
           <div class="container">
@@ -579,6 +535,24 @@ def build_all():
           </div>
         </section>
 
+        <section class="section" id="skills">
+          <div class="container">
+            <div class="section-header reveal">
+              <span class="eyebrow">{esc(ui["skills"]["eyebrow"])}</span>
+              <div><h2 class="section-title">{ui["skills"]["title"]}</h2><p class="section-lead">{esc(ui["skills"]["lead"])}</p></div>
+            </div>
+            <div class="cap-progress-line" aria-hidden="true"><div class="cap-progress-fill"></div></div>
+            <div class="skills-focused-grid">{skills_grid_html}</div>
+            <div class="languages-panel reveal">
+              <div class="languages-panel-head">
+                <h3 class="languages-title">{esc(ui["skills"].get("languagesTitle", "Languages"))}</h3>
+                <p class="languages-lead">{esc(ui["skills"].get("languagesLead", ""))}</p>
+              </div>
+              <div class="languages-grid">{lang_cards}</div>
+            </div>
+          </div>
+        </section>
+
         <section class="section" id="education">
           <div class="container">
             <div class="section-header reveal">
@@ -596,7 +570,6 @@ def build_all():
               <div><h2 class="section-title">{ui["certificates"]["title"]}</h2><p class="section-lead">{esc(ui["certificates"]["lead"])}</p></div>
             </div>
             <div class="cert-table">{cert_rows}</div>
-            <p class="project-note reveal">{esc(ui["certificates"]["pendingNote"])}</p>
           </div>
         </section>
 
@@ -622,19 +595,6 @@ def build_all():
                 </button>
                 <figcaption class="photo-note">{esc(ui["community"]["photoLabel"])}</figcaption>
               </figure>
-            </div>
-          </div>
-        </section>
-
-        <section class="section" id="gallery">
-          <div class="container">
-            <div class="section-header reveal">
-              <span class="eyebrow">{esc(ui["gallery"]["eyebrow"])}</span>
-              <div><h2 class="section-title">{ui["gallery"]["title"]}</h2><p class="section-lead">{esc(ui["gallery"]["lead"])}</p></div>
-            </div>
-            <div id="gallery-container" class="gallery-empty reveal">
-              <h3 style="font-size:1.1rem;font-weight:500;color:var(--text-primary);margin-bottom:0.4rem;">{esc(ui["gallery"]["emptyTitle"])}</h3>
-              <p style="font-size:0.92rem;">{esc(ui["gallery"]["emptyBody"])}</p>
             </div>
           </div>
         </section>

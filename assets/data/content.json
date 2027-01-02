@@ -23,16 +23,16 @@
   },
   "seo": {
     "en": {
-      "title": "Mohammed Thuhidul Islam Shovo | Official Portfolio",
-      "description": "Official portfolio of Mohammed Thuhidul Islam Shovo (Dhaka, Bangladesh). Automobile Technology diploma graduate (Dhaka Polytechnic Institute), BMW Aftersales internship, Co-founder of Friends Social Welfare Organization (FSWO), visual communication, IT support, AI tools, and TELC German B1 (progressing towards B2)."
+      "title": "Mohammed Thuhidul Islam Shovo | Aspiring IT Support Specialist | Dhaka, Bangladesh",
+      "description": "Portfolio of Mohammed Thuhidul Islam Shovo — Aspiring IT Support Specialist based in Dhaka, Bangladesh. Diploma in Engineering (Automobile Technology), Dhaka Polytechnic Institute (2021–2025, CGPA 3.51/4.00), BMW Aftersales Service internship, verified Coursera credentials, and Co-founder of FSWO."
     },
     "de": {
-      "title": "Mohammed Thuhidul Islam Shovo | Offizielles Portfolio",
-      "description": "Offizielles Portfolio von Mohammed Thuhidul Islam Shovo (Dhaka, Bangladesch). Absolvent der Automobiltechnik (Dhaka Polytechnic Institute), BMW-Aftersales-Praktikum, Mitgründer der Friends Social Welfare Organization (FSWO), visuelle Kommunikation, IT-Support, KI-Werkzeuge und TELC Deutsch B1 (Ziel B2)."
+      "title": "Mohammed Thuhidul Islam Shovo | Angehender IT-Support-Spezialist | Dhaka, Bangladesch",
+      "description": "Portfolio von Mohammed Thuhidul Islam Shovo – Angehender IT-Support-Spezialist in Dhaka, Bangladesch. Diploma in Engineering (Automobiltechnik), Dhaka Polytechnic Institute (2021–2025, CGPA 3.51/4.00), BMW-Aftersales-Praktikum, Coursera-Zertifikate und Mitgründer von FSWO."
     },
     "bn": {
-      "title": "মোহাম্মদ তৌহিদুল ইসলাম শুভ | অফিশিয়াল পোর্টফোলিও",
-      "description": "মোহাম্মদ তৌহিদুল ইসলাম শুভ-এর অফিশিয়াল পোর্টফোলিও (ঢাকা, বাংলাদেশ)। ঢাকা পলিটেকনিক ইনস্টিটিউট থেকে অটোমোবাইল টেকনোলজিতে ডিপ্লোমা, BMW আফটারসেলস ইন্টার্নশিপ, Friends Social Welfare Organization (FSWO)-এর সহ-প্রতিষ্ঠাতা, ভিজ্যুয়াল কমিউনিকেশন, আইটি সাপোর্ট, এআই টুলস ও TELC জার্মান B1 (B2 প্রস্তুতি)।"
+      "title": "মোহাম্মদ তৌহিদুল ইসলাম শুভ | উদীয়মান আইটি সাপোর্ট বিশেষজ্ঞ | ঢাকা, বাংলাদেশ",
+      "description": "মোহাম্মদ তৌহিদুল ইসলাম শুভ-এর পোর্টফোলিও — ঢাকা, বাংলাদেশে অবস্থানরত উদীয়মান আইটি সাপোর্ট বিশেষজ্ঞ। ডিপ্লোমা ইন ইঞ্জিনিয়ারিং (অটোমোবাইল টেকনোলজি), ঢাকা পলিটেকনিক ইনস্টিটিউট (২০২১–২০২৫, CGPA 3.51/4.00), BMW আফটারসেলস ইন্টার্নশিপ, Coursera সনদ ও FSWO-এর সহ-প্রতিষ্ঠাতা।"
     }
   },
   "ui": {
@@ -40,7 +40,7 @@
       "skip": "Skip to content",
       "nav": {
         "about": "About",
-        "skills": "Capabilities",
+        "skills": "Skills",
         "projects": "Projects",
         "experience": "Experience",
         "education": "Education",
@@ -50,23 +50,23 @@
         "contact": "Contact"
       },
       "hero": {
-        "eyebrow": "Based in Dhaka, Bangladesh",
+        "eyebrow": "Aspiring IT Support Specialist · Dhaka, Bangladesh",
         "titleLine1": "Mohammed Thuhidul",
         "titleLine2": "Islam Shovo",
-        "subtitle": "Automobile Technology graduate focused on visual design, IT support, practical troubleshooting, digital project coordination, and German-language education.",
-        "ctaPrimary": "Explore Projects",
-        "ctaSecondary": "Get in Touch",
-        "portraitCaptionLeft": "Original Portrait · Uncropped",
+        "subtitle": "Diploma in Engineering (Automobile Technology), Dhaka Polytechnic Institute (2021–2025) · Based in Dhaka, Bangladesh.",
+        "ctaPrimary": "View Projects",
+        "ctaSecondary": "Contact",
+        "portraitCaptionLeft": "Mohammed Thuhidul Islam Shovo",
         "portraitCaptionRight": "Dhaka, Bangladesh",
         "marquee": [
-          "Based in Dhaka, Bangladesh",
-          "Automobile Technology",
-          "Visual Design",
-          "IT Support & Troubleshooting",
-          "Digital Project Coordination",
-          "BMW Aftersales Internship",
+          "Aspiring IT Support Specialist",
+          "Diploma in Engineering (Automobile Technology)",
+          "BMW Aftersales Service Internship",
+          "Windows & Android Troubleshooting",
+          "Microsoft 365",
+          "Technical Documentation",
           "German B1 → B2",
-          "Community Engagement"
+          "Dhaka, Bangladesh"
         ]
       },
       "about": {
@@ -95,20 +95,20 @@
             "value": "German — B1 certified; currently progressing towards B2."
           }
         ],
-        "studioCaption": "Editorial Studio Portrait · Full Frame"
+        "studioCaption": "Mohammed Thuhidul Islam Shovo"
       },
       "skills": {
-        "eyebrow": "02 / Skills & Languages",
-        "title": "Professional <em>Skills</em> &amp; Languages",
-        "lead": "Capabilities grounded in verified certificates, diploma coursework, internship exposure, and public projects—organized clearly without invented ratings or percentage bars.",
-        "note": "Repository technologies reflect project exposure rather than senior software engineering claims. Proficiency levels are never represented with arbitrary percentages.",
+        "eyebrow": "03 / Skills & Languages",
+        "title": "Focused <em>Skills</em> &amp; Languages",
+        "lead": "Ten practical capabilities linked directly to verified credentials, diploma coursework, internship exposure, and project documentation.",
+        "note": "",
         "languagesTitle": "Languages",
-        "languagesLead": "Clear, honest representation of native, certified, and practical communication languages."
+        "languagesLead": "Languages used in study, documentation, and daily communication."
       },
       "projects": {
-        "eyebrow": "03 / Selected Work",
+        "eyebrow": "01 / Projects",
         "title": "Evidence-backed <em>projects</em>",
-        "lead": "Selected projects supported by public repositories and live websites. Each project is presented with a dedicated editorial visual — never presented as a fabricated product screenshot.",
+        "lead": "Selected digital projects with clear problem context, documented contributions, and verified evidence links.",
         "viewCase": "Read Case Study",
         "liveLink": "Visit Live Site",
         "repoLink": "Public Repository",
@@ -121,28 +121,28 @@
           "contribution": "Actual Contribution",
           "status": "Current Status",
           "decisions": "Scope & Limitations",
-          "visualNoteReal": "Editorial visual representation",
+          "visualNoteReal": "Live website capture",
           "visualNoteSpec": "Editorial repository specification — no fabricated screenshot"
         }
       },
       "experience": {
-        "eyebrow": "04 / Experience",
+        "eyebrow": "02 / Experience",
         "title": "Applied <em>technical exposure</em>",
         "lead": "Documented training and internship experience presented accurately without inflating titles or responsibilities."
       },
       "education": {
-        "eyebrow": "05 / Education",
+        "eyebrow": "04 / Education",
         "title": "Academic <em>foundation</em>"
       },
       "certificates": {
-        "eyebrow": "06 / Credentials",
-        "title": "Verified <em>certifications</em>",
-        "lead": "Each Coursera credential link was checked directly and returned HTTP 200 matching the recipient name MOHAMMED THUHIDUL ISLAM.",
+        "eyebrow": "05 / Certifications",
+        "title": "Certifications &amp; <em>Professional Development</em>",
+        "lead": "Coursera Credentials · Completed: February 2026. All five credentials link directly to their official Coursera verification pages.",
         "verifyBtn": "Verify Credential",
-        "pendingNote": "Pending verification evidence: UNITAR Certificate of Completion is withheld until the original certificate PDF and verification URL are attached."
+        "pendingNote": ""
       },
       "community": {
-        "eyebrow": "07 / Community",
+        "eyebrow": "06 / Community",
         "title": "Friends Social Welfare <em>Organization</em>",
         "badge": "Co-founder · 2019–Present",
         "body": "Co-founder of Friends Social Welfare Organization (FSWO), a community-led, volunteer-run social welfare initiative active in Bangladesh since 2019. The organization focuses on food assistance, support for disadvantaged families, emergency aid, winter clothing, education support and blood donation.",
@@ -160,12 +160,12 @@
       "gallery": {
         "eyebrow": "08 / Visual Journal",
         "title": "Photography & <em>travel</em>",
-        "lead": "Curated still photography managed through the portfolio Admin Panel. New photographs can be uploaded, ordered, and captioned dynamically.",
-        "emptyTitle": "Gallery Ready for Uploads",
-        "emptyBody": "Travel and documentary photographs will be added via the portfolio Admin Panel. Original portraits are showcased above."
+        "lead": "",
+        "emptyTitle": "",
+        "emptyBody": ""
       },
       "contact": {
-        "eyebrow": "09 / Contact",
+        "eyebrow": "07 / Contact",
         "title": "Start a <em>conversation</em>",
         "lead": "For professional opportunities, German-language collaborations, or digital project inquiries. Phone numbers and residential addresses are kept private.",
         "name": "Your Name",
@@ -190,7 +190,7 @@
       "skip": "Zum Inhalt springen",
       "nav": {
         "about": "Über mich",
-        "skills": "Kompetenzen",
+        "skills": "Fähigkeiten",
         "projects": "Projekte",
         "experience": "Erfahrung",
         "education": "Ausbildung",
@@ -200,23 +200,23 @@
         "contact": "Kontakt"
       },
       "hero": {
-        "eyebrow": "Ansässig in Dhaka, Bangladesch",
+        "eyebrow": "Angehender IT-Support-Spezialist · Dhaka, Bangladesch",
         "titleLine1": "Mohammed Thuhidul",
         "titleLine2": "Islam Shovo",
-        "subtitle": "Absolvent der Automobiltechnik mit Fokus auf visuelles Design, IT-Support, praktische Fehleranalyse, digitale Projektkoordination und Deutsch-Lerninitiativen.",
+        "subtitle": "Diploma in Engineering (Automobiltechnik), Dhaka Polytechnic Institute (2021–2025) · Ansässig in Dhaka, Bangladesch.",
         "ctaPrimary": "Projekte ansehen",
-        "ctaSecondary": "Kontakt aufnehmen",
-        "portraitCaptionLeft": "Originalporträt · Ungeschnitten",
+        "ctaSecondary": "Kontakt",
+        "portraitCaptionLeft": "Mohammed Thuhidul Islam Shovo",
         "portraitCaptionRight": "Dhaka, Bangladesch",
         "marquee": [
-          "Ansässig in Dhaka, Bangladesch",
-          "Automobiltechnik",
-          "Visuelles Design",
-          "IT-Support & Fehleranalyse",
-          "Digitale Projektkoordination",
-          "BMW Aftersales-Praktikum",
+          "Angehender IT-Support-Spezialist",
+          "Diploma in Engineering (Automobiltechnik)",
+          "BMW-Aftersales-Praktikum",
+          "Windows- & Android-Fehlerbehebung",
+          "Microsoft 365",
+          "Technische Dokumentation",
           "Deutsch B1 → B2",
-          "Gesellschaftliches Engagement"
+          "Dhaka, Bangladesch"
         ]
       },
       "about": {
@@ -245,20 +245,20 @@
             "value": "Deutsch — B1-zertifiziert; aktuell in Weiterentwicklung Richtung B2."
           }
         ],
-        "studioCaption": "Redaktionelles Studioporträt · Vollbild"
+        "studioCaption": "Mohammed Thuhidul Islam Shovo"
       },
       "skills": {
-        "eyebrow": "02 / Fähigkeiten & Sprachen",
-        "title": "Berufliche <em>Fähigkeiten</em> &amp; Sprachen",
-        "lead": "Kompetenzen auf Basis verifizierter Zertifikate, Diplomstudium, Praktikumserfahrung und öffentlicher Projekte – klar gegliedert ohne erfundene Prozentbalken.",
-        "note": "Technologien aus Repositories stehen für Projekterfahrung und nicht für erfahrene Softwareentwicklung. Es werden keine willkürlichen Prozentwerte verwendet.",
+        "eyebrow": "03 / Fähigkeiten & Sprachen",
+        "title": "Ausgewählte <em>Fähigkeiten</em> &amp; Sprachen",
+        "lead": "Zehn praxisnahe Kompetenzen mit direktem Bezug zu verifizierten Zertifikaten, Diplomstudium, Praktikum und Projektdokumentation.",
+        "note": "",
         "languagesTitle": "Sprachen",
-        "languagesLead": "Transparente Darstellung von Muttersprache, zertifizierten Kenntnissen und praktischer Kommunikation."
+        "languagesLead": "Sprachen in Studium, Dokumentation und Alltag."
       },
       "projects": {
-        "eyebrow": "03 / Ausgewählte Arbeiten",
+        "eyebrow": "01 / Projekte",
         "title": "Belegte <em>Projekte</em>",
-        "lead": "Ausgewählte Projekte mit öffentlichen Repositories und Live-Websites. Jedes Projekt wird mit einer eigenen redaktionellen Grafik präsentiert – nicht als erfundener Screenshot.",
+        "lead": "Ausgewählte Projekte mit klarem Kontext, dokumentiertem Beitrag und überprüfbaren Nachweisen.",
         "viewCase": "Fallstudie öffnen",
         "liveLink": "Live-Seite besuchen",
         "repoLink": "Öffentliches Repository",
@@ -271,28 +271,28 @@
           "contribution": "Tatsächlicher Beitrag",
           "status": "Aktueller Status",
           "decisions": "Umfang & Grenzen",
-          "visualNoteReal": "Redaktionelle Darstellung",
+          "visualNoteReal": "Live-Website-Aufnahme",
           "visualNoteSpec": "Sachliche Repository-Spezifikation – kein erfundener Screenshot"
         }
       },
       "experience": {
-        "eyebrow": "04 / Erfahrung",
+        "eyebrow": "02 / Erfahrung",
         "title": "Praktische <em>Service-Einblicke</em>",
         "lead": "Dokumentierte Praktikums- und Trainingserfahrung – sachlich und ohne übertriebene Titel."
       },
       "education": {
-        "eyebrow": "05 / Ausbildung",
+        "eyebrow": "04 / Ausbildung",
         "title": "Akademische <em>Grundlage</em>"
       },
       "certificates": {
-        "eyebrow": "06 / Nachweise",
-        "title": "Verifizierte <em>Zertifikate</em>",
-        "lead": "Jeder Coursera-Verifizierungslink wurde direkt geprüft (HTTP 200) und stimmt mit dem Namen MOHAMMED THUHIDUL ISLAM überein.",
+        "eyebrow": "05 / Zertifikate",
+        "title": "Zertifikate &amp; <em>Weiterbildung</em>",
+        "lead": "Coursera-Zertifikate · Abgeschlossen: Februar 2026. Alle fünf Nachweise sind direkt mit Coursera verlinkt.",
         "verifyBtn": "Zertifikat prüfen",
-        "pendingNote": "Nachweis ausstehend: Das UNITAR-Abschlusszertifikat wird erst veröffentlicht, sobald PDF und Verifizierungs-URL vorliegen."
+        "pendingNote": ""
       },
       "community": {
-        "eyebrow": "07 / Engagement",
+        "eyebrow": "06 / Engagement",
         "title": "Friends Social Welfare <em>Organization</em>",
         "badge": "Mitgründer · 2019–heute",
         "body": "Mitgründer der Friends Social Welfare Organization (FSWO), einer gemeinschaftlich getragenen, ehrenamtlich geführten sozialen Initiative, die seit 2019 in Bangladesch aktiv ist. Die Organisation engagiert sich unter anderem in der Lebensmittelhilfe, der Unterstützung benachteiligter Familien, der Nothilfe, der Winterkleidung, der Bildungsförderung und der Blutspende.",
@@ -310,12 +310,12 @@
       "gallery": {
         "eyebrow": "08 / Bildjournal",
         "title": "Fotografie & <em>Reisen</em>",
-        "lead": "Kuratierte Fotografien, dynamisch verwaltbar über den Admin-Bereich. Neue Bilder lassen sich hochladen, sortieren und beschriften.",
-        "emptyTitle": "Galerie bereit für Uploads",
-        "emptyBody": "Reise- und Dokumentarfotos werden über den Admin-Bereich ergänzt. Die Originalporträts sind oben eingebunden."
+        "lead": "",
+        "emptyTitle": "",
+        "emptyBody": ""
       },
       "contact": {
-        "eyebrow": "09 / Kontakt",
+        "eyebrow": "07 / Kontakt",
         "title": "Ins Gespräch <em>kommen</em>",
         "lead": "Für berufliche Anfragen, deutschsprachige Kooperationen oder digitale Projekte. Telefonnummer und Wohnadresse bleiben privat.",
         "name": "Ihr Name",
@@ -350,23 +350,23 @@
         "contact": "যোগাযোগ"
       },
       "hero": {
-        "eyebrow": "বর্তমান অবস্থান: ঢাকা, বাংলাদেশ",
+        "eyebrow": "উদীয়মান আইটি সাপোর্ট বিশেষজ্ঞ · ঢাকা, বাংলাদেশ",
         "titleLine1": "মোহাম্মদ তৌহিদুল",
         "titleLine2": "ইসলাম শুভ",
-        "subtitle": "অটোমোবাইল টেকনোলজি গ্র্যাজুয়েট — ভিজ্যুয়াল ডিজাইন, আইটি সাপোর্ট, ব্যবহারিক সমস্যা সমাধান, ডিজিটাল প্রজেক্ট সমন্বয় এবং জার্মান ভাষা শিক্ষামূলক উদ্যোগে কাজ করছি।",
-        "ctaPrimary": "প্রকল্প দেখুন",
-        "ctaSecondary": "যোগাযোগ করুন",
-        "portraitCaptionLeft": "মূল পোর্ট্রেট · পূর্ণ ফ্রেম",
+        "subtitle": "ডিপ্লোমা ইন ইঞ্জিনিয়ারিং (অটোমোবাইল টেকনোলজি), ঢাকা পলিটেকনিক ইনস্টিটিউট (২০২১–২০২৫) · ঢাকা, বাংলাদেশ।",
+        "ctaPrimary": "প্রকল্পসমূহ দেখুন",
+        "ctaSecondary": "যোগাযোগ",
+        "portraitCaptionLeft": "মোহাম্মদ তৌহিদুল ইসলাম শুভ",
         "portraitCaptionRight": "ঢাকা, বাংলাদেশ",
         "marquee": [
-          "বর্তমান অবস্থান: ঢাকা, বাংলাদেশ",
-          "অটোমোবাইল টেকনোলজি",
-          "ভিজ্যুয়াল ডিজাইন",
-          "আইটি সাপোর্ট ও ট্রাবলশুটিং",
-          "ডিজিটাল প্রজেক্ট সমন্বয়",
+          "উদীয়মান আইটি সাপোর্ট বিশেষজ্ঞ",
+          "ডিপ্লোমা ইন ইঞ্জিনিয়ারিং (অটোমোবাইল টেকনোলজি)",
           "BMW আফটারসেলস ইন্টার্নশিপ",
+          "Windows ও Android ট্রাবলশুটিং",
+          "Microsoft 365",
+          "কারিগরি ডকুমেন্টেশন",
           "জার্মান B1 → B2",
-          "সামাজিক কার্যক্রম"
+          "ঢাকা, বাংলাদেশ"
         ]
       },
       "about": {
@@ -395,20 +395,20 @@
             "value": "জার্মান — B1 সনদপ্রাপ্ত; বর্তমানে B2-এর লক্ষ্যে অগ্রসরমান।"
           }
         ],
-        "studioCaption": "এডিটোরিয়াল স্টুডিও পোর্ট্রেট · পূর্ণ ফ্রেম"
+        "studioCaption": "Mohammed Thuhidul Islam Shovo"
       },
       "skills": {
-        "eyebrow": "০২ / দক্ষতা ও ভাষা",
-        "title": "পেশাগত <em>দক্ষতা</em> ও ভাষা",
-        "lead": "যাচাইকৃত সনদ, ডিপ্লোমা পড়াশোনা, ইন্টার্নশিপ অভিজ্ঞতা ও পাবলিক প্রকল্পের ওপর ভিত্তি করে সাজানো দক্ষতা — কোনো কাল্পনিক শতকরা হার বা রেটিং ছাড়াই।",
-        "note": "রিপোজিটরির প্রযুক্তিগুলো প্রকল্প সংযুক্তি নির্দেশ করে; কোনো জ্যেষ্ঠ সফটওয়্যার ইঞ্জিনিয়ারিং দাবি নয়।",
-        "languagesTitle": "ভাষাগত দক্ষতা",
-        "languagesLead": "মাতৃভাষা, সনদপ্রাপ্ত দক্ষতা এবং ব্যবহারিক যোগাযোগ ভাষার স্বচ্ছ বিবরণ।"
+        "eyebrow": "০৩ / দক্ষতা ও ভাষা",
+        "title": "নির্বাচিত <em>দক্ষতা</em> ও ভাষা",
+        "lead": "যাচাইকৃত সনদ, ডিপ্লোমা পড়াশোনা, ইন্টার্নশিপ অভিজ্ঞতা ও প্রকল্প ডকুমেন্টেশনের সাথে সরাসরি যুক্ত ১০টি ব্যবহারিক দক্ষতা।",
+        "note": "",
+        "languagesTitle": "ভাষা",
+        "languagesLead": "পড়াশোনা, ডকুমেন্টেশন ও দৈনন্দিন যোগাযোগে ব্যবহৃত ভাষাসমূহ।"
       },
       "projects": {
-        "eyebrow": "০৩ / নির্বাচিত কাজ",
+        "eyebrow": "০১ / প্রকল্প",
         "title": "প্রমাণভিত্তিক <em>প্রকল্পসমূহ</em>",
-        "lead": "পাবলিক রিপোজিটরি ও লাইভ ওয়েবসাইটভিত্তিক নির্বাচিত প্রকল্পসমূহ। প্রতিটি প্রকল্পে নিজস্ব এডিটোরিয়াল চিত্র ব্যবহৃত হয়েছে — কোনো কাল্পনিক স্ক্রিনশট নয়।",
+        "lead": "স্পষ্ট প্রেক্ষাপট, প্রকৃত অবদান ও যাচাইকৃত প্রমাণসহ নির্বাচিত প্রকল্পসমূহ।",
         "viewCase": "কেস স্টাডি দেখুন",
         "liveLink": "লাইভ সাইট দেখুন",
         "repoLink": "পাবলিক রিপোজিটরি",
@@ -421,28 +421,28 @@
           "contribution": "প্রকৃত অবদান",
           "status": "বর্তমান অবস্থা",
           "decisions": "পরিধি ও সীমাবদ্ধতা",
-          "visualNoteReal": "এডিটোরিয়াল চিত্রকর্ম",
+          "visualNoteReal": "লাইভ ওয়েবসাইট ক্যাপচার",
           "visualNoteSpec": "তথ্যভিত্তিক রিপোজিটরি স্পেসিফিকেশন — কোনো কাল্পনিক স্ক্রিনশট নয়"
         }
       },
       "experience": {
-        "eyebrow": "০৪ / অভিজ্ঞতা",
+        "eyebrow": "০২ / অভিজ্ঞতা",
         "title": "প্রায়োগিক <em>কারিগরি অভিজ্ঞতা</em>",
         "lead": "অতিরিক্ত উপাধি বা অতিরঞ্জন ছাড়াই যাচাইকৃত ইন্টার্নশিপ অভিজ্ঞতা।"
       },
       "education": {
-        "eyebrow": "০৫ / শিক্ষা",
+        "eyebrow": "০৪ / শিক্ষা",
         "title": "শিক্ষাগত <em>ভিত্তি</em>"
       },
       "certificates": {
-        "eyebrow": "০৬ / সনদপত্র",
-        "title": "যাচাইকৃত <em>সনদসমূহ</em>",
-        "lead": "প্রতিটি Coursera লিংক সরাসরি পরীক্ষা করে HTTP 200 এবং MOHAMMED THUHIDUL ISLAM নামটি নিশ্চিত করা হয়েছে।",
+        "eyebrow": "০৫ / সনদ",
+        "title": "সনদ ও <em>পেশাগত উন্নয়ন</em>",
+        "lead": "Coursera সনদসমূহ · সম্পন্ন: ফেব্রুয়ারি ২০২৬। পাঁচটি সনদই অফিশিয়াল Coursera যাচাই পেজের সাথে যুক্ত।",
         "verifyBtn": "সনদ যাচাই করুন",
-        "pendingNote": "অপেক্ষমাণ: মূল PDF ও যাচাই লিংক যুক্ত না হওয়া পর্যন্ত UNITAR সনদটি প্রকাশ করা হচ্ছে না।"
+        "pendingNote": ""
       },
       "community": {
-        "eyebrow": "০৭ / সামাজিক কার্যক্রম",
+        "eyebrow": "০৬ / সামাজিক কাজ",
         "title": "Friends Social Welfare <em>Organization</em>",
         "badge": "সহ-প্রতিষ্ঠাতা · ২০১৯–বর্তমান",
         "body": "Friends Social Welfare Organization (FSWO)-এর সহ-প্রতিষ্ঠাতা। এটি বাংলাদেশে ২০১৯ সাল থেকে পরিচালিত একটি কমিউনিটি-ভিত্তিক, স্বেচ্ছাসেবী সামাজিক কল্যাণ উদ্যোগ। সংগঠনটি খাদ্য সহায়তা, সুবিধাবঞ্চিত পরিবারকে সহায়তা, জরুরি সহায়তা, শীতবস্ত্র, শিক্ষা সহায়তা ও রক্তদানের মতো কার্যক্রমে কাজ করে।",
@@ -460,12 +460,12 @@
       "gallery": {
         "eyebrow": "০৮ / ভিজ্যুয়াল জার্নাল",
         "title": "ফটোগ্রাফি ও <em>ভ্রমণ</em>",
-        "lead": "অ্যাডমিন প্যানেল থেকে নতুন ছবি যুক্ত, সাজানো এবং ক্যাপশন সম্পাদনা করা যাবে।",
-        "emptyTitle": "গ্যালারি আপলোডের জন্য প্রস্তুত",
-        "emptyBody": "ভ্রমণ ও ডকুমেন্টারি আলোকচিত্র অ্যাডমিন প্যানেলের মাধ্যমে যুক্ত করা হবে।"
+        "lead": "",
+        "emptyTitle": "",
+        "emptyBody": ""
       },
       "contact": {
-        "eyebrow": "০৯ / যোগাযোগ",
+        "eyebrow": "০৭ / যোগাযোগ",
         "title": "যোগাযোগ <em>করুন</em>",
         "lead": "পেশাগত সুযোগ, জার্মান ভাষাভিত্তিক সহযোগিতা বা ডিজিটাল প্রকল্পের জন্য বার্তা পাঠান। ফোন নম্বর ও বাসার ঠিকানা গোপন রাখা হয়েছে।",
         "name": "আপনার নাম",
@@ -901,10 +901,10 @@
     {
       "id": "ldmt",
       "featured": true,
-      "visualType": "editorial",
+      "visualType": "screenshot",
       "logo": "/assets/images/logos/ldmt-logo.png",
       "logoKind": "official",
-      "image": "/assets/images/projects/editorial-ldmt.webp",
+      "image": "/assets/images/projects/ldmt-live.webp",
       "isLive": true,
       "status": {
         "en": "Live Platform",
@@ -964,14 +964,14 @@
           "bn": "ওয়েব প্ল্যাটফর্ম (সোর্স রিপোজিটরি shovo127-এ পাবলিক নয়)"
         },
         "contribution": {
-          "en": "Concept initiation, German-learner perspective, content direction, and ongoing platform management.",
-          "de": "Konzeptinitiative, Lernenden-Perspektive, inhaltliche Ausrichtung und laufende Plattformpflege.",
-          "bn": "ধারণা সূচনা, শিক্ষার্থী দৃষ্টিভঙ্গি, কনটেন্ট দিকনির্দেশনা এবং প্ল্যাটফর্ম পরিচালনা।"
+          "en": "Project planning, German-learner content direction, exercise organization, ongoing platform management, and AI-assisted workflow coordination.",
+          "de": "Projektplanung, inhaltliche Ausrichtung aus Lernendenperspektive, Übungsstrukturierung, laufende Plattformpflege und KI-gestützte Arbeitsabläufe.",
+          "bn": "প্রকল্প পরিকল্পনা, জার্মান শিক্ষার্থীর দৃষ্টিকোণ থেকে কনটেন্ট দিকনির্দেশনা, অনুশীলন বিন্যাস, প্ল্যাটফর্ম ব্যবস্থাপনা ও এআই-সহায়ক কাজের সমন্বয়।"
         },
         "decisions": {
-          "en": "Live public website maintained actively. Its source repository is currently private (not publicly accessible), so public visitors can inspect the live platform directly.",
-          "de": "Live-Website wird aktiv gepflegt. Das Quell-Repository ist derzeit privat (nicht öffentlich zugänglich); Besucher können die Live-Plattform direkt prüfen.",
-          "bn": "লাইভ ওয়েবসাইটটি সক্রিয়ভাবে পরিচালিত হচ্ছে। এর সোর্স রিপোজিটরি বর্তমানে প্রাইভেট (পাবলিকলি উন্মুক্ত নয়); দর্শকরা সরাসরি লাইভ প্ল্যাটফর্মটি দেখতে পারেন।"
+          "en": "Live public website maintained actively. Its source repository is currently private (not publicly accessible).",
+          "de": "Aktive Live-Website. Das Quell-Repository ist derzeit privat (nicht öffentlich zugänglich).",
+          "bn": "সক্রিয় লাইভ ওয়েবসাইট। এর সোর্স রিপোজিটরি বর্তমানে প্রাইভেট (পাবলিকলি উন্মুক্ত নয়)।"
         }
       },
       "slug": "lerne-deutsch-mit-technologie"
@@ -1310,11 +1310,11 @@
         "bn": "ডিপ্লোমা ইন ইঞ্জিনিয়ারিং (অটোমোবাইল টেকনোলজি)"
       },
       "org": "Dhaka Polytechnic Institute, Dhaka, Bangladesh",
-      "badge": "2025",
+      "badge": "CGPA 3.51/4.00",
       "desc": {
-        "en": "Four-year technical diploma focused on automotive systems, diagnostics, and engineering fundamentals.",
-        "de": "Vierjähriges technisches Diplom mit Schwerpunkt auf Fahrzeugsystemen, Diagnose und technischen Grundlagen.",
-        "bn": "অটোমোটিভ সিস্টেম, ডায়াগনসিস ও ইঞ্জিনিয়ারিং ভিত্তি বিষয়ের ওপর চার বছর মেয়াদি ডিপ্লোমা।"
+        "en": "Four-year technical diploma focused on automotive systems, diagnostics, and engineering fundamentals. Completed 2025 · CGPA 3.51/4.00.",
+        "de": "Vierjähriges technisches Diplom mit Schwerpunkt auf Fahrzeugsystemen, Diagnose und technischen Grundlagen. Abschluss 2025 · CGPA 3.51/4.00.",
+        "bn": "অটোমোটিভ সিস্টেম, ডায়াগনসিস ও ইঞ্জিনিয়ারিং ভিত্তি বিষয়ের ওপর চার বছর মেয়াদি ডিপ্লোমা। সমাপ্তি ২০২৫ · CGPA 3.51/4.00।"
       }
     },
     {
@@ -1475,7 +1475,7 @@
         "bn": "আপনার শিক্ষাগত যোগ্যতা কী?"
       },
       "a": {
-        "en": "I completed a four-year Diploma in Engineering (Automobile Technology) at Dhaka Polytechnic Institute (2021–2025) after finishing my Secondary School Certificate (SSC) in Science at Mitali Bidyapith High School (2020). Full academic details are listed on the Education page.",
+        "en": "I completed a four-year Diploma in Engineering (Automobile Technology) at Dhaka Polytechnic Institute (2021–2025) after finishing my Secondary School Certificate (SSC) in Science at Mitali Bidyapith High School (2020). Full academic details are listed on the Education section.",
         "de": "Ich habe ein vierjähriges Diplom in Automobiltechnik am Dhaka Polytechnic Institute (2021–2025) sowie das Secondary School Certificate (SSC, Naturwissenschaften) an der Mitali Bidyapith High School (2020) abgeschlossen.",
         "bn": "আমি ঢাকা পলিটেকনিক ইনস্টিটিউট থেকে অটোমোবাইল টেকনোলজিতে চার বছর মেয়াদি ডিপ্লোমা (২০২১–২০২৫) এবং মিতালী বিদ্যাপীঠ হাই স্কুল থেকে বিজ্ঞান বিভাগে এসএসসি (২০২০) সম্পন্ন করেছি।"
       }
@@ -1553,7 +1553,7 @@
         "bn": "Coursera সনদগুলো কি সরাসরি যাচাই করা যায়?"
       },
       "a": {
-        "en": "Yes. All five Coursera credentials on the Certifications page link directly to their live Coursera verification pages, which returned HTTP 200 matching the recipient name MOHAMMED THUHIDUL ISLAM.",
+        "en": "Yes. All five Coursera credentials on the Certifications section link directly to their live Coursera verification pages.",
         "de": "Ja. Alle fünf Coursera-Nachweise auf der Zertifikatsseite verlinken direkt zu den offiziellen Verifizierungsseiten (HTTP 200, Empfängername: MOHAMMED THUHIDUL ISLAM).",
         "bn": "হ্যাঁ। সনদ পাতায় থাকা পাঁচটি Coursera সনদ সরাসরি লাইভ যাচাই লিংকের সাথে যুক্ত (HTTP 200, নাম: MOHAMMED THUHIDUL ISLAM)।"
       }
@@ -1566,7 +1566,7 @@
         "bn": "কীভাবে যোগাযোগ বা সহযোগিতা করা যায়?"
       },
       "a": {
-        "en": "You can use the contact form on the Contact page or reach out via the verified GitHub, LinkedIn, Facebook, or Instagram links. Phone numbers and residential addresses are intentionally kept private.",
+        "en": "You can use the contact form on the Contact section or reach out via the verified GitHub, LinkedIn, Facebook, or Instagram links. Phone numbers and residential addresses are intentionally kept private.",
         "de": "Nutzen Sie das Kontaktformular auf der Kontaktseite oder die verifizierten Links zu GitHub, LinkedIn, Facebook oder Instagram. Telefonnummern und Wohnadressen bleiben privat.",
         "bn": "যোগাযোগ পাতার ফর্ম ব্যবহার করতে পারেন অথবা যাচাইকৃত GitHub, LinkedIn, Facebook বা Instagram লিংকের মাধ্যমে বার্তা পাঠাতে পারেন। ফোন নম্বর ও বাসার ঠিকানা গোপন রাখা হয়েছে।"
       }
@@ -1722,9 +1722,9 @@
         "bn": "মাতৃভাষা"
       },
       "note": {
-        "en": "Native spoken and written communication across professional and community contexts.",
-        "de": "Muttersprachliche mündliche und schriftliche Kommunikation im beruflichen und gesellschaftlichen Alltag.",
-        "bn": "পেশাগত ও সামাজিক সব ক্ষেত্রে সাবলীল মাতৃভাষা।"
+        "en": "Native spoken and written language.",
+        "de": "Muttersprache in Wort und Schrift.",
+        "bn": "কথ্য ও লিখিত মাতৃভাষা।"
       }
     },
     {
@@ -1735,14 +1735,14 @@
         "bn": "জার্মান"
       },
       "level": {
-        "en": "TELC B1 Certified · Progressing towards B2",
-        "de": "TELC B1 zertifiziert · Aufbau auf B2",
-        "bn": "TELC B1 সনদপ্রাপ্ত · B2-এর প্রস্তুতি চলছে"
+        "en": "B1 certified; progressing towards B2",
+        "de": "B1 zertifiziert; Aufbau auf B2",
+        "bn": "B1 সনদপ্রাপ্ত; B2-এর প্রস্তুতি চলছে"
       },
       "note": {
-        "en": "Actively building exam-ready reading, listening, writing, and speaking skills through daily study and Lerne Deutsch Mit Technologie.",
-        "de": "Aktiver Ausbau von Lese-, Hör-, Schreib- und Sprechkompetenzen durch tägliches Lernen und Lerne Deutsch Mit Technologie.",
-        "bn": "নিয়মিত অনুশীলন এবং Lerne Deutsch Mit Technologie প্রকল্পের মাধ্যমে B2-এর দক্ষতা বিকাশ চলছে।"
+        "en": "Active daily study and practice across reading, listening, writing, and speaking.",
+        "de": "Aktives tägliches Lernen in Lesen, Hören, Schreiben und Sprechen.",
+        "bn": "পড়া, শোনা, লেখা ও বলার নিয়মিত অনুশীলন চলছে।"
       }
     },
     {
@@ -1753,14 +1753,226 @@
         "bn": "ইংরেজি"
       },
       "level": {
-        "en": "Communication · Level not formally assessed",
-        "de": "Kommunikation · Nicht formell eingestuft",
-        "bn": "যোগাযোগ · আনুষ্ঠানিকভাবে স্তর নির্ধারিত নয়"
+        "en": "",
+        "de": "",
+        "bn": ""
       },
       "note": {
-        "en": "Used regularly for technical documentation, online coursework, project communication, and digital research.",
-        "de": "Regelmäßige Nutzung für technische Dokumentation, Online-Kurse, Projektkommunikation und Recherche.",
-        "bn": "কারিগরি নথি, অনলাইন কোর্স, প্রকল্প যোগাযোগ ও গবেষণায় নিয়মিত ব্যবহৃত।"
+        "en": "Used in coursework, technical documentation, and online resources.",
+        "de": "Genutzt in Kursen, technischer Dokumentation und Online-Ressourcen.",
+        "bn": "কোর্স, কারিগরি ডকুমেন্টেশন ও অনলাইন রিসোর্সে ব্যবহৃত।"
+      }
+    }
+  ],
+  "skillsList": [
+    {
+      "title": {
+        "en": "Computer & Windows Troubleshooting",
+        "de": "Computer- & Windows-Fehlerbehebung",
+        "bn": "কম্পিউটার ও Windows ট্রাবলশুটিং"
+      },
+      "type": {
+        "en": "Practical Exposure",
+        "de": "Praxiserfahrung",
+        "bn": "ব্যবহারিক পরিচিতি"
+      },
+      "evidence": {
+        "label": {
+          "en": "Project & documentation exposure",
+          "de": "Projekt- & Dokumentationspraxis",
+          "bn": "প্রকল্প ও ডকুমেন্টেশন"
+        },
+        "href": "#projects",
+        "external": false
+      }
+    },
+    {
+      "title": {
+        "en": "Android Device Troubleshooting",
+        "de": "Android-Geräte-Fehlerbehebung",
+        "bn": "Android ডিভাইস ট্রাবলশুটিং"
+      },
+      "type": {
+        "en": "Project Exposure",
+        "de": "Projekterfahrung",
+        "bn": "প্রকল্প সংযুক্তি"
+      },
+      "evidence": {
+        "label": {
+          "en": "Noti-Fixer · Circle to Search",
+          "de": "Noti-Fixer · Circle to Search",
+          "bn": "Noti-Fixer · Circle to Search"
+        },
+        "href": "/projects/noti-fixer/",
+        "external": false
+      }
+    },
+    {
+      "title": {
+        "en": "ADB-Based Device Diagnostics",
+        "de": "ADB-gestützte Gerätediagnose",
+        "bn": "ADB-ভিত্তিক ডিভাইস ডায়াগনস্টিকস"
+      },
+      "type": {
+        "en": "Project Exposure",
+        "de": "Projekterfahrung",
+        "bn": "প্রকল্প সংযুক্তি"
+      },
+      "evidence": {
+        "label": {
+          "en": "Noti-Fixer repository",
+          "de": "Noti-Fixer-Repository",
+          "bn": "Noti-Fixer রিপোজিটরি"
+        },
+        "href": "/projects/noti-fixer/",
+        "external": false
+      }
+    },
+    {
+      "title": {
+        "en": "Hardware & Software Fault Diagnosis",
+        "de": "Hard- & Software-Fehlerdiagnose",
+        "bn": "হার্ডওয়্যার ও সফটওয়্যার ফল্ট নির্ণয়"
+      },
+      "type": {
+        "en": "Academic & Internship Exposure",
+        "de": "Studium & Praktikum",
+        "bn": "একাডেমিক ও ইন্টার্নশিপ"
+      },
+      "evidence": {
+        "label": {
+          "en": "BMW Aftersales Internship",
+          "de": "BMW-Aftersales-Praktikum",
+          "bn": "BMW আফটারসেলস ইন্টার্নশিপ"
+        },
+        "href": "#experience",
+        "external": false
+      }
+    },
+    {
+      "title": {
+        "en": "Technical Documentation",
+        "de": "Technische Dokumentation",
+        "bn": "কারিগরি ডকুমেন্টেশন"
+      },
+      "type": {
+        "en": "Project Practice",
+        "de": "Projektpraxis",
+        "bn": "প্রকল্প চর্চা"
+      },
+      "evidence": {
+        "label": {
+          "en": "Public GitHub guides",
+          "de": "Öffentliche GitHub-Guides",
+          "bn": "পাবলিক GitHub গাইড"
+        },
+        "href": "https://github.com/shovo127",
+        "external": true
+      }
+    },
+    {
+      "title": {
+        "en": "Microsoft 365",
+        "de": "Microsoft 365",
+        "bn": "Microsoft 365"
+      },
+      "type": {
+        "en": "Coursera Credential",
+        "de": "Coursera-Zertifikat",
+        "bn": "Coursera সনদ"
+      },
+      "evidence": {
+        "label": {
+          "en": "Microsoft 365 with Generative AI",
+          "de": "Microsoft 365 with Generative AI",
+          "bn": "Microsoft 365 with Generative AI"
+        },
+        "href": "https://coursera.org/verify/professional-cert/XCT6JLV38OAB",
+        "external": true
+      }
+    },
+    {
+      "title": {
+        "en": "Spreadsheet & Data Organization",
+        "de": "Tabellen- & Datenorganisation",
+        "bn": "স্প্রেডশিট ও ডেটা বিন্যাস"
+      },
+      "type": {
+        "en": "Coursera Credential",
+        "de": "Coursera-Zertifikat",
+        "bn": "Coursera সনদ"
+      },
+      "evidence": {
+        "label": {
+          "en": "ChatGPT + Excel",
+          "de": "ChatGPT + Excel",
+          "bn": "ChatGPT + Excel"
+        },
+        "href": "https://coursera.org/verify/specialization/9E4Q6AB6ABMJ",
+        "external": true
+      }
+    },
+    {
+      "title": {
+        "en": "AI-Assisted Productivity & Prompting",
+        "de": "KI-gestützte Produktivität & Prompting",
+        "bn": "এআই-সহায়ক কাজ ও প্রম্পটিং"
+      },
+      "type": {
+        "en": "Coursera Credentials",
+        "de": "Coursera-Zertifikate",
+        "bn": "Coursera সনদসমূহ"
+      },
+      "evidence": {
+        "label": {
+          "en": "Google AI · Prompt Engineering",
+          "de": "Google AI · Prompt Engineering",
+          "bn": "Google AI · Prompt Engineering"
+        },
+        "href": "https://coursera.org/verify/professional-cert/KB40F2HZWNKP",
+        "external": true
+      }
+    },
+    {
+      "title": {
+        "en": "Customer-Support Communication",
+        "de": "Kundenkommunikation im Service",
+        "bn": "গ্রাহক সহায়তা যোগাযোগ"
+      },
+      "type": {
+        "en": "Internship Exposure",
+        "de": "Praktikumserfahrung",
+        "bn": "ইন্টার্নশিপ অভিজ্ঞতা"
+      },
+      "evidence": {
+        "label": {
+          "en": "BMW Aftersales Service",
+          "de": "BMW-Aftersales-Service",
+          "bn": "BMW আফটারসেলস সার্ভিস"
+        },
+        "href": "#experience",
+        "external": false
+      }
+    },
+    {
+      "title": {
+        "en": "Graphic Design & Visual Communication",
+        "de": "Grafikdesign & visuelle Kommunikation",
+        "bn": "গ্রাফিক ডিজাইন ও ভিজ্যুয়াল কমিউনিকেশন"
+      },
+      "type": {
+        "en": "Coursera Credential",
+        "de": "Coursera-Zertifikat",
+        "bn": "Coursera সনদ"
+      },
+      "evidence": {
+        "label": {
+          "en": "Adobe Graphic Designer",
+          "de": "Adobe Graphic Designer",
+          "bn": "Adobe Graphic Designer"
+        },
+        "href": "https://coursera.org/verify/professional-cert/UIZ8FKXLK1TK",
+        "external": true
       }
     }
   ]
