@@ -2029,11 +2029,7 @@ main {
   color: inherit;
 }
 
-/* Reserve gallery space to prevent CLS when dynamic photos hydrate */
-#gallery-container {
-  min-height: clamp(240px, 28vw, 340px);
-}
-
+/* Keep gallery item images aspect-locked without shifting layout */
 .gallery-item .lightbox-btn img {
   aspect-ratio: 4 / 3;
   object-fit: cover;

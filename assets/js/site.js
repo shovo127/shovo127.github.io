@@ -430,7 +430,8 @@
       .then(data => {
         if (!data || !Array.isArray(data.items) || data.items.length === 0) return;
         const container = document.getElementById('gallery-container');
-        container.className = 'gallery-grid';
+        container.classList.remove('gallery-empty');
+        container.classList.add('gallery-grid');
         container.innerHTML = data.items.map(item => {
           const caption = (item.caption && (item.caption[lang] || item.caption.en || item.caption.de || item.caption.bn)) || '';
           const alt = (item.alt && (item.alt[lang] || item.alt.en)) || caption || 'Photograph';
