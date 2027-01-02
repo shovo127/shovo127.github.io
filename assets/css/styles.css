@@ -2011,9 +2011,35 @@ main {
   cursor: zoom-in;
 }
 
-.lightbox-trigger:focus-visible {
+.lightbox-trigger:focus-visible,
+.lightbox-btn:focus-visible {
   outline: 2px solid var(--accent-warm);
   outline-offset: 3px;
+}
+
+.lightbox-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  text-align: inherit;
+  color: inherit;
+}
+
+/* Reserve gallery space to prevent CLS when dynamic photos hydrate */
+#gallery-container {
+  min-height: clamp(240px, 28vw, 340px);
+}
+
+.gallery-item .lightbox-btn img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .case-grid {

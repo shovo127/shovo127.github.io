@@ -1,0 +1,28 @@
+# Mohammed Thuhidul Islam Shovo
+
+> Official personal portfolio of Mohammed Thuhidul Islam Shovo — born in Chattogram, currently based in Dhaka, Bangladesh. Automobile Technology diploma graduate (Dhaka Polytechnic Institute, 2021–2025), BMW Aftersales Service intern (Executive Motors Limited, Dhaka, June–October 2024), Co-founder of Friends Social Welfare Organization (FSWO, active since 2019), visual communication and digital design practitioner, IT support enthusiast, and TELC German B1 certificate holder progressing towards B2.
+
+## Public Portfolio Pages
+- [Home (English)](https://shovo127.github.io/)
+- [Startseite (Deutsch)](https://shovo127.github.io/de/)
+- [হোম (বাংলা)](https://shovo127.github.io/bn/)
+- [FAQ](https://shovo127.github.io/faq/)
+- [Q&A](https://shovo127.github.io/qa/)
+- [Privacy Policy](https://shovo127.github.io/privacy/)
+- [Content & Image Usage Policy](https://shovo127.github.io/usage-policy/)
+- [Accessibility Statement](https://shovo127.github.io/accessibility/)
+
+## Project Case Studies
+- [Lerne Deutsch Mit Technologie](https://shovo127.github.io/projects/lerne-deutsch-mit-technologie/) — Live German-language learning platform (source repository is private).
+- [Noti-Fixer for Chinese Devices](https://shovo127.github.io/projects/noti-fixer/) — Public utility repository for Android notification diagnostics.
+- [Circle to Search for Xiaomi](https://shovo127.github.io/projects/circle-to-search/) — Public Android gesture helper repository.
+- [Kostenlos AI](https://shovo127.github.io/projects/kostenlos-ai/) — Public multi-provider AI chat project repository.
+
+## Verified Public Profiles
+- [GitHub](https://github.com/shovo127/)
+- [LinkedIn](https://www.linkedin.com/in/itsshovo/)
+- [Lerne Deutsch Mit Technologie](https://lernedeutschmittechnologie.tech/)
+- [Friends Social Welfare Organization (FSWO)](https://fswo-bd.social/)
+
+## Usage Note
+This file summarizes verified public facts only. Original portraits, photographs, and protected text may not be downloaded, reproduced, modified, or used for AI model training without prior written permission. See the [Content & Image Usage Policy](https://shovo127.github.io/usage-policy/).

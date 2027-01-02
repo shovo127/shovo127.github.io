@@ -66,16 +66,33 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* ---- Mobile Drawer ---- */
+  /* ---- Mobile Drawer (Accessible: inert + aria-expanded + focus return) ---- */
   const drawer = document.getElementById('mobile-drawer');
   const openBtn = document.querySelector('[data-menu-open]');
   const closeBtn = document.querySelector('[data-menu-close]');
   function setDrawer(open) {
     if (!drawer) return;
+    const wasOpen = drawer.classList.contains('open');
     drawer.classList.toggle('open', open);
     drawer.setAttribute('aria-hidden', String(!open));
+    if (open) {
+      drawer.removeAttribute('inert');
+      drawer.inert = false;
+    } else {
+      drawer.setAttribute('inert', '');
+      drawer.inert = true;
+    }
+    if (openBtn) openBtn.setAttribute('aria-expanded', String(open));
     document.body.style.overflow = open ? 'hidden' : '';
-    if (open && closeBtn) closeBtn.focus();
+    if (open && closeBtn) {
+      closeBtn.focus();
+    } else if (!open && wasOpen && openBtn && openBtn.focus) {
+      openBtn.focus();
+    }
+  }
+  if (drawer && !drawer.classList.contains('open')) {
+    drawer.setAttribute('inert', '');
+    drawer.inert = true;
   }
   if (openBtn) openBtn.addEventListener('click', () => setDrawer(true));
   if (closeBtn) closeBtn.addEventListener('click', () => setDrawer(false));
@@ -419,8 +436,10 @@
           const alt = (item.alt && (item.alt[lang] || item.alt.en)) || caption || 'Photograph';
           const meta = [item.takenDate, item.location].filter(Boolean).join(' · ');
           const imgUrl = item.thumbUrl || item.url;
-          return `<figure class="gallery-item lightbox-trigger" tabindex="0" role="button" aria-label="${escapeHtml(alt)}" data-gallery-src="${escapeHtml(item.url)}" data-gallery-title="${escapeHtml(alt)}" data-gallery-caption="${escapeHtml([caption, meta].filter(Boolean).join(' — '))}">
-            <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(alt)}" loading="lazy" />
+          return `<figure class="gallery-item">
+            <button type="button" class="lightbox-btn" aria-label="${escapeHtml(alt)}" data-gallery-src="${escapeHtml(item.url)}" data-gallery-title="${escapeHtml(alt)}" data-gallery-caption="${escapeHtml([caption, meta].filter(Boolean).join(' — '))}">
+              <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(alt)}" width="640" height="480" loading="lazy" />
+            </button>
             ${(caption || meta) ? `<figcaption class="gallery-caption">${escapeHtml(caption)}${meta ? `<br><span style="font-size:0.74rem;color:var(--text-muted);">${escapeHtml(meta)}</span>` : ''}</figcaption>` : ''}
           </figure>`;
         }).join('');

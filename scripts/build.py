@@ -229,12 +229,12 @@ def locked_shell(lang, rel_path, title, description, body_html, include_gsap=Fal
       <div class="header-controls">
         <div class="lang-switch" role="group" aria-label="Language">{lang_btns}</div>
         <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">{SVG_SUN}{SVG_MOON}</button>
-        <button class="icon-btn menu-toggle" type="button" data-menu-open aria-label="Open menu">{SVG_MENU}</button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-open aria-label="Open menu" aria-controls="mobile-drawer" aria-expanded="false">{SVG_MENU}</button>
       </div>
     </div>
   </header>
 
-  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" inert>
     <div class="drawer-top">
       <span class="brand">{SVG_LOGO}<span>Shovo</span></span>
       <button class="icon-btn" type="button" data-menu-close aria-label="Close menu">{SVG_CLOSE}</button>
@@ -503,11 +503,13 @@ def build_all():
               </div>
             </div>
             <figure class="hero-portrait-wrap hero-enter hero-enter-3">
-              <div class="portrait-frame lightbox-trigger" tabindex="0" role="button" aria-label="{esc(META["fullName"])} — {esc(ui["hero"]["portraitCaptionLeft"])}" data-gallery-src="/assets/images/portraits/shovo-primary-1440w.webp" data-gallery-title="{esc(META["fullName"])}" data-gallery-caption="{esc(ui["hero"]["portraitCaptionLeft"])} · {esc(ui["hero"]["portraitCaptionRight"])}">
-                <picture>
-                  <source type="image/webp" srcset="/assets/images/portraits/shovo-primary-480w.webp 480w, /assets/images/portraits/shovo-primary-960w.webp 960w, /assets/images/portraits/shovo-primary-1440w.webp 1440w" sizes="(max-width: 919px) 92vw, 460px" />
-                  <img src="/assets/images/portraits/shovo-primary-960w.webp" alt="Mohammed Thuhidul Islam Shovo — original formal portrait" width="960" height="1280" fetchpriority="high" />
-                </picture>
+              <div class="portrait-frame">
+                <button type="button" class="lightbox-btn" aria-label="{esc(META["fullName"])} — {esc(ui["hero"]["portraitCaptionLeft"])}" data-gallery-src="/assets/images/portraits/shovo-primary-1440w.webp" data-gallery-title="{esc(META["fullName"])}" data-gallery-caption="{esc(ui["hero"]["portraitCaptionLeft"])} · {esc(ui["hero"]["portraitCaptionRight"])}">
+                  <picture>
+                    <source type="image/webp" srcset="/assets/images/portraits/shovo-primary-480w.webp 480w, /assets/images/portraits/shovo-primary-960w.webp 960w, /assets/images/portraits/shovo-primary-1440w.webp 1440w" sizes="(max-width: 919px) 92vw, 460px" />
+                    <img src="/assets/images/portraits/shovo-primary-960w.webp" alt="Mohammed Thuhidul Islam Shovo — original formal portrait" width="960" height="1280" fetchpriority="high" />
+                  </picture>
+                </button>
               </div>
               <figcaption class="portrait-caption"><span>{esc(ui["hero"]["portraitCaptionLeft"])}</span><span>{esc(ui["hero"]["portraitCaptionRight"])}</span></figcaption>
             </figure>
@@ -527,8 +529,10 @@ def build_all():
                 <div class="reveal">{about_paras}</div>
                 <div class="about-facts reveal">{about_facts}</div>
               </div>
-              <figure class="about-secondary-photo lightbox-trigger reveal" tabindex="0" role="button" aria-label="{esc(META["fullName"])} — {esc(ui["about"]["studioCaption"])}" data-gallery-src="/assets/images/portraits/shovo-studio-864w.webp" data-gallery-title="{esc(META["fullName"])}" data-gallery-caption="{esc(ui["about"]["studioCaption"])}">
-                <img src="/assets/images/portraits/shovo-studio-864w.webp" alt="Mohammed Thuhidul Islam Shovo — editorial studio portrait" width="864" height="1184" loading="lazy" />
+              <figure class="about-secondary-photo reveal">
+                <button type="button" class="lightbox-btn" aria-label="{esc(META["fullName"])} — {esc(ui["about"]["studioCaption"])}" data-gallery-src="/assets/images/portraits/shovo-studio-864w.webp" data-gallery-title="{esc(META["fullName"])}" data-gallery-caption="{esc(ui["about"]["studioCaption"])}">
+                  <img src="/assets/images/portraits/shovo-studio-864w.webp" alt="Mohammed Thuhidul Islam Shovo — editorial studio portrait" width="864" height="1184" loading="lazy" />
+                </button>
                 <figcaption class="photo-note">{esc(ui["about"]["studioCaption"])}</figcaption>
               </figure>
             </div>
@@ -612,8 +616,10 @@ def build_all():
                 <div class="activity-pills">{act_pills}</div>
                 <div style="margin-top:1.75rem;"><a class="btn btn-outline" href="{esc(META["fswo"])}" target="_blank" rel="noopener noreferrer">{esc(ui["community"]["visitSite"])} ↗</a></div>
               </div>
-              <figure class="community-media lightbox-trigger reveal" tabindex="0" role="button" aria-label="Friends Social Welfare Organization — {esc(ui["community"]["photoLabel"])}" data-gallery-src="/assets/images/projects/fswo-live.webp" data-gallery-title="Friends Social Welfare Organization" data-gallery-caption="{esc(ui["community"]["photoLabel"])}">
-                <img src="/assets/images/projects/fswo-live.webp" alt="Friends Social Welfare Organization website capture" width="1280" height="800" />
+              <figure class="community-media reveal">
+                <button type="button" class="lightbox-btn" aria-label="Friends Social Welfare Organization — {esc(ui["community"]["photoLabel"])}" data-gallery-src="/assets/images/projects/fswo-live.webp" data-gallery-title="Friends Social Welfare Organization" data-gallery-caption="{esc(ui["community"]["photoLabel"])}">
+                  <img src="/assets/images/projects/fswo-live.webp" alt="Friends Social Welfare Organization website capture" width="1280" height="800" />
+                </button>
                 <figcaption class="photo-note">{esc(ui["community"]["photoLabel"])}</figcaption>
               </figure>
             </div>
@@ -676,9 +682,9 @@ def build_all():
             next_p = projs[i + 1] if i < len(projs) - 1 else None
             logo_badge = f'<img class="project-logo-img" src="{esc(p["logo"])}" alt="{esc(p["title"])} official logo" width="48" height="48" />' if p.get("logoKind") == "official" else f'<span class="project-wordmark">{esc("".join(w[0] for w in p["title"].split()[:2]).upper())}</span>'
             if p.get("visualType") == "editorial" and p.get("image"):
-                visual_html = f'<figure class="case-hero-lightbox lightbox-trigger" tabindex="0" role="button" aria-label="{esc(p["title"])} — {esc(labels["visualNoteReal"])}" data-gallery-src="{esc(p["image"])}" data-gallery-title="{esc(p["title"])}" data-gallery-caption="{esc(labels["visualNoteReal"])}" style="border:1px solid var(--border-hairline);background:#0d0e11;margin-bottom:2rem;overflow:hidden;"><img src="{esc(p["image"])}" alt="{esc(p["title"])} editorial visual" style="width:100%;height:auto;max-height:520px;object-fit:cover;display:block;" /><figcaption class="photo-note">{esc(labels["visualNoteReal"])}</figcaption></figure>'
+                visual_html = f'<figure class="case-hero-lightbox" style="border:1px solid var(--border-hairline);background:#0d0e11;margin-bottom:2rem;overflow:hidden;"><button type="button" class="lightbox-btn" aria-label="{esc(p["title"])} — {esc(labels["visualNoteReal"])}" data-gallery-src="{esc(p["image"])}" data-gallery-title="{esc(p["title"])}" data-gallery-caption="{esc(labels["visualNoteReal"])}"><img src="{esc(p["image"])}" alt="{esc(p["title"])} editorial visual" width="1280" height="720" style="width:100%;height:auto;max-height:520px;object-fit:cover;display:block;" /></button><figcaption class="photo-note">{esc(labels["visualNoteReal"])}</figcaption></figure>'
             elif p.get("visualType") == "screenshot" and p.get("image"):
-                visual_html = f'<figure class="case-hero-lightbox lightbox-trigger" tabindex="0" role="button" aria-label="{esc(p["title"])} — {esc(labels["visualNoteReal"])}" data-gallery-src="{esc(p["image"])}" data-gallery-title="{esc(p["title"])}" data-gallery-caption="{esc(labels["visualNoteReal"])}" style="border:1px solid var(--border-hairline);background:#0d0e11;margin-bottom:2rem;"><img src="{esc(p["image"])}" alt="{esc(p["title"])} live capture" style="width:100%;height:auto;max-height:560px;object-fit:contain;" /><figcaption class="photo-note">{esc(labels["visualNoteReal"])}</figcaption></figure>'
+                visual_html = f'<figure class="case-hero-lightbox" style="border:1px solid var(--border-hairline);background:#0d0e11;margin-bottom:2rem;"><button type="button" class="lightbox-btn" aria-label="{esc(p["title"])} — {esc(labels["visualNoteReal"])}" data-gallery-src="{esc(p["image"])}" data-gallery-title="{esc(p["title"])}" data-gallery-caption="{esc(labels["visualNoteReal"])}"><img src="{esc(p["image"])}" alt="{esc(p["title"])} live capture" width="1280" height="800" style="width:100%;height:auto;max-height:560px;object-fit:contain;" /></button><figcaption class="photo-note">{esc(labels["visualNoteReal"])}</figcaption></figure>'
             else:
                 sp = p.get("spec") or {}
                 banner_html = f'<img class="spec-banner-img" src="{esc(p["logo"])}" alt="{esc(p["title"])} official banner" />' if p.get("logoKind") == "banner" else ""
