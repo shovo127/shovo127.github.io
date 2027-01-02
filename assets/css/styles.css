@@ -2029,6 +2029,89 @@ main {
   color: inherit;
 }
 
+/* Featured First Project Card (Mail Merge By Shovo) */
+.project-card-featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+
+@media (min-width: 920px) {
+  .project-card-featured {
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    align-items: stretch;
+  }
+}
+
+.featured-media {
+  position: relative;
+  background: #0d0e11;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+@media (min-width: 920px) {
+  .featured-media {
+    border-bottom: none;
+    border-right: 1px solid var(--border-hairline);
+  }
+}
+
+.featured-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  aspect-ratio: 16 / 10;
+  transition: transform var(--dur-med) var(--ease-out);
+}
+
+.project-card-featured:hover .featured-media img {
+  transform: scale(1.02);
+}
+
+.featured-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.9rem;
+  padding: clamp(1.35rem, 3vw, 2.25rem);
+}
+
+.featured-title {
+  font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+  margin: 0;
+}
+
+.featured-workflow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.wf-step {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-primary);
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  padding: 0.22rem 0.52rem;
+}
+
+.featured-ecosystem {
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  border-top: 1px dashed var(--border-hairline);
+  padding-top: 0.75rem;
+  margin: 0;
+}
+
 /* Focused 10-Skill Evidence-Backed Grid */
 .skills-focused-grid {
   display: grid;

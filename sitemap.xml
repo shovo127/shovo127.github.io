@@ -26,6 +26,30 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://shovo127.github.io/projects/mail-merge-by-shovo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/mail-merge-by-shovo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/mail-merge-by-shovo/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/mail-merge-by-shovo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shovo127.github.io/projects/mail-merge-by-shovo/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/de/projects/mail-merge-by-shovo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/mail-merge-by-shovo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/mail-merge-by-shovo/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/mail-merge-by-shovo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shovo127.github.io/projects/mail-merge-by-shovo/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shovo127.github.io/bn/projects/mail-merge-by-shovo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/mail-merge-by-shovo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/mail-merge-by-shovo/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://shovo127.github.io/bn/projects/mail-merge-by-shovo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shovo127.github.io/projects/mail-merge-by-shovo/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://shovo127.github.io/projects/lerne-deutsch-mit-technologie/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://shovo127.github.io/projects/lerne-deutsch-mit-technologie/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://shovo127.github.io/de/projects/lerne-deutsch-mit-technologie/"/>

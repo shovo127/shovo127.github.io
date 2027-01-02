@@ -14,7 +14,7 @@ BASE = "https://shovo127.github.io"
 
 sm = ET.parse(os.path.join(SITE, "sitemap.xml"))
 urls = [el.text for el in sm.getroot().iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-assert len(urls) == 30, f"Expected 30 URLs, got {len(urls)}"
+assert len(urls) == 33, f"Expected 33 URLs, got {len(urls)}"
 
 banned = [
     "Field Coordinator", "Feldkoordinator", "ফিল্ড কো-অর্ডিনেটর",
@@ -23,7 +23,7 @@ banned = [
     "without invented ratings", "rather than senior software engineering",
     "returned HTTP 200", "UNITAR", "Gallery Ready for Uploads",
     "Level not formally assessed", "4.89", "৪.৮৯", "262/300", "২৬২/৩০০",
-    "unregistered", "Unregistered"
+    "unregistered", "Unregistered", "without verified public source ownership"
 ]
 errors = []
 ld_ok = 0
@@ -177,7 +177,7 @@ if "Disallow: /admin/" not in robots or "Sitemap: https://shovo127.github.io/sit
     errors.append("robots.txt missing /admin/ disallow or Sitemap directive")
 
 live_part = f" live_200={live_ok}/30" if CHECK_LIVE else ""
-print(f"VALIDATE_SITE: urls={len(urls)} ld_ok={ld_ok}/30 breadcrumbs={bc_ok}/27 internal_links={checked_internal} images={checked_imgs}{live_part} errors={len(errors)}")
+print(f"VALIDATE_SITE: urls={len(urls)} ld_ok={ld_ok}/{len(urls)} breadcrumbs={bc_ok}/{len(urls)-3} internal_links={checked_internal} images={checked_imgs}{live_part} errors={len(errors)}")
 if errors:
     for e in errors:
         print("  ERR:", e)

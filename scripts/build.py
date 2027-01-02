@@ -133,7 +133,35 @@ def render_project_card(p, lang, featured_cls=""):
           <div class="spec-metrics">{metrics_html}</div>
           <span class="spec-footnote">{esc(ui["projects"]["labels"]["visualNoteSpec"])}</span>
         </div>'''
-    return f'''<a class="project-card{featured_cls} reveal" href="{href}" data-project-id="{esc(p["id"])}" style="text-decoration:none;">
+    is_feat = bool(p.get("featured"))
+    card_cls = f"project-card project-card-featured{featured_cls}" if is_feat else f"project-card{featured_cls}"
+    if is_feat:
+        wf_items = "".join(f'<span class="wf-step">{esc(step)}</span>' for step in pick(p.get("workflow", {}), lang))
+        eco_text = pick(p.get("ecosystem", {}), lang)
+        cat_text = pick(p.get("category", {}), lang) or pick(p["status"], lang)
+        live_btn_label = {"en": "Visit Live Website", "de": "Live-Website öffnen", "bn": "লাইভ ওয়েবসাইট দেখুন"}[lang]
+        case_btn_label = {"en": "Explore Case Study", "de": "Fallstudie ansehen", "bn": "কেস স্টাডি দেখুন"}[lang]
+        return f'''<article class="{card_cls} reveal" data-project-id="{esc(p["id"])}">
+      <div class="featured-media screenshot-frame">
+        <a href="{href}" data-project-id="{esc(p["id"])}" style="display:block;">
+          <img src="{esc(p["image"])}" alt="{esc(p["title"])} — live website capture" width="1280" height="800" loading="eager" />
+        </a>
+        <span class="media-badge">{live_dot}{esc(ui["projects"]["labels"]["visualNoteReal"])}</span>
+      </div>
+      <div class="project-body featured-body">
+        <div class="project-meta"><span class="project-status">{live_dot}{esc(cat_text)}</span><span>{esc(pick(p["status"], lang))}</span></div>
+        <h3 class="project-title featured-title">{esc(p["title"])}</h3>
+        <p class="project-summary">{esc(pick(p["summary"], lang))}</p>
+        <div class="featured-workflow" aria-label="Workflow">{wf_items}</div>
+        <div class="project-tags">{tags_html}</div>
+        {f'<p class="featured-ecosystem">{esc(eco_text)}</p>' if eco_text else ''}
+        <div class="hero-actions" style="margin-top:0.5rem;">
+          <a class="btn btn-primary btn-sm" href="{esc(p["liveUrl"])}" target="_blank" rel="noopener noreferrer">{esc(live_btn_label)} ↗</a>
+          <a class="btn btn-outline btn-sm" href="{href}" data-project-id="{esc(p["id"])}">{esc(case_btn_label)} →</a>
+        </div>
+      </div>
+    </article>'''
+    return f'''<a class="{card_cls} reveal" href="{href}" data-project-id="{esc(p["id"])}" style="text-decoration:none;">
       {media_html}
       <div class="project-body">
         <div class="project-logo-lockup">
@@ -521,7 +549,7 @@ def build_all():
               <div><h2 class="section-title">{ui["projects"]["title"]}</h2><p class="section-lead">{esc(ui["projects"]["lead"])}</p></div>
             </div>
             <div class="projects-grid">{proj_cards}</div>
-            <p class="project-note reveal">{esc(ui["projects"]["caveat"])}</p>
+            {f'<p class="project-note reveal">{esc(ui["projects"]["caveat"])}</p>' if ui["projects"].get("caveat") else ''}
           </div>
         </section>
 
@@ -685,6 +713,17 @@ def build_all():
               </nav>
             </div></section>'''
             case_schema = page_schema(lang, rel, f"{p['title']} — {META['fullName']}", pick(p["summary"], lang)[:155], crumbs=[(ui["nav"]["projects"], anchor_url(lang, "projects", False)), (p["title"], None)])
+            if p.get("id") == "mail-merge-by-shovo":
+                case_schema["@graph"].append({
+                    "@type": "SoftwareApplication",
+                    "name": p["title"],
+                    "url": p["liveUrl"],
+                    "applicationCategory": "ProductivityApplication",
+                    "operatingSystem": "Web, Google Chrome",
+                    "softwareVersion": "2.0.1",
+                    "author": {"@id": f"{SITE_URL}/#person"},
+                    "description": pick(p["summary"], lang)
+                })
             write_page(lang, rel, locked_shell(lang, rel, f"{p['title']} — {META['fullName']}", pick(p["summary"], lang)[:155], case_body, schema_obj=case_schema))
             if lang == "en": standalone_routes.append(rel)
 

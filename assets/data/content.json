@@ -112,7 +112,7 @@
         "viewCase": "Read Case Study",
         "liveLink": "Visit Live Site",
         "repoLink": "Public Repository",
-        "caveat": "Note: Repositories still marked Planned / Coming Soon (such as Smart-Scanner-Pro) and projects without verified public source ownership (such as Mail Merge By Shovo) are intentionally excluded from the primary showcase until documented.",
+        "caveat": "",
         "labels": {
           "overview": "Overview",
           "problem": "Purpose & Context",
@@ -262,7 +262,7 @@
         "viewCase": "Fallstudie öffnen",
         "liveLink": "Live-Seite besuchen",
         "repoLink": "Öffentliches Repository",
-        "caveat": "Hinweis: Als „Planned / Coming Soon“ markierte Repositories (wie Smart-Scanner-Pro) sowie Projekte ohne öffentlich verifizierten Quellcode (wie Mail Merge By Shovo) werden bewusst nicht als abgeschlossene Projekte gezeigt.",
+        "caveat": "",
         "labels": {
           "overview": "Überblick",
           "problem": "Zweck & Kontext",
@@ -412,7 +412,7 @@
         "viewCase": "কেস স্টাডি দেখুন",
         "liveLink": "লাইভ সাইট দেখুন",
         "repoLink": "পাবলিক রিপোজিটরি",
-        "caveat": "দ্রষ্টব্য: Smart-Scanner-Pro-এর মতো পরিকল্পিত প্রকল্প এবং Mail Merge By Shovo-এর মতো পাবলিক সোর্স অযাচাইকৃত প্রকল্প আপাতত মূল তালিকায় রাখা হয়নি।",
+        "caveat": "",
         "labels": {
           "overview": "সংক্ষিপ্ত বিবরণ",
           "problem": "উদ্দেশ্য ও প্রেক্ষাপট",
@@ -899,8 +899,130 @@
   ],
   "projects": [
     {
-      "id": "ldmt",
+      "id": "mail-merge-by-shovo",
+      "slug": "mail-merge-by-shovo",
+      "title": "Mail Merge By Shovo",
       "featured": true,
+      "year": "2026",
+      "isLive": true,
+      "visualType": "screenshot",
+      "image": "/assets/images/projects/mmbs-live.webp",
+      "liveUrl": "https://mailmergebyshovo.qzz.io/",
+      "repoUrl": "",
+      "logo": "",
+      "logoKind": "wordmark",
+      "category": {
+        "en": "Featured Live Project · Gmail Mail Merge",
+        "de": "Ausgewähltes Live-Projekt · Gmail Mail Merge",
+        "bn": "ফিচার্ড লাইভ প্রকল্প · Gmail Mail Merge"
+      },
+      "status": {
+        "en": "Live · Stable v2.0.1",
+        "de": "Live · Stabil v2.0.1",
+        "bn": "লাইভ · স্টেবল v2.0.1"
+      },
+      "tags": [
+        "Gmail OAuth + API",
+        "CSV Personalization",
+        "Scheduling",
+        "Reporting"
+      ],
+      "summary": {
+        "en": "Compose-first Gmail mail merge platform with CSV recipient import, personalization fields, scheduling and delivery pacing, attachment continuity, and campaign reporting.",
+        "de": "Gmail-basierte Mail-Merge-Plattform direkt im Verfassen-Fenster mit CSV-Import, Personalisierungsfeldern, Zeitplanung, Versandsteuerung, Anhängen und Kampagnenberichten.",
+        "bn": "Gmail কম্পোজ ওয়ার্কফ্লোর ভেতরেই CSV ইমপোর্ট, পার্সোনালাইজেশন, শিডিউলিং ও ডেলিভারি পেসিং, অ্যাটাচমেন্ট কন্টিনিউটি এবং ক্যাম্পেইন রিপোর্টিংসহ পূর্ণাঙ্গ মেইল মার্জ প্ল্যাটফর্ম।"
+      },
+      "workflow": {
+        "en": [
+          "Install",
+          "Compose in Gmail",
+          "Import recipients",
+          "Personalize",
+          "Preview & control delivery",
+          "Review campaign results"
+        ],
+        "de": [
+          "Installieren",
+          "In Gmail verfassen",
+          "Empfänger importieren",
+          "Personalisieren",
+          "Prüfen & Versand steuern",
+          "Ergebnisse auswerten"
+        ],
+        "bn": [
+          "ইনস্টল",
+          "Gmail-এ কম্পোজ",
+          "প্রাপক ইমপোর্ট",
+          "পার্সোনালাইজ",
+          "প্রিভিউ ও ডেলিভারি নিয়ন্ত্রণ",
+          "ক্যাম্পেইন ফলাফল পর্যালোচনা"
+        ]
+      },
+      "ecosystem": {
+        "en": "Supporting utilities (secondary): Email Toolkit, PDF Toolkit, Image Toolkit, documentation, install guide, and stable/beta release notes.",
+        "de": "Begleitende Werkzeuge (sekundär): E-Mail-, PDF- und Bild-Werkzeuge sowie Dokumentation, Installationsanleitung und Versionshinweise.",
+        "bn": "সহায়ক ইউটিলিটি (গৌণ): Email, PDF ও Image টুলকিট এবং ডকুমেন্টেশন, ইনস্টল গাইড ও রিলিজ নোটস।"
+      },
+      "caseStudy": {
+        "overview": {
+          "en": "Mail Merge By Shovo is a live Gmail outreach platform centered on a compose-first workflow. It pairs Gmail OAuth and the Gmail API with CSV recipient preparation, delivery pacing, scheduling, attachment continuity, and campaign reporting, alongside a clearly separated stable release (v2.0.1) and beta track.",
+          "de": "Mail Merge By Shovo ist eine aktive Gmail-Mail-Merge-Plattform mit Fokus auf das Verfassen-Fenster. Sie verbindet Gmail OAuth und die Gmail API mit CSV-Vorbereitung, Versandsteuerung, Zeitplanung, konsistenten Anhängen und Kampagnenberichten sowie einer klaren Trennung zwischen stabiler Version (v2.0.1) und Beta.",
+          "bn": "Mail Merge By Shovo হলো একটি সক্রিয় Gmail আউটরিচ প্ল্যাটফর্ম, যা কম্পোজ-ফার্স্ট ওয়ার্কফ্লোর ওপর ভিত্তি করে তৈরি। এটি Gmail OAuth ও API-এর সাথে CSV প্রাপক প্রস্তুতি, ডেলিভারি পেসিং, শিডিউলিং, অ্যাটাচমেন্ট কন্টিনিউটি এবং ক্যাম্পেইন রিপোর্টিং যুক্ত করে—স্টেবল রিলিজ (v2.0.1) ও বিটা ট্র্যাক আলাদাভাবে বজায় রেখে।"
+        },
+        "problem": {
+          "en": "Sending individualized messages to multiple recipients from standard Gmail compose is repetitive and error-prone without structured CSV merging, preview checks, pacing controls, and failure visibility.",
+          "de": "Der Versand individualisierter Nachrichten an viele Empfänger über Gmail allein ist zeitaufwendig und fehleranfällig ohne CSV-Abgleich, Vorschau, Versandsteuerung und Fehlerübersicht.",
+          "bn": "সাধারণ Gmail কম্পোজ থেকে একাধিক প্রাপকের কাছে আলাদাভাবে ব্যক্তিগতকৃত ইমেইল পাঠানো সময়সাপেক্ষ এবং CSV মার্জিং, প্রিভিউ, পেসিং ও ব্যর্থতার তথ্য ছাড়া ত্রুটিপূর্ণ হতে পারে।"
+        },
+        "features": {
+          "en": [
+            "Compose-first Gmail mail merge (Gmail remains the source of truth)",
+            "Gmail OAuth + Gmail API runtime",
+            "CSV recipient import and {{name}} merge field personalization",
+            "Scheduling, delivery pacing, and queue-state visibility",
+            "Attachment continuity across merged sends",
+            "Campaign reporting covering delivery, opens, clicks, and failures",
+            "Documented Stable v2.0.1 release (source-only ZIP) separate from beta testing"
+          ],
+          "de": [
+            "Direkt im Gmail-Verfassen-Fenster integriert",
+            "Betrieb über Gmail OAuth + Gmail API",
+            "CSV-Empfängerimport und Personalisierung mit {{name}}-Feldern",
+            "Zeitplanung, Versandsteuerung und Warteschlangenstatus",
+            "Durchgehende Unterstützung von Anhängen",
+            "Kampagnenberichte zu Zustellung, Öffnungen, Klicks und Fehlern",
+            "Dokumentierte stabile Version v2.0.1 getrennt vom Beta-Kanal"
+          ],
+          "bn": [
+            "Gmail কম্পোজ-ফার্স্ট মেইল মার্জ ওয়ার্কফ্লো",
+            "Gmail OAuth + Gmail API রানটাইম",
+            "CSV প্রাপক ইমপোর্ট ও {{name}} পার্সোনালাইজেশন ফিল্ড",
+            "শিডিউলিং, ডেলিভারি পেসিং ও কিউ স্ট্যাটাস",
+            "অ্যাটাচমেন্ট কন্টিনিউটি",
+            "ডেলিভারি, ওপেন, ক্লিক ও ব্যর্থতার ক্যাম্পেইন রিপোর্টিং",
+            "বিটা টেস্টিং থেকে আলাদা ডকুমেন্টেড স্টেবল v2.0.1 রিলিজ"
+          ]
+        },
+        "tools": {
+          "en": "Gmail OAuth, Gmail API, Chrome extension package (Stable v2.0.1, source-only ZIP), CSV data import.",
+          "de": "Gmail OAuth, Gmail API, Chrome-Erweiterungspaket (Stabil v2.0.1, Source-only-ZIP), CSV-Datenimport.",
+          "bn": "Gmail OAuth, Gmail API, Chrome এক্সটেনশন প্যাকেজ (স্টেবল v2.0.1, source-only ZIP), CSV ডেটা ইমপোর্ট।"
+        },
+        "contribution": {
+          "en": "Created and maintained by Mohammed Thuhidul Islam Shovo, covering product direction, workflow organization, public documentation, release communication, and supporting toolkit curation.",
+          "de": "Erstellt und gepflegt von Mohammed Thuhidul Islam Shovo – mit Fokus auf Produktkonzept, Workflow-Struktur, Dokumentation, Release-Hinweise und begleitende Werkzeuge.",
+          "bn": "মোহাম্মদ তৌহিদুল ইসলাম শুভ কর্তৃক নির্মিত ও পরিচালিত—পণ্য দিকনির্দেশনা, ওয়ার্কফ্লো বিন্যাস, পাবলিক ডকুমেন্টেশন, রিলিজ পরিচালনা এবং সহায়ক ইউটিলিটি ব্যবস্থাপনা।"
+        },
+        "decisions": {
+          "en": "Primary focus stays on the Gmail Mail Merge core; supporting Email, PDF, and Image toolkits, docs, install guides, and policy pages act as secondary resources. Source repository is kept private.",
+          "de": "Der Schwerpunkt liegt auf dem Gmail-Mail-Merge-Kern; E-Mail-, PDF- und Bild-Werkzeuge sowie Dokumentation und Richtlinien dienen als ergänzende Bereiche. Das Quell-Repository ist privat.",
+          "bn": "মূল গুরুত্ব Gmail Mail Merge কোরে রাখা হয়েছে; Email, PDF ও Image টুলকিট, ডকুমেন্টেশন ও নীতিমালা সহায়ক অংশ হিসেবে সাজানো হয়েছে। এর সোর্স রিপোজিটরি প্রাইভেট।"
+        }
+      }
+    },
+    {
+      "id": "ldmt",
+      "featured": false,
       "visualType": "screenshot",
       "logo": "/assets/images/logos/ldmt-logo.png",
       "logoKind": "official",
@@ -1514,7 +1636,7 @@
         "bn": "সবগুলো GitHub রিপোজিটরি কি মূল পোর্টফোলিওতে রাখা হয়েছে?"
       },
       "a": {
-        "en": "No. Only projects with clear evidence and relevance are featured. Repositories still marked Planned / Coming Soon (such as Smart-Scanner-Pro) or without verified public source ownership are intentionally withheld from the main showcase.",
+        "en": "No. Only projects with clear evidence and relevance are featured. Repositories still marked Planned / Coming Soon (such as Smart-Scanner-Pro) are intentionally withheld from the main showcase.",
         "de": "Nein. Nur Projekte mit klarer Beleglage und Relevanz werden hervorgehoben. Als geplant markierte Repositories (wie Smart-Scanner-Pro) werden bewusst nicht als fertige Produkte präsentiert.",
         "bn": "না। কেবল স্পষ্ট প্রমাণ ও প্রাসঙ্গিকতাসম্পন্ন প্রকল্পগুলোই মূল পোর্টফোলিওতে দেখানো হয়েছে। পরিকল্পিত অবস্থায় থাকা রিপোজিটরিগুলো (যেমন Smart-Scanner-Pro) ইচ্ছাকৃতভাবে মূল তালিকা থেকে বাদ রাখা হয়েছে।"
       }

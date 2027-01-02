@@ -13,6 +13,7 @@
 - [Accessibility Statement](https://shovo127.github.io/accessibility/)
 
 ## Project Case Studies
+- [Mail Merge By Shovo](https://shovo127.github.io/projects/mail-merge-by-shovo/) — Live Gmail mail merge platform (Stable v2.0.1, [mailmergebyshovo.qzz.io](https://mailmergebyshovo.qzz.io/)).
 - [Lerne Deutsch Mit Technologie](https://shovo127.github.io/projects/lerne-deutsch-mit-technologie/) — Live German-language learning platform (source repository is private).
 - [Noti-Fixer for Chinese Devices](https://shovo127.github.io/projects/noti-fixer/) — Public utility repository for Android notification diagnostics.
 - [Circle to Search for Xiaomi](https://shovo127.github.io/projects/circle-to-search/) — Public Android gesture helper repository.
