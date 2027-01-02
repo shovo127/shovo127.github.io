@@ -599,10 +599,22 @@ def build_all():
           </div>
         </section>
 
+        <section class="section" id="gallery">
+          <div class="container">
+            <div class="section-header reveal">
+              <span class="eyebrow">{esc({"en": "07 / Photography", "de": "07 / Fotografie", "bn": "০৭ / ফটোগ্রাফি"}[lang])}</span>
+              <div><h2 class="section-title">{esc({"en": "Photography", "de": "Fotografie", "bn": "ফটোগ্রাফি"}[lang])}</h2><p class="section-lead">{esc({"en": "Original photographs captured on location.", "de": "Eigene Fotografien vor Ort aufgenommen.", "bn": "ব্যক্তিগতভাবে তোলা মৌলিক আলোকচিত্র।"}[lang])}</p></div>
+            </div>
+            <div id="gallery-container" class="gallery-empty reveal">
+              <p style="font-size:0.95rem;color:var(--text-secondary);">{esc({"en": "Published photographs load automatically here.", "de": "Veröffentlichte Fotos werden hier automatisch geladen.", "bn": "প্রকাশিত আলোকচিত্রগুলো এখানে স্বয়ংক্রিয়ভাবে প্রদর্শিত হয়।"}[lang])}</p>
+            </div>
+          </div>
+        </section>
+
         <section class="section" id="contact">
           <div class="container">
             <div class="section-header reveal">
-              <span class="eyebrow">{esc(ui["contact"]["eyebrow"])}</span>
+              <span class="eyebrow">{esc({"en": "08 / Contact", "de": "08 / Kontakt", "bn": "০৮ / যোগাযোগ"}[lang])}</span>
               <div><h2 class="section-title">{ui["contact"]["title"]}</h2><p class="section-lead">{esc(ui["contact"]["lead"])}</p></div>
             </div>
             <div class="contact-grid">

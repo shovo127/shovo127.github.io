@@ -423,7 +423,13 @@
     });
   }
 
-  /* ---- Dynamic Gallery + Certificates + Qualifications Hydration from Public Worker API ---- */
+  function safeHref(u) {
+    const s = String(u || '').trim();
+    if (/^(https?:\/\/|\/)/i.test(s)) return escapeHtml(s);
+    return '';
+  }
+
+  /* ---- Dynamic CMS Hydration for ALL Admin-Managed Collections ---- */
   if (apiBase && document.getElementById('gallery-container')) {
     fetch(`${apiBase}/api/public/gallery`, { method: 'GET' })
       .then(r => (r.ok ? r.json() : null))
@@ -438,47 +444,122 @@
           const meta = [item.takenDate, item.location].filter(Boolean).join(' · ');
           const imgUrl = item.thumbUrl || item.url;
           return `<figure class="gallery-item">
-            <button type="button" class="lightbox-btn" aria-label="${escapeHtml(alt)}" data-gallery-src="${escapeHtml(item.url)}" data-gallery-title="${escapeHtml(alt)}" data-gallery-caption="${escapeHtml([caption, meta].filter(Boolean).join(' — '))}">
-              <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(alt)}" width="640" height="480" loading="lazy" />
+            <button type="button" class="lightbox-btn" aria-label="${escapeHtml(alt)}" data-gallery-src="${safeHref(item.url)}" data-gallery-title="${escapeHtml(alt)}" data-gallery-caption="${escapeHtml([caption, meta].filter(Boolean).join(' — '))}">
+              <img src="${safeHref(imgUrl)}" alt="${escapeHtml(alt)}" width="640" height="480" loading="lazy" />
             </button>
-            ${(caption || meta) ? `<figcaption class="gallery-caption">${escapeHtml(caption)}${meta ? `<br><span style="font-size:0.74rem;color:var(--text-muted);">${escapeHtml(meta)}</span>` : ''}</figcaption>` : ''}
+            ${(caption || meta) ? `<figcaption class="gallery-caption">${escapeHtml(caption)}${meta ? `<br><span style="font-size:0.75rem;color:var(--text-muted);">${escapeHtml(meta)}</span>` : ''}</figcaption>` : ''}
           </figure>`;
         }).join('');
       })
       .catch(() => { /* Keep graceful static baseline */ });
   }
-  const certTable = document.querySelector('#certificates .cert-table');
-  if (apiBase && certTable) {
-    fetch(`${apiBase}/api/public/items/certificates`).then(r => (r.ok ? r.json() : null)).then(data => {
-      if (!data || !Array.isArray(data.items) || !data.items.length) return;
-      data.items.forEach(it => {
-        const d = it.data || {};
-        const title = (d.title && (d.title[lang] || d.title.en)) || '';
-        if (!title) return;
-        const row = document.createElement('div');
-        row.className = 'cert-row reveal visible';
-        row.innerHTML = `<div class="cert-date">${escapeHtml(d.date || '')}</div><div class="cert-name">${escapeHtml(title)}</div><div class="cert-issuer">${escapeHtml(d.issuer || '')}</div>${d.url ? `<a class="cert-link" href="${escapeHtml(d.url)}" target="_blank" rel="noopener noreferrer">Verify Credential ↗</a>` : '<span></span>'}`;
-        certTable.prepend(row);
-      });
-    }).catch(() => {});
+
+  function hydrateCollection(col, targetEl, renderFn, existingSelector) {
+    if (!apiBase || !targetEl) return;
+    fetch(`${apiBase}/api/public/items/${col}`)
+      .then(r => (r.ok ? r.json() : null))
+      .then(data => {
+        if (!data || !Array.isArray(data.items) || !data.items.length) return;
+        const existingKeys = new Set(
+          existingSelector
+            ? Array.from(targetEl.querySelectorAll(existingSelector)).map(el => el.textContent.trim().toLowerCase())
+            : []
+        );
+        data.items.forEach((it, idx) => {
+          const d = it.data || {};
+          const key = (pick(d.title) || pick(d.question) || '').trim().toLowerCase();
+          if (!key || existingKeys.has(key)) return;
+          existingKeys.add(key);
+          const node = renderFn(d, idx, it);
+          if (node) targetEl.prepend(node);
+        });
+      })
+      .catch(() => {});
   }
-  const eduLedger = document.querySelector('#education .ledger');
-  if (apiBase && eduLedger) {
-    fetch(`${apiBase}/api/public/items/qualifications`).then(r => (r.ok ? r.json() : null)).then(data => {
-      if (!data || !Array.isArray(data.items) || !data.items.length) return;
-      data.items.forEach(it => {
-        const d = it.data || {};
-        const title = (d.title && (d.title[lang] || d.title.en)) || '';
-        if (!title) return;
-        const period = [d.startDate, d.endDate || (d.ongoing ? 'Present' : '')].filter(Boolean).join(' – ');
-        const desc = (d.description && (d.description[lang] || d.description.en)) || '';
-        const row = document.createElement('div');
-        row.className = 'ledger-row reveal visible';
-        row.innerHTML = `<div class="ledger-period">${escapeHtml(period)}</div><div><h3 class="ledger-title">${escapeHtml(title)}</h3><div class="ledger-org">${escapeHtml([d.institution, d.location].filter(Boolean).join(', '))}</div>${desc ? `<p class="ledger-desc">${escapeHtml(desc)}</p>` : ''}</div><div class="ledger-badge">${escapeHtml(d.credentialType || '')}</div>`;
-        eduLedger.prepend(row);
-      });
-    }).catch(() => {});
-  }
+
+  hydrateCollection('certificates', document.querySelector('#certificates .cert-table'), d => {
+    const title = pick(d.title);
+    if (!title) return null;
+    const url = safeHref(d.url);
+    const row = document.createElement('div');
+    row.className = 'cert-row reveal visible';
+    row.innerHTML = `<div class="cert-date">${escapeHtml(d.date || '')}</div><div class="cert-name">${escapeHtml(title)}</div><div class="cert-issuer">${escapeHtml(d.issuer || '')}</div>${url ? `<a class="cert-link" href="${url}" target="_blank" rel="noopener noreferrer">Verify Credential ↗</a>` : '<span></span>'}`;
+    return row;
+  }, '.cert-name');
+
+  hydrateCollection('qualifications', document.querySelector('#education .ledger'), d => {
+    const title = pick(d.title);
+    if (!title) return null;
+    const period = [d.startDate, d.endDate || (d.ongoing ? 'Present' : '')].filter(Boolean).join(' – ');
+    const desc = pick(d.description);
+    const row = document.createElement('div');
+    row.className = 'ledger-row reveal visible';
+    row.innerHTML = `<div class="ledger-period">${escapeHtml(period)}</div><div><h3 class="ledger-title">${escapeHtml(title)}</h3><div class="ledger-org">${escapeHtml([d.institution, d.location].filter(Boolean).join(', '))}</div>${desc ? `<p class="ledger-desc">${escapeHtml(desc)}</p>` : ''}</div><div class="ledger-badge">${escapeHtml(d.credentialType || '')}</div>`;
+    return row;
+  }, '.ledger-title');
+
+  hydrateCollection('experience', document.querySelector('#experience .ledger'), d => {
+    const title = pick(d.title);
+    if (!title) return null;
+    const desc = pick(d.description);
+    const row = document.createElement('div');
+    row.className = 'ledger-row reveal visible';
+    row.innerHTML = `<div class="ledger-period">${escapeHtml(pick(d.period) || '')}</div><div><h3 class="ledger-title">${escapeHtml(title)}</h3><div class="ledger-org">${escapeHtml(d.organization || '')}</div>${desc ? `<p class="ledger-desc">${escapeHtml(desc)}</p>` : ''}</div><div class="ledger-badge"></div>`;
+    return row;
+  }, '.ledger-title');
+
+  hydrateCollection('skills', document.querySelector('#skills .skills-focused-grid'), d => {
+    const title = pick(d.title);
+    if (!title) return null;
+    const card = document.createElement('article');
+    card.className = 'skill-item reveal visible';
+    const itemsText = pick(d.items) || pick(d.description) || '';
+    card.innerHTML = `<div class="skill-item-top"><span class="skill-num">${escapeHtml(d.code || '•')}</span><span class="skill-type">CMS</span></div><h3 class="skill-title">${escapeHtml(title)}</h3>${itemsText ? `<p style="font-size:0.86rem;color:var(--text-secondary);margin:0;">${escapeHtml(itemsText)}</p>` : ''}`;
+    return card;
+  }, '.skill-title');
+
+  hydrateCollection('projects', document.querySelector('#projects .projects-grid'), d => {
+    const title = pick(d.title);
+    if (!title) return null;
+    const desc = pick(d.description);
+    const live = safeHref(d.liveUrl);
+    const repo = safeHref(d.repoUrl);
+    const card = document.createElement('article');
+    card.className = 'project-card reveal visible';
+    card.innerHTML = `<div class="project-body"><h3 class="project-title">${escapeHtml(title)}</h3>${desc ? `<p class="project-summary">${escapeHtml(desc)}</p>` : ''}<div class="hero-actions" style="margin-top:0.75rem;">${live ? `<a class="btn btn-primary btn-sm" href="${live}" target="_blank" rel="noopener noreferrer">Live Site ↗</a>` : ''}${repo ? `<a class="btn btn-outline btn-sm" href="${repo}" target="_blank" rel="noopener noreferrer">Repository ↗</a>` : ''}</div></div>`;
+    return card;
+  }, '.project-title');
+
+  hydrateCollection('faq', document.getElementById('faq-list'), (d, idx) => {
+    const q = pick(d.question);
+    const a = pick(d.answer);
+    if (!q || !a) return null;
+    const pid = `faq-cms-${idx}`;
+    const item = document.createElement('div');
+    item.className = 'faq-item';
+    item.setAttribute('data-cat', String(d.category || 'general').toLowerCase());
+    item.innerHTML = `<button class="faq-trigger" type="button" aria-expanded="false" aria-controls="${pid}"><span>${escapeHtml(q)}</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-panel" id="${pid}" hidden><p>${escapeHtml(a)}</p></div>`;
+    const btn = item.querySelector('.faq-trigger');
+    const panel = item.querySelector('.faq-panel');
+    const icon = item.querySelector('.faq-icon');
+    btn.addEventListener('click', () => {
+      const exp = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!exp));
+      icon.textContent = exp ? '+' : '−';
+      panel.hidden = exp;
+    });
+    return item;
+  }, '.faq-trigger');
+
+  hydrateCollection('qa', document.querySelector('.qa-grid'), d => {
+    const q = pick(d.question);
+    const a = pick(d.answer);
+    if (!q || !a) return null;
+    const card = document.createElement('article');
+    card.className = 'qa-card';
+    card.innerHTML = `${d.category ? `<span class="qa-topic">${escapeHtml(d.category)}</span>` : ''}<h2>${escapeHtml(q)}</h2><p>${escapeHtml(a)}</p>`;
+    return card;
+  }, 'h2');
   /* ---- Desktop Navigation Dropdown ---- */
   document.querySelectorAll('.nav-dropdown').forEach(dd => {
     const trigger = dd.querySelector('.nav-dropdown-trigger');
